@@ -1,0 +1,178 @@
+{
+  "n": 12,
+  "ye": 58,
+  "best_any": {
+    "edge_count": 58,
+    "source": "seed_n12_r1_m58_Z3wrZ2_f6_nostar",
+    "is_full_star": false
+  },
+  "best_nonstar": {
+    "edge_count": 58,
+    "source": "seed_n12_r1_m58_Z3wrZ2_f6_nostar",
+    "degree_sequence": [
+      54,
+      12,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      11,
+      10,
+      10
+    ]
+  },
+  "subgroup_results": [
+    {
+      "group": "relax_Z2_c4_f4",
+      "num_orbits": 120,
+      "num_alive": 120,
+      "status": "Time limit reached",
+      "edge_count": 58,
+      "is_full_star": true,
+      "max_degree": 55,
+      "elapsed": 5.0082,
+      "nonstar_edge_count": 58,
+      "nonstar_status": "Time limit reached",
+      "nonstar_elapsed": 5.008
+    },
+    {
+      "group": "relax_Z2_c5_f2",
+      "num_orbits": 115,
+      "num_alive": 115,
+      "status": "Time limit reached",
+      "edge_count": 58,
+      "is_full_star": true,
+      "max_degree": 55,
+      "elapsed": 5.008,
+      "nonstar_edge_count": 57,
+      "nonstar_status": "Time limit reached",
+      "nonstar_elapsed": 5.0114
+    },
+    {
+      "group": "relax_Z2_c6_f0",
+      "num_orbits": 110,
+      "num_alive": 110,
+      "status": "Time limit reached",
+      "edge_count": 42,
+      "is_full_star": false,
+      "max_degree": 12,
+      "elapsed": 5.0077
+    },
+    {
+      "group": "relax_Z3_c3_f3",
+      "num_orbits": 76,
+      "num_alive": 76,
+      "status": "Time limit reached",
+      "edge_count": 58,
+      "is_full_star": true,
+      "max_degree": 55,
+      "elapsed": 5.0058,
+      "nonstar_edge_count": 57,
+      "nonstar_status": "Time limit reached",
+      "nonstar_elapsed": 5.0059
+    },
+    {
+      "group": "relax_Z3_c4_f0",
+      "num_orbits": 76,
+      "num_alive": 76,
+      "status": "Time limit reached",
+      "edge_count": 44,
+      "is_full_star": false,
+      "max_degree": 13,
+      "elapsed": 5.0073
+    },
+    {
+      "group": "relax_Z4_c3_f0",
+      "num_orbits": 55,
+      "num_alive": 55,
+      "status": "Time limit reached",
+      "edge_count": 44,
+      "is_full_star": false,
+      "max_degree": 11,
+      "elapsed": 5.005
+    },
+    {
+      "group": "relax_Z5_c2_f2",
+      "num_orbits": 44,
+      "num_alive": 44,
+      "status": "Optimal",
+      "edge_count": 55,
+      "is_full_star": true,
+      "max_degree": 55,
+      "elapsed": 2.1881,
+      "nonstar_edge_count": 55,
+      "nonstar_status": "Optimal",
+      "nonstar_elapsed": 1.6472
+    },
+    {
+      "group": "relax_V4_on12_f0",
+      "num_orbits": 55,
+      "num_alive": 55,
+      "status": "Optimal",
+      "edge_count": 40,
+      "is_full_star": false,
+      "max_degree": 10,
+      "elapsed": 0.0219
+    }
+  ],
+  "lns_logs": [
+    {
+      "seed": "seed_lowdeg_n12_r1_m48_D3_c4_f0",
+      "mode": "nonstar",
+      "init_m": 48,
+      "best_m": 49,
+      "best_is_star": false,
+      "best_max_degree": 13,
+      "rounds": 10
+    },
+    {
+      "seed": "seed_lowdeg_n12_r1_m48_D3_c4_f0",
+      "mode": "unrestricted",
+      "init_m": 48,
+      "best_m": 48,
+      "best_is_star": false,
+      "best_max_degree": 13,
+      "rounds": 10
+    },
+    {
+      "seed": "seed_lowdeg_n12_r2_m46_Z6_c2_f0",
+      "mode": "nonstar",
+      "init_m": 46,
+      "best_m": 46,
+      "best_is_star": false,
+      "best_max_degree": 12,
+      "rounds": 10
+    },
+    {
+      "seed": "seed_lowdeg_n12_r2_m46_Z6_c2_f0",
+      "mode": "unrestricted",
+      "init_m": 46,
+      "best_m": 47,
+      "best_is_star": false,
+      "best_max_degree": 13,
+      "rounds": 10
+    },
+    {
+      "seed": "seed_n12_r1_m58_Z3wrZ2_f6_nostar",
+      "mode": "nonstar",
+      "init_m": 58,
+      "best_m": 58,
+      "best_is_star": false,
+      "best_max_degree": 54,
+      "rounds": 6
+    },
+    {
+      "seed": "seed_n12_r2_m58_Z2_c3_shift_f6_nostar",
+      "mode": "nonstar",
+      "init_m": 58,
+      "best_m": 58,
+      "best_is_star": false,
+      "best_max_degree": 54,
+      "rounds": 6
+    }
+  ],
+  "elapsed_sec": 123.23
+}

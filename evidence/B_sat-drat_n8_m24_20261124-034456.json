@@ -1,0 +1,41 @@
+{
+ "date": "2026-11-24 03:44:56",
+ "deps": {
+  "6": 11,
+  "7": 17
+ },
+ "details": {
+  "check_seconds": 69.8,
+  "checker": "drat-trim: s VERIFIED",
+  "cnf_sha256": "488cd3351abf273abd0d073d10202d03299c171ee806335d9c55e6aaf0872881",
+  "encoding": {
+   "G": {
+    "6": 11,
+    "7": 17
+   },
+   "base_clauses": 1260,
+   "clauses": 32726,
+   "edge_vars": 56,
+   "exact": true,
+   "m": 24,
+   "n": 8,
+   "sort": true,
+   "t": 3,
+   "vars": 7877
+  },
+  "proof_bytes": 99074312,
+  "proof_sha256": "5b651c393f2c595b9bf4a7c94074d984a868fac507c806d7081f9c0741cc9dee",
+  "solve_seconds": 120.88,
+  "solver": "CaDiCaL 3.1.0",
+  "workdir": "operator/runs/sat/n8_m24_20261124-034145"
+ },
+ "line": "B",
+ "m": 24,
+ "method": "sat-drat",
+ "n": 8,
+ "result": "UNSAT",
+ "schema": 2,
+ "signature": "585305bb9ca2e3d867cb2584672b1428222e4f069b1e2516c280e5b067fb163a",
+ "t": 3,
+ "upper": 23
+}

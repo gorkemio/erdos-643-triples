@@ -1,0 +1,14 @@
+{
+  "n": 5,
+  "t": 3,
+  "edges": [
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "found_by": "agent",
+  "method": "exact_ilp+bruteforce: max-V non-empty non-K_5 avoiding family on n=5 (K_3 + 2 iso, V=-1)",
+  "date": "2026-11-24"
+}

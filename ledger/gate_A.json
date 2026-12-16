@@ -1,0 +1,51 @@
+{
+ "checks": [
+  {
+   "id": "K1",
+   "msg": "modül yüklendi",
+   "ok": true
+  },
+  {
+   "id": "K2",
+   "msg": "API fonksiyonları doğru imzayla tanımlı",
+   "ok": true
+  },
+  {
+   "id": "K3a",
+   "msg": "yalın model: 248 ailenin hepsinde model kararı = doğrulayıcı kararı",
+   "ok": true
+  },
+  {
+   "id": "K3b",
+   "msg": "G_k sınırlarıyla: 248 ailenin hepsinde model kararı = doğrulayıcı kararı",
+   "ok": true
+  },
+  {
+   "id": "K4",
+   "msg": "solve_max(6) = 11, aile doğrulandı",
+   "ok": true
+  },
+  {
+   "id": "K5",
+   "msg": "solve_max(7) = 17, aile doğrulandı",
+   "ok": true
+  },
+  {
+   "id": "K6",
+   "msg": "çözücü günlüğü log_path dosyasına yazılıyor",
+   "ok": true
+  },
+  {
+   "id": "K7",
+   "msg": "6 'var mı?' sorgusunun hepsi doğru (G_k ile ve G_k'sız)",
+   "ok": true
+  }
+ ],
+ "code_sha": "31bc34b8c82521ca1d336c95506b4bb7fda267f304bc1819468e0c372641bb37",
+ "date": "2026-11-24 13:24:15",
+ "line": "A",
+ "nfiles": 3,
+ "ok": true,
+ "schema": 2,
+ "signature": "8a6abecdfc29ce23c5a73b341c00902f4d801de84c055de53e998adefd6e9dcc"
+}

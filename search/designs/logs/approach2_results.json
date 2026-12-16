@@ -1,0 +1,1431 @@
+{
+  "results": [
+    {
+      "n": 10,
+      "ye": 39,
+      "name": "k5_packing",
+      "n_blocks": 2,
+      "base": 20,
+      "n_compat": 100,
+      "added": 8,
+      "total": 28,
+      "ub": 28,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 10,
+      "ye": 39,
+      "name": "k5_k4_packing",
+      "block_sizes": {
+        "5": 2
+      },
+      "base": 20,
+      "n_compat": 52,
+      "added": 9,
+      "total": 29,
+      "ub": 29,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 11,
+      "ye": 48,
+      "name": "k5_packing",
+      "n_blocks": 2,
+      "base": 20,
+      "n_compat": 145,
+      "added": 15,
+      "total": 35,
+      "ub": 35,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 11,
+      "ye": 48,
+      "name": "k5_k4_packing",
+      "block_sizes": {
+        "5": 1,
+        "4": 4
+      },
+      "base": 26,
+      "n_compat": 13,
+      "added": 5,
+      "total": 31,
+      "ub": 31,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 12,
+      "ye": 58,
+      "name": "k5_packing",
+      "n_blocks": 3,
+      "base": 30,
+      "n_compat": 55,
+      "added": 12,
+      "total": 42,
+      "ub": 42,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 12,
+      "ye": 58,
+      "name": "k5_k4_packing",
+      "block_sizes": {
+        "5": 2,
+        "4": 3
+      },
+      "base": 32,
+      "n_compat": 20,
+      "added": 9,
+      "total": 41,
+      "ub": 41,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 13,
+      "ye": 70,
+      "name": "k5_packing",
+      "n_blocks": 3,
+      "base": 30,
+      "n_compat": 121,
+      "added": 21,
+      "total": 51,
+      "ub": 54,
+      "status": "TIME_LIMIT",
+      "non_star": true
+    },
+    {
+      "n": 13,
+      "ye": 70,
+      "name": "k5_k4_packing",
+      "block_sizes": {
+        "5": 3,
+        "4": 3
+      },
+      "base": 42,
+      "n_compat": 16,
+      "added": 9,
+      "total": 51,
+      "ub": 51,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 14,
+      "ye": 82,
+      "name": "k5_packing",
+      "n_blocks": 4,
+      "base": 40,
+      "n_compat": 84,
+      "added": 24,
+      "total": 64,
+      "ub": 64,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 14,
+      "ye": 82,
+      "name": "k5_k4_packing",
+      "block_sizes": {
+        "5": 1,
+        "4": 12
+      },
+      "base": 58,
+      "n_compat": 0,
+      "added": 0,
+      "total": 58,
+      "ub": 58,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 15,
+      "ye": 95,
+      "name": "k5_packing",
+      "n_blocks": 6,
+      "base": 60,
+      "n_compat": 35,
+      "added": 19,
+      "total": 79,
+      "ub": 79,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 15,
+      "ye": 95,
+      "name": "k5_k4_packing",
+      "block_sizes": {
+        "5": 3,
+        "4": 10
+      },
+      "base": 70,
+      "n_compat": 1,
+      "added": 1,
+      "total": 71,
+      "ub": 71,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 16,
+      "ye": 110,
+      "name": "k5_packing",
+      "n_blocks": 6,
+      "base": 60,
+      "n_compat": 74,
+      "added": 24,
+      "total": 84,
+      "ub": 84,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 16,
+      "ye": 110,
+      "name": "k5_k4_packing",
+      "block_sizes": {
+        "5": 4,
+        "4": 11
+      },
+      "base": 84,
+      "n_compat": 4,
+      "added": 4,
+      "total": 88,
+      "ub": 88,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 17,
+      "ye": 125,
+      "name": "k5_packing",
+      "n_blocks": 7,
+      "base": 70,
+      "n_compat": 82,
+      "added": 38,
+      "total": 108,
+      "ub": 108,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 17,
+      "ye": 125,
+      "name": "k5_k4_packing",
+      "block_sizes": {
+        "5": 6,
+        "4": 11
+      },
+      "base": 104,
+      "n_compat": 3,
+      "added": 3,
+      "total": 107,
+      "ub": 107,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 18,
+      "ye": 141,
+      "name": "k5_packing",
+      "n_blocks": 9,
+      "base": 90,
+      "n_compat": 57,
+      "added": 25,
+      "total": 115,
+      "ub": 115,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 18,
+      "ye": 141,
+      "name": "k5_k4_packing",
+      "block_sizes": {
+        "5": 9,
+        "4": 3
+      },
+      "base": 102,
+      "n_compat": 20,
+      "added": 13,
+      "total": 115,
+      "ub": 115,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 19,
+      "ye": 159,
+      "name": "k5_packing",
+      "n_blocks": 12,
+      "base": 120,
+      "n_compat": 33,
+      "added": 17,
+      "total": 137,
+      "ub": 137,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 19,
+      "ye": 159,
+      "name": "k5_k4_packing",
+      "block_sizes": {
+        "5": 12
+      },
+      "base": 120,
+      "n_compat": 33,
+      "added": 17,
+      "total": 137,
+      "ub": 137,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 10,
+      "ye": 39,
+      "name": "bigblock_k6",
+      "block_sizes": {
+        "6": 1,
+        "5": 1
+      },
+      "base": 21,
+      "n_compat": 32,
+      "added": 5,
+      "total": 26,
+      "ub": 26,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 10,
+      "ye": 39,
+      "name": "bigblock_k7",
+      "block_sizes": {
+        "7": 1,
+        "4": 1
+      },
+      "base": 21,
+      "n_compat": 18,
+      "added": 18,
+      "total": 39,
+      "ub": 39,
+      "status": "OPTIMAL",
+      "non_star": false
+    },
+    {
+      "n": 10,
+      "ye": 39,
+      "name": "bigblock_k8",
+      "block_sizes": {
+        "8": 1
+      },
+      "base": 23,
+      "n_compat": 64,
+      "added": 16,
+      "total": 39,
+      "ub": 39,
+      "status": "OPTIMAL",
+      "non_star": false
+    },
+    {
+      "n": 11,
+      "ye": 48,
+      "name": "bigblock_k6",
+      "block_sizes": {
+        "6": 1,
+        "5": 1
+      },
+      "base": 21,
+      "n_compat": 77,
+      "added": 12,
+      "total": 33,
+      "ub": 33,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 11,
+      "ye": 48,
+      "name": "bigblock_k7",
+      "block_sizes": {
+        "7": 1,
+        "5": 1
+      },
+      "base": 27,
+      "n_compat": 24,
+      "added": 6,
+      "total": 33,
+      "ub": 33,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 11,
+      "ye": 48,
+      "name": "bigblock_k8",
+      "block_sizes": {
+        "8": 1,
+        "4": 1
+      },
+      "base": 27,
+      "n_compat": 24,
+      "added": 21,
+      "total": 48,
+      "ub": 48,
+      "status": "OPTIMAL",
+      "non_star": false
+    },
+    {
+      "n": 11,
+      "ye": 48,
+      "name": "bigblock_k9",
+      "block_sizes": {
+        "9": 1
+      },
+      "base": 30,
+      "n_compat": 81,
+      "added": 18,
+      "total": 48,
+      "ub": 48,
+      "status": "OPTIMAL",
+      "non_star": false
+    },
+    {
+      "n": 12,
+      "ye": 58,
+      "name": "bigblock_k6",
+      "block_sizes": {
+        "6": 1,
+        "4": 4
+      },
+      "base": 27,
+      "n_compat": 36,
+      "added": 10,
+      "total": 37,
+      "ub": 37,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 12,
+      "ye": 58,
+      "name": "bigblock_k7",
+      "block_sizes": {
+        "7": 1,
+        "5": 1
+      },
+      "base": 27,
+      "n_compat": 79,
+      "added": 14,
+      "total": 41,
+      "ub": 41,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 12,
+      "ye": 58,
+      "name": "bigblock_k8",
+      "block_sizes": {
+        "8": 1,
+        "5": 1
+      },
+      "base": 33,
+      "n_compat": 34,
+      "added": 7,
+      "total": 40,
+      "ub": 40,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 12,
+      "ye": 58,
+      "name": "bigblock_k9",
+      "block_sizes": {
+        "9": 1,
+        "4": 1
+      },
+      "base": 34,
+      "n_compat": 30,
+      "added": 24,
+      "total": 58,
+      "ub": 58,
+      "status": "OPTIMAL",
+      "non_star": false
+    },
+    {
+      "n": 12,
+      "ye": 58,
+      "name": "bigblock_k10",
+      "block_sizes": {
+        "10": 1
+      },
+      "base": 39,
+      "n_compat": 100,
+      "added": 19,
+      "total": 58,
+      "ub": 58,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 13,
+      "ye": 70,
+      "name": "bigblock_k6",
+      "block_sizes": {
+        "6": 1,
+        "4": 6
+      },
+      "base": 35,
+      "n_compat": 22,
+      "added": 7,
+      "total": 42,
+      "ub": 42,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 13,
+      "ye": 70,
+      "name": "bigblock_k7",
+      "block_sizes": {
+        "7": 1,
+        "4": 4
+      },
+      "base": 33,
+      "n_compat": 49,
+      "added": 8,
+      "total": 41,
+      "ub": 41,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 13,
+      "ye": 70,
+      "name": "bigblock_k9",
+      "block_sizes": {
+        "9": 1,
+        "5": 1
+      },
+      "base": 40,
+      "n_compat": 44,
+      "added": 8,
+      "total": 48,
+      "ub": 48,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 13,
+      "ye": 70,
+      "name": "bigblock_k10",
+      "block_sizes": {
+        "10": 1,
+        "4": 1
+      },
+      "base": 43,
+      "n_compat": 27,
+      "added": 27,
+      "total": 70,
+      "ub": 70,
+      "status": "OPTIMAL",
+      "non_star": false
+    },
+    {
+      "n": 13,
+      "ye": 70,
+      "name": "bigblock_k11",
+      "block_sizes": {
+        "11": 1
+      },
+      "base": 48,
+      "n_compat": 121,
+      "added": 22,
+      "total": 70,
+      "ub": 70,
+      "status": "OPTIMAL",
+      "non_star": false
+    },
+    {
+      "n": 14,
+      "ye": 82,
+      "name": "bigblock_k6",
+      "block_sizes": {
+        "6": 1,
+        "5": 1,
+        "4": 6
+      },
+      "base": 45,
+      "n_compat": 21,
+      "added": 9,
+      "total": 54,
+      "ub": 54,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 14,
+      "ye": 82,
+      "name": "bigblock_k7",
+      "block_sizes": {
+        "7": 1,
+        "4": 7
+      },
+      "base": 45,
+      "n_compat": 20,
+      "added": 4,
+      "total": 49,
+      "ub": 49,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 14,
+      "ye": 82,
+      "name": "bigblock_k10",
+      "block_sizes": {
+        "10": 1,
+        "5": 1
+      },
+      "base": 49,
+      "n_compat": 36,
+      "added": 9,
+      "total": 58,
+      "ub": 58,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 14,
+      "ye": 82,
+      "name": "bigblock_k11",
+      "block_sizes": {
+        "11": 1,
+        "4": 1
+      },
+      "base": 52,
+      "n_compat": 33,
+      "added": 30,
+      "total": 82,
+      "ub": 82,
+      "status": "OPTIMAL",
+      "non_star": false
+    },
+    {
+      "n": 14,
+      "ye": 82,
+      "name": "bigblock_k12",
+      "block_sizes": {
+        "12": 1
+      },
+      "base": 58,
+      "n_compat": 144,
+      "added": 24,
+      "total": 82,
+      "ub": 82,
+      "status": "OPTIMAL",
+      "non_star": false
+    },
+    {
+      "n": 15,
+      "ye": 95,
+      "name": "bigblock_k6",
+      "block_sizes": {
+        "6": 1,
+        "5": 2,
+        "4": 7
+      },
+      "base": 59,
+      "n_compat": 11,
+      "added": 5,
+      "total": 64,
+      "ub": 64,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 15,
+      "ye": 95,
+      "name": "bigblock_k7",
+      "block_sizes": {
+        "7": 1,
+        "5": 1,
+        "4": 6
+      },
+      "base": 51,
+      "n_compat": 36,
+      "added": 9,
+      "total": 60,
+      "ub": 60,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 15,
+      "ye": 95,
+      "name": "bigblock_k11",
+      "block_sizes": {
+        "11": 1,
+        "5": 1
+      },
+      "base": 58,
+      "n_compat": 46,
+      "added": 10,
+      "total": 68,
+      "ub": 68,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 15,
+      "ye": 95,
+      "name": "bigblock_k12",
+      "block_sizes": {
+        "12": 1,
+        "4": 1
+      },
+      "base": 62,
+      "n_compat": 39,
+      "added": 33,
+      "total": 95,
+      "ub": 95,
+      "status": "OPTIMAL",
+      "non_star": false
+    },
+    {
+      "n": 15,
+      "ye": 95,
+      "name": "bigblock_k13",
+      "block_sizes": {
+        "13": 1
+      },
+      "base": 70,
+      "n_compat": 169,
+      "added": 25,
+      "total": 95,
+      "ub": 95,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 16,
+      "ye": 110,
+      "name": "bigblock_k6",
+      "block_sizes": {
+        "6": 1,
+        "5": 3,
+        "4": 9
+      },
+      "base": 77,
+      "n_compat": 0,
+      "added": 0,
+      "total": 77,
+      "ub": 77,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 16,
+      "ye": 110,
+      "name": "bigblock_k7",
+      "block_sizes": {
+        "7": 1,
+        "5": 2,
+        "4": 7
+      },
+      "base": 65,
+      "n_compat": 25,
+      "added": 6,
+      "total": 71,
+      "ub": 71,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 16,
+      "ye": 110,
+      "name": "bigblock_k8",
+      "block_sizes": {
+        "8": 1,
+        "5": 1,
+        "4": 6
+      },
+      "base": 57,
+      "n_compat": 75,
+      "added": 9,
+      "total": 66,
+      "ub": 66,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 16,
+      "ye": 110,
+      "name": "bigblock_k12",
+      "block_sizes": {
+        "12": 1,
+        "5": 1
+      },
+      "base": 68,
+      "n_compat": 56,
+      "added": 11,
+      "total": 79,
+      "ub": 79,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 16,
+      "ye": 110,
+      "name": "bigblock_k13",
+      "block_sizes": {
+        "13": 1,
+        "4": 1
+      },
+      "base": 74,
+      "n_compat": 36,
+      "added": 36,
+      "total": 110,
+      "ub": 110,
+      "status": "OPTIMAL",
+      "non_star": false
+    },
+    {
+      "n": 16,
+      "ye": 110,
+      "name": "bigblock_k14",
+      "block_sizes": {
+        "14": 1
+      },
+      "base": 82,
+      "n_compat": 196,
+      "added": 28,
+      "total": 110,
+      "ub": 110,
+      "status": "OPTIMAL",
+      "non_star": false
+    },
+    {
+      "n": 17,
+      "ye": 125,
+      "name": "bigblock_k6",
+      "block_sizes": {
+        "6": 1,
+        "5": 3,
+        "4": 11
+      },
+      "base": 85,
+      "n_compat": 11,
+      "added": 8,
+      "total": 93,
+      "ub": 93,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 17,
+      "ye": 125,
+      "name": "bigblock_k7",
+      "block_sizes": {
+        "7": 1,
+        "5": 3,
+        "4": 9
+      },
+      "base": 83,
+      "n_compat": 8,
+      "added": 3,
+      "total": 86,
+      "ub": 86,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 17,
+      "ye": 125,
+      "name": "bigblock_k8",
+      "block_sizes": {
+        "8": 1,
+        "5": 2,
+        "4": 7
+      },
+      "base": 71,
+      "n_compat": 66,
+      "added": 13,
+      "total": 84,
+      "ub": 84,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 17,
+      "ye": 125,
+      "name": "bigblock_k13",
+      "block_sizes": {
+        "13": 1,
+        "5": 1
+      },
+      "base": 80,
+      "n_compat": 48,
+      "added": 12,
+      "total": 92,
+      "ub": 92,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 17,
+      "ye": 125,
+      "name": "bigblock_k14",
+      "block_sizes": {
+        "14": 1,
+        "4": 1
+      },
+      "base": 86,
+      "n_compat": 42,
+      "added": 39,
+      "total": 125,
+      "ub": 125,
+      "status": "OPTIMAL",
+      "non_star": false
+    },
+    {
+      "n": 17,
+      "ye": 125,
+      "name": "bigblock_k15",
+      "block_sizes": {
+        "15": 1
+      },
+      "base": 95,
+      "n_compat": 225,
+      "added": 30,
+      "total": 125,
+      "ub": 125,
+      "status": "OPTIMAL",
+      "non_star": false
+    },
+    {
+      "n": 18,
+      "ye": 141,
+      "name": "bigblock_k6",
+      "block_sizes": {
+        "6": 1,
+        "5": 5,
+        "4": 11
+      },
+      "base": 105,
+      "n_compat": 18,
+      "added": 7,
+      "total": 112,
+      "ub": 112,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 18,
+      "ye": 141,
+      "name": "bigblock_k7",
+      "block_sizes": {
+        "7": 1,
+        "5": 5,
+        "4": 7
+      },
+      "base": 95,
+      "n_compat": 19,
+      "added": 9,
+      "total": 104,
+      "ub": 104,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 18,
+      "ye": 141,
+      "name": "bigblock_k9",
+      "block_sizes": {
+        "9": 1,
+        "5": 2,
+        "4": 7
+      },
+      "base": 78,
+      "n_compat": 87,
+      "added": 10,
+      "total": 88,
+      "ub": 88,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 18,
+      "ye": 141,
+      "name": "bigblock_k14",
+      "block_sizes": {
+        "14": 1,
+        "5": 1
+      },
+      "base": 92,
+      "n_compat": 58,
+      "added": 13,
+      "total": 105,
+      "ub": 105,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 18,
+      "ye": 141,
+      "name": "bigblock_k15",
+      "block_sizes": {
+        "15": 1,
+        "4": 1
+      },
+      "base": 99,
+      "n_compat": 48,
+      "added": 42,
+      "total": 141,
+      "ub": 141,
+      "status": "OPTIMAL",
+      "non_star": false
+    },
+    {
+      "n": 18,
+      "ye": 141,
+      "name": "bigblock_k16",
+      "block_sizes": {
+        "16": 1
+      },
+      "base": 110,
+      "n_compat": 256,
+      "added": 31,
+      "total": 141,
+      "ub": 141,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 19,
+      "ye": 159,
+      "name": "bigblock_k6",
+      "block_sizes": {
+        "6": 1,
+        "5": 7,
+        "4": 12
+      },
+      "base": 129,
+      "n_compat": 0,
+      "added": 0,
+      "total": 129,
+      "ub": 129,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 19,
+      "ye": 159,
+      "name": "bigblock_k7",
+      "block_sizes": {
+        "7": 1,
+        "5": 6,
+        "4": 9
+      },
+      "base": 113,
+      "n_compat": 10,
+      "added": 5,
+      "total": 118,
+      "ub": 118,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 19,
+      "ye": 159,
+      "name": "bigblock_k9",
+      "block_sizes": {
+        "9": 1,
+        "5": 3,
+        "4": 9
+      },
+      "base": 96,
+      "n_compat": 59,
+      "added": 7,
+      "total": 103,
+      "ub": 103,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 19,
+      "ye": 159,
+      "name": "bigblock_k15",
+      "block_sizes": {
+        "15": 1,
+        "5": 1
+      },
+      "base": 105,
+      "n_compat": 68,
+      "added": 14,
+      "total": 119,
+      "ub": 119,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 19,
+      "ye": 159,
+      "name": "bigblock_k16",
+      "block_sizes": {
+        "16": 1,
+        "4": 1
+      },
+      "base": 114,
+      "n_compat": 45,
+      "added": 45,
+      "total": 159,
+      "ub": 159,
+      "status": "OPTIMAL",
+      "non_star": false
+    },
+    {
+      "n": 19,
+      "ye": 159,
+      "name": "bigblock_k17",
+      "block_sizes": {
+        "17": 1
+      },
+      "base": 125,
+      "n_compat": 289,
+      "added": 34,
+      "total": 159,
+      "ub": 159,
+      "status": "OPTIMAL",
+      "non_star": false
+    },
+    {
+      "n": 10,
+      "ye": 39,
+      "name": "ag23_lifted_r1",
+      "block_sizes": {
+        "4": 3,
+        "3": 9
+      },
+      "base": 21,
+      "n_compat": 0,
+      "added": 0,
+      "total": 21,
+      "ub": 21,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 11,
+      "ye": 48,
+      "name": "ag23_lifted_r2",
+      "block_sizes": {
+        "4": 6,
+        "3": 6
+      },
+      "base": 30,
+      "n_compat": 0,
+      "added": 0,
+      "total": 30,
+      "ub": 30,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 12,
+      "ye": 58,
+      "name": "ag23_lifted_r3",
+      "block_sizes": {
+        "4": 9,
+        "3": 4
+      },
+      "base": 40,
+      "n_compat": 0,
+      "added": 0,
+      "total": 40,
+      "ub": 40,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 13,
+      "ye": 70,
+      "name": "ag23_lifted_r4",
+      "block_sizes": {
+        "4": 13
+      },
+      "base": 52,
+      "n_compat": 0,
+      "added": 0,
+      "total": 52,
+      "ub": 52,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 15,
+      "ye": 95,
+      "name": "td35_lifted_r0",
+      "block_sizes": {
+        "5": 3,
+        "3": 25
+      },
+      "base": 55,
+      "n_compat": 300,
+      "added": 17,
+      "total": 72,
+      "ub": 82,
+      "status": "TIME_LIMIT",
+      "non_star": true
+    },
+    {
+      "n": 16,
+      "ye": 110,
+      "name": "td35_lifted_r1",
+      "block_sizes": {
+        "5": 3,
+        "4": 5,
+        "3": 20
+      },
+      "base": 70,
+      "n_compat": 0,
+      "added": 0,
+      "total": 70,
+      "ub": 70,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 17,
+      "ye": 125,
+      "name": "td35_lifted_r2",
+      "block_sizes": {
+        "5": 3,
+        "4": 10,
+        "3": 15
+      },
+      "base": 85,
+      "n_compat": 0,
+      "added": 0,
+      "total": 85,
+      "ub": 85,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 18,
+      "ye": 141,
+      "name": "td35_lifted_r3",
+      "block_sizes": {
+        "5": 3,
+        "4": 15,
+        "3": 11
+      },
+      "base": 101,
+      "n_compat": 0,
+      "added": 0,
+      "total": 101,
+      "ub": 101,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 19,
+      "ye": 159,
+      "name": "td35_lifted_r4",
+      "block_sizes": {
+        "5": 3,
+        "4": 21,
+        "3": 5
+      },
+      "base": 119,
+      "n_compat": 0,
+      "added": 0,
+      "total": 119,
+      "ub": 119,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 15,
+      "ye": 95,
+      "name": "kts15_lifted_r0",
+      "block_sizes": {
+        "3": 35
+      },
+      "base": 35,
+      "n_compat": 420,
+      "added": 15,
+      "total": 50,
+      "ub": 50,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 16,
+      "ye": 110,
+      "name": "kts15_lifted_r1",
+      "block_sizes": {
+        "4": 5,
+        "3": 30
+      },
+      "base": 50,
+      "n_compat": 60,
+      "added": 15,
+      "total": 65,
+      "ub": 65,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 17,
+      "ye": 125,
+      "name": "kts15_lifted_r2",
+      "block_sizes": {
+        "4": 10,
+        "3": 25
+      },
+      "base": 65,
+      "n_compat": 0,
+      "added": 0,
+      "total": 65,
+      "ub": 65,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 18,
+      "ye": 141,
+      "name": "kts15_lifted_r3",
+      "block_sizes": {
+        "4": 15,
+        "3": 21
+      },
+      "base": 81,
+      "n_compat": 0,
+      "added": 0,
+      "total": 81,
+      "ub": 81,
+      "status": "OPTIMAL",
+      "non_star": true
+    },
+    {
+      "n": 19,
+      "ye": 159,
+      "name": "kts15_lifted_r4",
+      "block_sizes": {
+        "4": 21,
+        "3": 15
+      },
+      "base": 99,
+      "n_compat": 0,
+      "added": 0,
+      "total": 99,
+      "ub": 99,
+      "status": "OPTIMAL",
+      "non_star": true
+    }
+  ],
+  "summary": {
+    "10": {
+      "total": 29,
+      "ye": 39,
+      "gap": 10,
+      "name": "k5k4_packing_comp",
+      "non_star": true,
+      "max_deg": 16,
+      "seed_path": "search/designs/seeds/seed_n10_approach2_29.json"
+    },
+    "11": {
+      "total": 35,
+      "ye": 48,
+      "gap": 13,
+      "name": "k5_packing_comp",
+      "non_star": true,
+      "max_deg": 11,
+      "seed_path": "search/designs/seeds/seed_n11_approach2_35.json"
+    },
+    "12": {
+      "total": 58,
+      "ye": 58,
+      "gap": 0,
+      "name": "bigblock_k10",
+      "non_star": true,
+      "max_deg": 54,
+      "seed_path": "search/designs/seeds/seed_n12_approach2_58.json"
+    },
+    "13": {
+      "total": 52,
+      "ye": 70,
+      "gap": 18,
+      "name": "ag23_lifted_r4",
+      "non_star": true,
+      "max_deg": 12,
+      "seed_path": "search/designs/seeds/seed_n13_approach2_52.json"
+    },
+    "14": {
+      "total": 64,
+      "ye": 82,
+      "gap": 18,
+      "name": "k5_packing_comp",
+      "non_star": true,
+      "max_deg": 16,
+      "seed_path": "search/designs/seeds/seed_n14_approach2_64.json"
+    },
+    "15": {
+      "total": 95,
+      "ye": 95,
+      "gap": 0,
+      "name": "bigblock_k13",
+      "non_star": true,
+      "max_deg": 90,
+      "seed_path": "search/designs/seeds/seed_n15_approach2_95.json"
+    },
+    "16": {
+      "total": 88,
+      "ye": 110,
+      "gap": 22,
+      "name": "k5k4_packing_comp",
+      "non_star": true,
+      "max_deg": 18,
+      "seed_path": "search/designs/seeds/seed_n16_approach2_88.json"
+    },
+    "17": {
+      "total": 108,
+      "ye": 125,
+      "gap": 17,
+      "name": "k5_packing_comp",
+      "non_star": true,
+      "max_deg": 20,
+      "seed_path": "search/designs/seeds/seed_n17_approach2_108.json"
+    },
+    "18": {
+      "total": 141,
+      "ye": 141,
+      "gap": 0,
+      "name": "bigblock_k16",
+      "non_star": true,
+      "max_deg": 135,
+      "seed_path": "search/designs/seeds/seed_n18_approach2_141.json"
+    },
+    "19": {
+      "total": 137,
+      "ye": 159,
+      "gap": 22,
+      "name": "k5_packing_comp",
+      "non_star": true,
+      "max_deg": 25,
+      "seed_path": "search/designs/seeds/seed_n19_approach2_137.json"
+    }
+  }
+}

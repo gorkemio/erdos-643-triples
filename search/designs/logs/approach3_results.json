@@ -1,0 +1,706 @@
+{
+  "results": [
+    {
+      "n": 12,
+      "ye": 58,
+      "name": "sunflower_nonstar",
+      "total": 58,
+      "non_star": true,
+      "max_deg": 54,
+      "deg_seq": [
+        54,
+        12,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        10,
+        10
+      ],
+      "n_compat": 0,
+      "status": "OPTIMAL",
+      "promoted": null,
+      "cand_path": "search/designs/candidates/t3_n12_sunflower_nonstar_58.json"
+    },
+    {
+      "n": 15,
+      "ye": 95,
+      "name": "sunflower_nonstar",
+      "total": 95,
+      "non_star": true,
+      "max_deg": 90,
+      "deg_seq": [
+        90,
+        15,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        13,
+        13
+      ],
+      "n_compat": 0,
+      "status": "OPTIMAL",
+      "promoted": null,
+      "cand_path": "search/designs/candidates/t3_n15_sunflower_nonstar_95.json"
+    },
+    {
+      "n": 18,
+      "ye": 141,
+      "name": "sunflower_nonstar",
+      "total": 141,
+      "non_star": true,
+      "max_deg": 135,
+      "deg_seq": [
+        135,
+        18,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        16,
+        16
+      ],
+      "n_compat": 0,
+      "status": "OPTIMAL",
+      "promoted": null,
+      "cand_path": "search/designs/candidates/t3_n18_sunflower_nonstar_141.json"
+    },
+    {
+      "n": 10,
+      "ye": 39,
+      "name": "near_star_w6",
+      "total": 38,
+      "ub": 38,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 10,
+      "ye": 39,
+      "name": "near_star_w7",
+      "total": 38,
+      "ub": 38,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 10,
+      "ye": 39,
+      "name": "near_star_w8",
+      "total": 38,
+      "ub": 38,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 11,
+      "ye": 48,
+      "name": "near_star_w6",
+      "total": 47,
+      "ub": 47,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 11,
+      "ye": 48,
+      "name": "near_star_w7",
+      "total": 47,
+      "ub": 47,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 11,
+      "ye": 48,
+      "name": "near_star_w8",
+      "total": 47,
+      "ub": 47,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 12,
+      "ye": 58,
+      "name": "near_star_w6",
+      "total": 58,
+      "ub": 58,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 12,
+      "ye": 58,
+      "name": "near_star_w7",
+      "total": 58,
+      "ub": 58,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 12,
+      "ye": 58,
+      "name": "near_star_w8",
+      "total": 58,
+      "ub": 58,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 13,
+      "ye": 70,
+      "name": "near_star_w6",
+      "total": 69,
+      "ub": 69,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 13,
+      "ye": 70,
+      "name": "near_star_w7",
+      "total": 69,
+      "ub": 69,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 13,
+      "ye": 70,
+      "name": "near_star_w8",
+      "total": 69,
+      "ub": 69,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 14,
+      "ye": 82,
+      "name": "near_star_w6",
+      "total": 81,
+      "ub": 81,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 14,
+      "ye": 82,
+      "name": "near_star_w7",
+      "total": 81,
+      "ub": 81,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 14,
+      "ye": 82,
+      "name": "near_star_w8",
+      "total": 81,
+      "ub": 81,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 15,
+      "ye": 95,
+      "name": "near_star_w6",
+      "total": 95,
+      "ub": 95,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 15,
+      "ye": 95,
+      "name": "near_star_w7",
+      "total": 95,
+      "ub": 95,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 15,
+      "ye": 95,
+      "name": "near_star_w8",
+      "total": 95,
+      "ub": 95,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 16,
+      "ye": 110,
+      "name": "near_star_w6",
+      "total": 109,
+      "ub": 109,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 16,
+      "ye": 110,
+      "name": "near_star_w7",
+      "total": 109,
+      "ub": 109,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 16,
+      "ye": 110,
+      "name": "near_star_w8",
+      "total": 109,
+      "ub": 109,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 17,
+      "ye": 125,
+      "name": "near_star_w6",
+      "total": 124,
+      "ub": 124,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 17,
+      "ye": 125,
+      "name": "near_star_w7",
+      "total": 124,
+      "ub": 124,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 17,
+      "ye": 125,
+      "name": "near_star_w8",
+      "total": 124,
+      "ub": 124,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 18,
+      "ye": 141,
+      "name": "near_star_w6",
+      "total": 141,
+      "ub": 141,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 18,
+      "ye": 141,
+      "name": "near_star_w7",
+      "total": 141,
+      "ub": 141,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 18,
+      "ye": 141,
+      "name": "near_star_w8",
+      "total": 141,
+      "ub": 141,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 19,
+      "ye": 159,
+      "name": "near_star_w6",
+      "total": 158,
+      "ub": 158,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 19,
+      "ye": 159,
+      "name": "near_star_w7",
+      "total": 158,
+      "ub": 158,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 19,
+      "ye": 159,
+      "name": "near_star_w8",
+      "total": 158,
+      "ub": 158,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 10,
+      "ye": 39,
+      "name": "cyclic_overlap5",
+      "shifts": [
+        0,
+        1,
+        2,
+        6,
+        9
+      ],
+      "pool": 90,
+      "ilp_total": 32,
+      "total": 35,
+      "non_star": true,
+      "status": "TIME_LIMIT"
+    },
+    {
+      "n": 11,
+      "ye": 48,
+      "name": "cyclic_overlap5",
+      "shifts": [
+        0,
+        4,
+        5,
+        8,
+        9
+      ],
+      "pool": 99,
+      "ilp_total": 35,
+      "total": 39,
+      "non_star": true,
+      "status": "TIME_LIMIT"
+    },
+    {
+      "n": 12,
+      "ye": 58,
+      "name": "cyclic_overlap5",
+      "shifts": [
+        0,
+        3,
+        8,
+        9,
+        11
+      ],
+      "pool": 108,
+      "ilp_total": 39,
+      "total": 40,
+      "non_star": true,
+      "status": "TIME_LIMIT"
+    },
+    {
+      "n": 13,
+      "ye": 70,
+      "name": "cyclic_overlap5",
+      "shifts": [
+        0,
+        5,
+        6,
+        8,
+        9
+      ],
+      "pool": 130,
+      "ilp_total": 48,
+      "total": 50,
+      "non_star": true,
+      "status": "TIME_LIMIT"
+    },
+    {
+      "n": 14,
+      "ye": 82,
+      "name": "cyclic_overlap5",
+      "shifts": [
+        0,
+        4,
+        9,
+        10,
+        11
+      ],
+      "pool": 140,
+      "ilp_total": 53,
+      "total": 54,
+      "non_star": true,
+      "status": "TIME_LIMIT"
+    },
+    {
+      "n": 15,
+      "ye": 95,
+      "name": "cyclic_overlap5",
+      "shifts": [
+        0,
+        8,
+        9,
+        11,
+        14
+      ],
+      "pool": 150,
+      "ilp_total": 63,
+      "total": 65,
+      "non_star": true,
+      "status": "TIME_LIMIT"
+    },
+    {
+      "n": 16,
+      "ye": 110,
+      "name": "cyclic_overlap5",
+      "shifts": [
+        0,
+        2,
+        3,
+        10,
+        15
+      ],
+      "pool": 160,
+      "ilp_total": 75,
+      "total": 75,
+      "non_star": true,
+      "status": "TIME_LIMIT"
+    },
+    {
+      "n": 10,
+      "ye": 39,
+      "name": "double_star_hybrid",
+      "pool": 75,
+      "total": 38,
+      "ub": 38,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 11,
+      "ye": 48,
+      "name": "double_star_hybrid",
+      "pool": 93,
+      "total": 47,
+      "ub": 50,
+      "non_star": true,
+      "status": "TIME_LIMIT"
+    },
+    {
+      "n": 12,
+      "ye": 58,
+      "name": "double_star_hybrid",
+      "pool": 121,
+      "total": 57,
+      "ub": 67,
+      "non_star": true,
+      "status": "TIME_LIMIT"
+    },
+    {
+      "n": 13,
+      "ye": 70,
+      "name": "double_star_hybrid",
+      "pool": 142,
+      "total": 69,
+      "ub": 80,
+      "non_star": true,
+      "status": "TIME_LIMIT"
+    },
+    {
+      "n": 14,
+      "ye": 82,
+      "name": "double_star_hybrid",
+      "pool": 166,
+      "total": 81,
+      "ub": 95,
+      "non_star": true,
+      "status": "TIME_LIMIT"
+    },
+    {
+      "n": 15,
+      "ye": 95,
+      "name": "double_star_hybrid",
+      "pool": 191,
+      "total": 94,
+      "ub": 110,
+      "non_star": true,
+      "status": "TIME_LIMIT"
+    },
+    {
+      "n": 19,
+      "ye": 159,
+      "name": "n19_unfreeze_inf0_lines_keep4",
+      "fixed": 112,
+      "n_compat": 169,
+      "added": 41,
+      "total": 153,
+      "ub": 153,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 19,
+      "ye": 159,
+      "name": "n19_unfreeze_inf0_and_b4",
+      "fixed": 80,
+      "n_compat": 249,
+      "added": 73,
+      "total": 153,
+      "ub": 153,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 19,
+      "ye": 159,
+      "name": "n19_keep_8x5_drop_inf0_and_b3",
+      "fixed": 96,
+      "n_compat": 185,
+      "added": 57,
+      "total": 153,
+      "ub": 153,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 18,
+      "ye": 141,
+      "name": "n18_unfreeze_vmin_lines",
+      "fixed": 94,
+      "n_compat": 150,
+      "added": 35,
+      "total": 129,
+      "ub": 129,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 18,
+      "ye": 141,
+      "name": "n18_unfreeze_vmax_lines",
+      "fixed": 92,
+      "n_compat": 151,
+      "added": 37,
+      "total": 129,
+      "ub": 129,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 17,
+      "ye": 125,
+      "name": "n17_unfreeze_vmin_lines",
+      "fixed": 76,
+      "n_compat": 134,
+      "added": 32,
+      "total": 108,
+      "ub": 108,
+      "non_star": true,
+      "status": "OPTIMAL"
+    },
+    {
+      "n": 16,
+      "ye": 110,
+      "name": "ag24_keep_15_lines_of_4",
+      "fixed": 60,
+      "n_compat": 20,
+      "added": 20,
+      "total": 80,
+      "ub": 80,
+      "non_star": true,
+      "status": "OPTIMAL"
+    }
+  ],
+  "summary": {
+    "10": {
+      "total": 38,
+      "ye": 39,
+      "gap": 1,
+      "name": "near_star_w6",
+      "max_deg": 35,
+      "seed_path": "search/designs/seeds/seed_n10_approach3_38.json"
+    },
+    "11": {
+      "total": 47,
+      "ye": 48,
+      "gap": 1,
+      "name": "near_star_w6",
+      "max_deg": 44,
+      "seed_path": "search/designs/seeds/seed_n11_approach3_47.json"
+    },
+    "12": {
+      "total": 58,
+      "ye": 58,
+      "gap": 0,
+      "name": "sunflower_nonstar",
+      "max_deg": 54,
+      "seed_path": "search/designs/seeds/seed_n12_approach3_58.json"
+    },
+    "13": {
+      "total": 69,
+      "ye": 70,
+      "gap": 1,
+      "name": "near_star_w6",
+      "max_deg": 65,
+      "seed_path": "search/designs/seeds/seed_n13_approach3_69.json"
+    },
+    "14": {
+      "total": 81,
+      "ye": 82,
+      "gap": 1,
+      "name": "near_star_w6",
+      "max_deg": 76,
+      "seed_path": "search/designs/seeds/seed_n14_approach3_81.json"
+    },
+    "15": {
+      "total": 95,
+      "ye": 95,
+      "gap": 0,
+      "name": "sunflower_nonstar",
+      "max_deg": 90,
+      "seed_path": "search/designs/seeds/seed_n15_approach3_95.json"
+    },
+    "16": {
+      "total": 109,
+      "ye": 110,
+      "gap": 1,
+      "name": "near_star_w6",
+      "max_deg": 104,
+      "seed_path": "search/designs/seeds/seed_n16_approach3_109.json"
+    },
+    "17": {
+      "total": 124,
+      "ye": 125,
+      "gap": 1,
+      "name": "near_star_w6",
+      "max_deg": 119,
+      "seed_path": "search/designs/seeds/seed_n17_approach3_124.json"
+    },
+    "18": {
+      "total": 141,
+      "ye": 141,
+      "gap": 0,
+      "name": "sunflower_nonstar",
+      "max_deg": 135,
+      "seed_path": "search/designs/seeds/seed_n18_approach3_141.json"
+    },
+    "19": {
+      "total": 158,
+      "ye": 159,
+      "gap": 1,
+      "name": "near_star_w6",
+      "max_deg": 152,
+      "seed_path": "search/designs/seeds/seed_n19_approach3_158.json"
+    }
+  }
+}

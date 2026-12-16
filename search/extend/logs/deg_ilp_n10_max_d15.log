@@ -1,0 +1,74 @@
+MIP has 2714 rows; 2220 cols; 21024 nonzeros; 120 integer variables (120 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [1e+00, 1e+00]
+  Bound   [1e+00, 1e+00] (continuous)
+  Bound   [1e+00, 1e+00] (non-continuous)
+  RHS     [1e+00, 3e+01]
+Presolving model
+2714 rows, 2220 cols, 21024 nonzeros 0s
+2714 rows, 2220 cols, 21024 nonzeros 0s
+Presolve reductions: rows 2714(-0); columns 2220(-0); nonzeros 21024(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   2714 rows
+   2220 cols (120 binary, 0 integer, 0 implied int., 2100 continuous, 0 domain fixed)
+   21024 nonzeros
+   Thread count: 12 available cores, 12 logical processors, using up to 2 workers across 2 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   inf             27                 Large        0      0      0         0     0.1s
+         0       0         0   0.00%   42.85714286     27                58.73%        0      0      3       175     0.1s
+       202      31        87   0.02%   42.85714286     27                58.73%     2935     57    933    100711     7.0s
+       804     103       352   0.03%   42.85714286     27                58.73%     2990     57   3279    274113    16.0s
+ T    1004     123       437   0.03%   42.85714286     28                53.06%     2990     65   3279    289322    17.2s
+      1408     171       614   0.04%   42.85714286     28                53.06%     2703     78   5343    437919    22.9s
+
+Restarting search from the root node
+Model after restart has 2714 rows, 2220 cols (120 bin., 0 int., 0 impl., 2100 cont., 0 dom.fix.), and 21024 nonzeros
+
+      2015       0         0   0.00%   42.85714286     28                53.06%       65      0      0    495890    25.5s
+      2015       0         0   0.00%   42.85714286     28                53.06%       65     36      8    496027    25.5s
+      2742     100       315   0.01%   42.85714286     28                53.06%     3035    132   2899    583758    30.7s
+      3542     190       670   0.02%   42.85714286     28                53.06%     2690    110   5565    789454    37.8s
+
+Restarting search from the root node
+Model after restart has 2714 rows, 2220 cols (120 bin., 0 int., 0 impl., 2100 cont., 0 dom.fix.), and 21024 nonzeros
+
+      4146       0         0   0.00%   42.85714286     28                53.06%      135      0      0    856804    40.5s
+      4146       0         0   0.00%   42              28                50.00%      135     50      6    857004    40.6s
+      4710      77       246   0.02%   42              28                50.00%     3738    116   1437    933040    45.0s
+
+Solving report
+  Status            Time limit reached
+  Primal bound      28
+  Dual bound        42
+  Gap               50%
+  P-D integral      24.78
+  Solution status   feasible
+                    28 (objective)
+  Timing            45.00
+                    0.34 (Presolve)
+                        MIP    time [calls] = 0.03 [1]
+                        subMIP time [calls] = 0.31 [69]
+                    44.66 (Solve)
+                        MIP    time [calls] = 32.91 [1]
+                        subMIP time [calls] = 11.75 [68]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [69]
+  Max sub-MIP depth 14
+  Nodes             4710
+  Repair LPs        0
+  LP iterations     933040
+                    88578 (strong br.)
+                    17666 (separation)
+                    382270 (heuristics)

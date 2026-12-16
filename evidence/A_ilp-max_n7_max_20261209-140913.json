@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-09 14:09:13",
+ "deps": {},
+ "details": {
+  "code_sha": "31bc34b8c82521ca1d336c95506b4bb7fda267f304bc1819468e0c372641bb37",
+  "log": "ws643/lineA_ilp/logs/max_n7_20261209-140913.log",
+  "log_sha256": "0ec0a9642dab1211ce4116b38275d615c7b17bde81a2fd83c0660b51f1312988",
+  "nodes": 3,
+  "seconds": 0.14809791697189212,
+  "solver": "HiGHS 1.16.0",
+  "threads": 8
+ },
+ "line": "A",
+ "m": null,
+ "method": "ilp-max",
+ "n": 7,
+ "result": "OPTIMAL",
+ "schema": 2,
+ "signature": "23e7abe4d3f2f576d9b466857f99711f75afd50a1f464b7eca96017e539661e9",
+ "t": 3,
+ "upper": 17
+}

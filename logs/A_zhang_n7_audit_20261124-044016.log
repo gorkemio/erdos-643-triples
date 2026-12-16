@@ -1,0 +1,61 @@
+MIP has 393 rows; 147 cols; 1155 nonzeros; 77 integer variables (77 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [1e+00, 2e+00]
+  Bound   [1e+00, 1e+00] (continuous)
+  Bound   [1e+00, 1e+00] (non-continuous)
+  RHS     [1e+00, 2e+01]
+Presolving model
+393 rows, 147 cols, 1155 nonzeros 0s
+393 rows, 147 cols, 1155 nonzeros 0s
+Presolve reductions: rows 393(-0); columns 147(-0); nonzeros 1155(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   393 rows
+   147 cols (77 binary, 0 integer, 0 implied int., 70 continuous, 0 domain fixed)
+   1155 nonzeros
+   Thread count: 12 available cores, 12 logical processors, using up to 8 workers across 8 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ J       0       0         0   0.00%   inf             -0                 Large        0      0      0         0     0.0s
+         0       0         0   0.00%   23.8            -0                 Large        0      0      2        97     0.0s
+
+Symmetry detection completed in 0.0s
+Found 6 generator(s)
+
+      3525       0      1770 100.00%   -0              -0                 0.00%     2812     34   7154    144029     2.6s
+
+Solving report
+  Status            Optimal
+  Primal bound      8.28874006468e-14
+  Dual bound        8.28874006468e-14
+  Gap               0%
+  P-D integral      2.65
+  Solution status   feasible
+                    8.28874006468e-14 (objective)
+                    5.95079541199e-14 (integrality violation)
+  Timing            2.65
+                    0.01 (Presolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.01 [6]
+                    2.64 (Solve)
+                        MIP    time [calls] = 2.34 [1]
+                        subMIP time [calls] = 0.30 [6]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [6]
+  Max sub-MIP depth 4
+  Nodes             3525
+  Repair LPs        0
+  LP iterations     144029
+                    34713 (strong br.)
+                    9572 (separation)
+                    8755 (heuristics)

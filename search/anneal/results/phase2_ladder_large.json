@@ -1,0 +1,1461 @@
+[
+  {
+    "n": 19,
+    "seed_name": "seed_n19_approach1_153_reg",
+    "max_deg_cap": 34,
+    "start_m": 153,
+    "best_m": 153,
+    "gain": 0,
+    "max_deg": 25,
+    "deg_seq": [
+      25,
+      25,
+      25,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24
+    ],
+    "is_non_star": true,
+    "elapsed_s": 52.17,
+    "history": [
+      {
+        "rung": 154,
+        "ok": false,
+        "best_V": 15,
+        "attempt": 1
+      }
+    ],
+    "final_saved": null,
+    "verify_out": ""
+  },
+  {
+    "n": 19,
+    "seed_name": "seed_n19_approach1_153_mid",
+    "max_deg_cap": 76,
+    "start_m": 153,
+    "best_m": 153,
+    "gain": 0,
+    "max_deg": 25,
+    "deg_seq": [
+      25,
+      25,
+      25,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24
+    ],
+    "is_non_star": true,
+    "elapsed_s": 52.34,
+    "history": [
+      {
+        "rung": 154,
+        "ok": false,
+        "best_V": 15,
+        "attempt": 1
+      }
+    ],
+    "final_saved": null,
+    "verify_out": ""
+  },
+  {
+    "n": 19,
+    "seed_name": "seed_n19_approach2_137_reg",
+    "max_deg_cap": 34,
+    "start_m": 137,
+    "best_m": 153,
+    "gain": 16,
+    "max_deg": 25,
+    "deg_seq": [
+      25,
+      25,
+      25,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24
+    ],
+    "is_non_star": true,
+    "elapsed_s": 50.84,
+    "history": [
+      {
+        "rung": 138,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 2.705,
+        "max_deg": 24
+      },
+      {
+        "rung": 139,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 24
+      },
+      {
+        "rung": 140,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 24
+      },
+      {
+        "rung": 141,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 24
+      },
+      {
+        "rung": 142,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 24
+      },
+      {
+        "rung": 143,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 24
+      },
+      {
+        "rung": 144,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 24
+      },
+      {
+        "rung": 145,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.002,
+        "max_deg": 24
+      },
+      {
+        "rung": 146,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 147,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 148,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 149,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 150,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 151,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 152,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 153,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 154,
+        "ok": false,
+        "best_V": 15,
+        "attempt": 1
+      }
+    ],
+    "final_saved": "search/anneal/candidates/t3_n19_ladder_seed_n19_approach2_137_reg_cap34_153.json",
+    "verify_out": "[ OK ] search/anneal/candidates/t3_n19_ladder_seed_n19_approach2_137_reg_cap34_153.json: n=19 t=3 kenar=153  (y\u0131ld\u0131z+e\u015fleme 159, kenar < s\u0131n\u0131r)\n       |E|=153  |shadow|=171  |D|=168  2|E|-|shadow|-|D|=-33"
+  },
+  {
+    "n": 19,
+    "seed_name": "seed_n19_approach1_153_free",
+    "max_deg_cap": 152,
+    "start_m": 153,
+    "best_m": 153,
+    "gain": 0,
+    "max_deg": 25,
+    "deg_seq": [
+      25,
+      25,
+      25,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24
+    ],
+    "is_non_star": true,
+    "elapsed_s": 93.17,
+    "history": [
+      {
+        "rung": 154,
+        "ok": false,
+        "best_V": 15,
+        "attempt": 1
+      }
+    ],
+    "final_saved": null,
+    "verify_out": ""
+  },
+  {
+    "n": 19,
+    "seed_name": "seed_n19_approach2_137_mid",
+    "max_deg_cap": 76,
+    "start_m": 137,
+    "best_m": 153,
+    "gain": 16,
+    "max_deg": 25,
+    "deg_seq": [
+      25,
+      25,
+      25,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24
+    ],
+    "is_non_star": true,
+    "elapsed_s": 89.35,
+    "history": [
+      {
+        "rung": 138,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 1.797,
+        "max_deg": 25
+      },
+      {
+        "rung": 139,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 140,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 141,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 142,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 143,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 144,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 145,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 146,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 147,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 148,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.002,
+        "max_deg": 25
+      },
+      {
+        "rung": 149,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 150,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 151,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 152,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 153,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 154,
+        "ok": false,
+        "best_V": 15,
+        "attempt": 1
+      }
+    ],
+    "final_saved": "search/anneal/candidates/t3_n19_ladder_seed_n19_approach2_137_mid_cap76_153.json",
+    "verify_out": "[ OK ] search/anneal/candidates/t3_n19_ladder_seed_n19_approach2_137_mid_cap76_153.json: n=19 t=3 kenar=153  (y\u0131ld\u0131z+e\u015fleme 159, kenar < s\u0131n\u0131r)\n       |E|=153  |shadow|=171  |D|=168  2|E|-|shadow|-|D|=-33"
+  },
+  {
+    "n": 19,
+    "seed_name": "seed_n19_approach2_137_free",
+    "max_deg_cap": 152,
+    "start_m": 137,
+    "best_m": 153,
+    "gain": 16,
+    "max_deg": 25,
+    "deg_seq": [
+      25,
+      25,
+      25,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24
+    ],
+    "is_non_star": true,
+    "elapsed_s": 86.12,
+    "history": [
+      {
+        "rung": 138,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 1.377,
+        "max_deg": 24
+      },
+      {
+        "rung": 139,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 24
+      },
+      {
+        "rung": 140,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 24
+      },
+      {
+        "rung": 141,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.54,
+        "max_deg": 24
+      },
+      {
+        "rung": 142,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 24
+      },
+      {
+        "rung": 143,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.002,
+        "max_deg": 24
+      },
+      {
+        "rung": 144,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 145,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 146,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 147,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 148,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 149,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 150,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 151,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 152,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 153,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 25
+      },
+      {
+        "rung": 154,
+        "ok": false,
+        "best_V": 15,
+        "attempt": 1
+      }
+    ],
+    "final_saved": "search/anneal/candidates/t3_n19_ladder_seed_n19_approach2_137_free_cap152_153.json",
+    "verify_out": "[ OK ] search/anneal/candidates/t3_n19_ladder_seed_n19_approach2_137_free_cap152_153.json: n=19 t=3 kenar=153  (y\u0131ld\u0131z+e\u015fleme 159, kenar < s\u0131n\u0131r)\n       |E|=153  |shadow|=171  |D|=168  2|E|-|shadow|-|D|=-33"
+  },
+  {
+    "n": 18,
+    "seed_name": "seed_n18_approach1_129_reg",
+    "max_deg_cap": 32,
+    "start_m": 129,
+    "best_m": 129,
+    "gain": 0,
+    "max_deg": 22,
+    "deg_seq": [
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21
+    ],
+    "is_non_star": true,
+    "elapsed_s": 54.97,
+    "history": [
+      {
+        "rung": 130,
+        "ok": false,
+        "best_V": 9,
+        "attempt": 1
+      }
+    ],
+    "final_saved": null,
+    "verify_out": ""
+  },
+  {
+    "n": 18,
+    "seed_name": "seed_n18_approach1_129_mid",
+    "max_deg_cap": 68,
+    "start_m": 129,
+    "best_m": 129,
+    "gain": 0,
+    "max_deg": 22,
+    "deg_seq": [
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21
+    ],
+    "is_non_star": true,
+    "elapsed_s": 52.32,
+    "history": [
+      {
+        "rung": 130,
+        "ok": false,
+        "best_V": 9,
+        "attempt": 1
+      }
+    ],
+    "final_saved": null,
+    "verify_out": ""
+  },
+  {
+    "n": 18,
+    "seed_name": "seed_n18_approach1_129_free",
+    "max_deg_cap": 135,
+    "start_m": 129,
+    "best_m": 129,
+    "gain": 0,
+    "max_deg": 22,
+    "deg_seq": [
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21,
+      21
+    ],
+    "is_non_star": true,
+    "elapsed_s": 50.49,
+    "history": [
+      {
+        "rung": 130,
+        "ok": false,
+        "best_V": 9,
+        "attempt": 1
+      }
+    ],
+    "final_saved": null,
+    "verify_out": ""
+  },
+  {
+    "n": 17,
+    "seed_name": "seed_n17_approach1_108_reg",
+    "max_deg_cap": 31,
+    "start_m": 108,
+    "best_m": 108,
+    "gain": 0,
+    "max_deg": 20,
+    "deg_seq": [
+      20,
+      20,
+      20,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      18,
+      18
+    ],
+    "is_non_star": true,
+    "elapsed_s": 65.02,
+    "history": [
+      {
+        "rung": 109,
+        "ok": false,
+        "best_V": 6,
+        "attempt": 1
+      },
+      {
+        "rung": 109,
+        "ok": false,
+        "best_V": 6,
+        "attempt": 2
+      }
+    ],
+    "final_saved": null,
+    "verify_out": ""
+  },
+  {
+    "n": 17,
+    "seed_name": "seed_n17_approach1_108_mid",
+    "max_deg_cap": 60,
+    "start_m": 108,
+    "best_m": 108,
+    "gain": 0,
+    "max_deg": 20,
+    "deg_seq": [
+      20,
+      20,
+      20,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      18,
+      18
+    ],
+    "is_non_star": true,
+    "elapsed_s": 66.77,
+    "history": [
+      {
+        "rung": 109,
+        "ok": false,
+        "best_V": 6,
+        "attempt": 1
+      },
+      {
+        "rung": 109,
+        "ok": false,
+        "best_V": 6,
+        "attempt": 2
+      }
+    ],
+    "final_saved": null,
+    "verify_out": ""
+  },
+  {
+    "n": 17,
+    "seed_name": "seed_n17_approach1_108_free",
+    "max_deg_cap": 119,
+    "start_m": 108,
+    "best_m": 108,
+    "gain": 0,
+    "max_deg": 20,
+    "deg_seq": [
+      20,
+      20,
+      20,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      19,
+      18,
+      18
+    ],
+    "is_non_star": true,
+    "elapsed_s": 50.01,
+    "history": [
+      {
+        "rung": 109,
+        "ok": false,
+        "best_V": 6,
+        "attempt": 1
+      }
+    ],
+    "final_saved": null,
+    "verify_out": ""
+  },
+  {
+    "n": 16,
+    "seed_name": "seed_n16_approach1_90_reg",
+    "max_deg_cap": 29,
+    "start_m": 90,
+    "best_m": 90,
+    "gain": 0,
+    "max_deg": 17,
+    "deg_seq": [
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      15
+    ],
+    "is_non_star": true,
+    "elapsed_s": 55.66,
+    "history": [
+      {
+        "rung": 91,
+        "ok": false,
+        "best_V": 3,
+        "attempt": 1
+      },
+      {
+        "rung": 91,
+        "ok": false,
+        "best_V": 3,
+        "attempt": 2
+      }
+    ],
+    "final_saved": null,
+    "verify_out": ""
+  },
+  {
+    "n": 16,
+    "seed_name": "seed_n16_approach1_90_mid",
+    "max_deg_cap": 52,
+    "start_m": 90,
+    "best_m": 90,
+    "gain": 0,
+    "max_deg": 17,
+    "deg_seq": [
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      15
+    ],
+    "is_non_star": true,
+    "elapsed_s": 50.5,
+    "history": [
+      {
+        "rung": 91,
+        "ok": false,
+        "best_V": 3,
+        "attempt": 1
+      },
+      {
+        "rung": 91,
+        "ok": false,
+        "best_V": 3,
+        "attempt": 2
+      }
+    ],
+    "final_saved": null,
+    "verify_out": ""
+  },
+  {
+    "n": 16,
+    "seed_name": "seed_n16_approach1_90_free",
+    "max_deg_cap": 104,
+    "start_m": 90,
+    "best_m": 109,
+    "gain": 19,
+    "max_deg": 104,
+    "deg_seq": [
+      104,
+      16,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      14,
+      14,
+      14
+    ],
+    "is_non_star": true,
+    "elapsed_s": 50.37,
+    "history": [
+      {
+        "rung": 91,
+        "ok": true,
+        "algo": "ruin_recreate",
+        "t": 0.224,
+        "max_deg": 75
+      },
+      {
+        "rung": 92,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 78
+      },
+      {
+        "rung": 93,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 79
+      },
+      {
+        "rung": 94,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 81
+      },
+      {
+        "rung": 95,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 82
+      },
+      {
+        "rung": 96,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 85
+      },
+      {
+        "rung": 97,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 86
+      },
+      {
+        "rung": 98,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 87
+      },
+      {
+        "rung": 99,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 89
+      },
+      {
+        "rung": 100,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 90
+      },
+      {
+        "rung": 101,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 92
+      },
+      {
+        "rung": 102,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 93
+      },
+      {
+        "rung": 103,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 95
+      },
+      {
+        "rung": 104,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 96
+      },
+      {
+        "rung": 105,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 98
+      },
+      {
+        "rung": 106,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 99
+      },
+      {
+        "rung": 107,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 101
+      },
+      {
+        "rung": 108,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 102
+      },
+      {
+        "rung": 109,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 104
+      },
+      {
+        "rung": 110,
+        "ok": false,
+        "best_V": 2,
+        "attempt": 1
+      }
+    ],
+    "final_saved": "search/anneal/candidates/t3_n16_ladder_seed_n16_approach1_90_free_cap104_109.json",
+    "verify_out": "[ OK ] search/anneal/candidates/t3_n16_ladder_seed_n16_approach1_90_free_cap104_109.json: n=16 t=3 kenar=109  (y\u0131ld\u0131z+e\u015fleme 110, kenar < s\u0131n\u0131r)\n       |E|=109  |shadow|=120  |D|=119  2|E|-|shadow|-|D|=-21"
+  },
+  {
+    "n": 16,
+    "seed_name": "seed_n16_approach2_88_reg",
+    "max_deg_cap": 29,
+    "start_m": 88,
+    "best_m": 90,
+    "gain": 2,
+    "max_deg": 17,
+    "deg_seq": [
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      15
+    ],
+    "is_non_star": true,
+    "elapsed_s": 51.36,
+    "history": [
+      {
+        "rung": 89,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.49,
+        "max_deg": 17
+      },
+      {
+        "rung": 90,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 17
+      },
+      {
+        "rung": 91,
+        "ok": false,
+        "best_V": 3,
+        "attempt": 1
+      },
+      {
+        "rung": 91,
+        "ok": false,
+        "best_V": 3,
+        "attempt": 2
+      }
+    ],
+    "final_saved": "search/anneal/candidates/t3_n16_ladder_seed_n16_approach2_88_reg_cap29_90.json",
+    "verify_out": "[ OK ] search/anneal/candidates/t3_n16_ladder_seed_n16_approach2_88_reg_cap29_90.json: n=16 t=3 kenar=90  (y\u0131ld\u0131z+e\u015fleme 110, kenar < s\u0131n\u0131r)\n       |E|=90  |shadow|=120  |D|=90  2|E|-|shadow|-|D|=-30"
+  },
+  {
+    "n": 16,
+    "seed_name": "seed_n16_approach2_88_mid",
+    "max_deg_cap": 52,
+    "start_m": 88,
+    "best_m": 89,
+    "gain": 1,
+    "max_deg": 19,
+    "deg_seq": [
+      19,
+      18,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "is_non_star": true,
+    "elapsed_s": 50.05,
+    "history": [
+      {
+        "rung": 89,
+        "ok": true,
+        "algo": "ruin_recreate",
+        "t": 0.067,
+        "max_deg": 19
+      },
+      {
+        "rung": 90,
+        "ok": false,
+        "best_V": 4,
+        "attempt": 1
+      }
+    ],
+    "final_saved": "search/anneal/candidates/t3_n16_ladder_seed_n16_approach2_88_mid_cap52_89.json",
+    "verify_out": "[ OK ] search/anneal/candidates/t3_n16_ladder_seed_n16_approach2_88_mid_cap52_89.json: n=16 t=3 kenar=89  (y\u0131ld\u0131z+e\u015fleme 110, kenar < s\u0131n\u0131r)\n       |E|=89  |shadow|=119  |D|=98  2|E|-|shadow|-|D|=-39"
+  },
+  {
+    "n": 16,
+    "seed_name": "seed_n16_approach2_88_free",
+    "max_deg_cap": 104,
+    "start_m": 88,
+    "best_m": 89,
+    "gain": 1,
+    "max_deg": 19,
+    "deg_seq": [
+      19,
+      18,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "is_non_star": true,
+    "elapsed_s": 53.55,
+    "history": [
+      {
+        "rung": 89,
+        "ok": true,
+        "algo": "ruin_recreate",
+        "t": 0.116,
+        "max_deg": 19
+      },
+      {
+        "rung": 90,
+        "ok": false,
+        "best_V": 4,
+        "attempt": 1
+      }
+    ],
+    "final_saved": "search/anneal/candidates/t3_n16_ladder_seed_n16_approach2_88_free_cap104_89.json",
+    "verify_out": "[ OK ] search/anneal/candidates/t3_n16_ladder_seed_n16_approach2_88_free_cap104_89.json: n=16 t=3 kenar=89  (y\u0131ld\u0131z+e\u015fleme 110, kenar < s\u0131n\u0131r)\n       |E|=89  |shadow|=119  |D|=98  2|E|-|shadow|-|D|=-39"
+  },
+  {
+    "n": 15,
+    "seed_name": "seed_n15_approach1_79_reg",
+    "max_deg_cap": 28,
+    "start_m": 79,
+    "best_m": 79,
+    "gain": 0,
+    "max_deg": 16,
+    "deg_seq": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      15,
+      15,
+      15
+    ],
+    "is_non_star": true,
+    "elapsed_s": 51.04,
+    "history": [
+      {
+        "rung": 80,
+        "ok": false,
+        "best_V": 2,
+        "attempt": 1
+      },
+      {
+        "rung": 80,
+        "ok": false,
+        "best_V": 2,
+        "attempt": 2
+      }
+    ],
+    "final_saved": null,
+    "verify_out": ""
+  },
+  {
+    "n": 15,
+    "seed_name": "seed_n15_approach1_79_mid",
+    "max_deg_cap": 45,
+    "start_m": 79,
+    "best_m": 79,
+    "gain": 0,
+    "max_deg": 16,
+    "deg_seq": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      15,
+      15,
+      15
+    ],
+    "is_non_star": true,
+    "elapsed_s": 51.72,
+    "history": [
+      {
+        "rung": 80,
+        "ok": false,
+        "best_V": 2,
+        "attempt": 1
+      },
+      {
+        "rung": 80,
+        "ok": false,
+        "best_V": 2,
+        "attempt": 2
+      }
+    ],
+    "final_saved": null,
+    "verify_out": ""
+  },
+  {
+    "n": 15,
+    "seed_name": "seed_n15_approach1_79_free",
+    "max_deg_cap": 90,
+    "start_m": 79,
+    "best_m": 95,
+    "gain": 16,
+    "max_deg": 90,
+    "deg_seq": [
+      90,
+      15,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      13,
+      13
+    ],
+    "is_non_star": true,
+    "elapsed_s": 51.57,
+    "history": [
+      {
+        "rung": 80,
+        "ok": true,
+        "algo": "ruin_recreate",
+        "t": 0.192,
+        "max_deg": 75
+      },
+      {
+        "rung": 86,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.001,
+        "max_deg": 77
+      },
+      {
+        "rung": 87,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 78
+      },
+      {
+        "rung": 88,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 80
+      },
+      {
+        "rung": 89,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 81
+      },
+      {
+        "rung": 90,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 83
+      },
+      {
+        "rung": 91,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 84
+      },
+      {
+        "rung": 92,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 86
+      },
+      {
+        "rung": 93,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 87
+      },
+      {
+        "rung": 94,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 89
+      },
+      {
+        "rung": 95,
+        "ok": true,
+        "algo": "tabu_q0",
+        "t": 0.0,
+        "max_deg": 90
+      },
+      {
+        "rung": 96,
+        "ok": false,
+        "best_V": 3,
+        "attempt": 1
+      }
+    ],
+    "final_saved": "search/anneal/candidates/t3_n15_NONSTAR_YE_ladder_seed_n15_approach1_79_free_cap90_95.json",
+    "verify_out": "[ OK ] search/anneal/candidates/t3_n15_NONSTAR_YE_ladder_seed_n15_approach1_79_free_cap90_95.json: n=15 t=3 kenar=95  (y\u0131ld\u0131z+e\u015fleme 95, kenar = s\u0131n\u0131r)\n       |E|=95  |shadow|=105  |D|=105  2|E|-|shadow|-|D|=-20"
+  }
+]

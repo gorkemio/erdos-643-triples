@@ -1,0 +1,36 @@
+[
+  {
+    "n": 10,
+    "m": 40,
+    "known_g": {
+      "6": 11,
+      "7": 17,
+      "8": 23,
+      "9": 30
+    },
+    "status": "TIME_LIMIT",
+    "objective": null,
+    "dual_bound": null,
+    "solver": "HiGHS 1.16.0",
+    "nodes": 19502,
+    "seconds": 300.018,
+    "log_path": "search/extend/logs/solve_exists_n10_m40.log"
+  },
+  {
+    "n": 11,
+    "m": 49,
+    "known_g": {
+      "6": 11,
+      "7": 17,
+      "8": 23,
+      "9": 30
+    },
+    "status": "TIME_LIMIT",
+    "objective": null,
+    "dual_bound": null,
+    "solver": "HiGHS 1.16.0",
+    "nodes": 1739,
+    "seconds": 300.119,
+    "log_path": "search/extend/logs/solve_exists_n11_m49.log"
+  }
+]

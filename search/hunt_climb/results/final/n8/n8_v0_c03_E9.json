@@ -1,0 +1,1 @@
+{"n": 8, "t": 3, "edges": [[0, 2, 4], [0, 2, 6], [0, 4, 6], [1, 2, 4], [1, 2, 6], [1, 4, 6], [2, 4, 7], [2, 6, 7], [4, 6, 7]], "found_by": "agent", "method": "hunt_climb tabu/unrestricted/empty", "date": "2026-11-24"}

@@ -1,0 +1,85 @@
+{
+ "date": "2026-11-24 04:40:16",
+ "deps": {
+  "7": 17
+ },
+ "details": {
+  "code_sha": "fde62620b4fe445abf1f8338a0f5b8b02f987e2cc5766981e85ae849430bc95b",
+  "log": "ws643/audit_ilp/logs/audit_n7_20261124-044014.log",
+  "log_sha256": "444a0fc58a5daa7467b5496e03ab863aa38231b2b9f383f844d154c835a1bce1",
+  "nodes": 3525,
+  "seconds": 2.6528004999272525,
+  "solver": "HiGHS 1.16.0",
+  "threads": 8
+ },
+ "line": "A",
+ "m": null,
+ "maximiser": [
+  [
+   0,
+   3,
+   4
+  ],
+  [
+   0,
+   3,
+   5
+  ],
+  [
+   0,
+   3,
+   6
+  ],
+  [
+   0,
+   4,
+   5
+  ],
+  [
+   0,
+   4,
+   6
+  ],
+  [
+   0,
+   5,
+   6
+  ],
+  [
+   3,
+   4,
+   5
+  ],
+  [
+   3,
+   4,
+   6
+  ],
+  [
+   3,
+   5,
+   6
+  ],
+  [
+   4,
+   5,
+   6
+  ]
+ ],
+ "method": "zhang",
+ "n": 7,
+ "result": "OPTIMAL",
+ "schema": 2,
+ "signature": "cd3f1e589f8cd7eed7a050f17d6df729a2f22f081effbc3790c25288515f0176",
+ "stats": {
+  "d": 10,
+  "edges": 10,
+  "shadow": 10
+ },
+ "t": 3,
+ "value": 0,
+ "weights": [
+  1,
+  1
+ ]
+}

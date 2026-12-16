@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-08 23:08:28",
+ "deps": {
+  "6": 11,
+  "7": 17,
+  "8": 23,
+  "9": 30
+ },
+ "details": {
+  "code_sha": "31bc34b8c82521ca1d336c95506b4bb7fda267f304bc1819468e0c372641bb37",
+  "log": "ws643/lineA_ilp/logs/exists_n10_m40_20261130-081307.log",
+  "log_sha256": "ed21ba85664d3db59657b6480a357dd58e60c988617c62db8f0d0b7937f7c1f9",
+  "nodes": 22708414,
+  "seconds": 729679.642614834,
+  "solver": "HiGHS 1.16.0",
+  "threads": 6
+ },
+ "line": "A",
+ "m": 40,
+ "method": "ilp-exists",
+ "n": 10,
+ "result": "INFEASIBLE",
+ "schema": 2,
+ "signature": "ce710fae00644a78d8c400d6a921e0da604a134188e422e98a6aa9c34d6a8c2b",
+ "t": 3,
+ "upper": 39
+}

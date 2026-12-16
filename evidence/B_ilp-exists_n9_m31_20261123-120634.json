@@ -1,0 +1,26 @@
+{
+ "date": "2026-11-23 12:06:34",
+ "deps": {
+  "6": 11,
+  "7": 17,
+  "8": 23
+ },
+ "details": {
+  "code_sha": "e18f54224143c31fc84d282f5d760575ad91c52ba5f7df9b9a5adafaaba2b154",
+  "log": "operator/runs/scip/exists_n9_m31_20261123-120311.log",
+  "log_sha256": "6a04bdefcc0d2c0afd457de87dd0450862de832b154e7841fbe7ea0d0471479f",
+  "nodes": 41487,
+  "seconds": 202.73,
+  "solver": "SCIP 10.0 (pyscipopt 6.3.0)",
+  "threads": 8
+ },
+ "line": "B",
+ "m": 31,
+ "method": "ilp-exists",
+ "n": 9,
+ "result": "INFEASIBLE",
+ "schema": 2,
+ "signature": "3ee92214025ebe502ddd941b1dc7043d3e681fe6e0f7335d89c90aa62a5966cd",
+ "t": 3,
+ "upper": 30
+}

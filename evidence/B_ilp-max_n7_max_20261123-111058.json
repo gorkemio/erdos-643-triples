@@ -1,0 +1,22 @@
+{
+ "date": "2026-11-23 11:10:58",
+ "deps": {},
+ "details": {
+  "code_sha": "e18f54224143c31fc84d282f5d760575ad91c52ba5f7df9b9a5adafaaba2b154",
+  "log": "operator/runs/scip/max_n7_20261123-111057.log",
+  "log_sha256": "d4e4f5ce99d781a77faf2f49175cb14bdc7b8b0c1997add839681da72d34e345",
+  "nodes": 6,
+  "seconds": 0.22,
+  "solver": "SCIP 10.0 (pyscipopt 6.3.0)",
+  "threads": 8
+ },
+ "line": "B",
+ "m": null,
+ "method": "ilp-max",
+ "n": 7,
+ "result": "OPTIMAL",
+ "schema": 2,
+ "signature": "7370f7a4d81396b3eaec368d8bc05f4d625d2d8599be69462218545cdf20bf57",
+ "t": 3,
+ "upper": 17
+}

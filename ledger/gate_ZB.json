@@ -1,0 +1,56 @@
+{
+ "checks": [
+  {
+   "id": "Z1",
+   "msg": "modül yüklendi",
+   "ok": true
+  },
+  {
+   "id": "Z2",
+   "msg": "API fonksiyonları doğru imzayla tanımlı",
+   "ok": true
+  },
+  {
+   "id": "Z3a",
+   "msg": "yalın model: 248 ailenin hepsinde model değeri = güvenilir değer",
+   "ok": true
+  },
+  {
+   "id": "Z3b",
+   "msg": "G_k sınırlarıyla: 248 ailenin hepsinde model değeri = güvenilir değer",
+   "ok": true
+  },
+  {
+   "id": "Z4",
+   "msg": "n=5: üç ağırlık çiftinde en büyük değer doğru ",
+   "ok": true
+  },
+  {
+   "id": "Z5",
+   "msg": "n=6: üç ağırlık çiftinde en büyük değer doğru ",
+   "ok": true
+  },
+  {
+   "id": "Z6",
+   "msg": "n=7: üç ağırlık çiftinde en büyük değer doğru ",
+   "ok": true
+  },
+  {
+   "id": "Z7",
+   "msg": "n=7: üç ağırlık çiftinde en büyük değer doğru (G_k ile)",
+   "ok": true
+  },
+  {
+   "id": "Z8",
+   "msg": "çözücü günlüğü log_path dosyasına yazılıyor",
+   "ok": true
+  }
+ ],
+ "code_sha": "e18f54224143c31fc84d282f5d760575ad91c52ba5f7df9b9a5adafaaba2b154",
+ "date": "2026-11-23 11:10:57",
+ "line": "ZB",
+ "nfiles": 1,
+ "ok": true,
+ "schema": 2,
+ "signature": "8e5452cb15199bb07d90e7cf98467a27d8eb406884719787f33fbd58f8b36e90"
+}

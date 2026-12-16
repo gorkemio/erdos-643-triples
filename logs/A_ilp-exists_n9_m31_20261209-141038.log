@@ -1,0 +1,70 @@
+MIP has 970 rows; 924 cols; 4956 nonzeros; 84 integer variables (84 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [1e+00, 1e+00]
+  Bound   [1e+00, 1e+00] (continuous)
+  Bound   [1e+00, 1e+00] (non-continuous)
+  RHS     [1e+00, 3e+01]
+Presolving model
+970 rows, 924 cols, 4956 nonzeros 0s
+970 rows, 924 cols, 4956 nonzeros 0s
+Presolve reductions: rows 970(-0); columns 924(-0); nonzeros 4956(-0) - Not reduced
+
+Solving MIP model with:
+   970 rows
+   924 cols (84 binary, 0 integer, 0 implied int., 840 continuous, 0 domain fixed)
+   4956 nonzeros
+   Thread count: 12 available cores, 12 logical processors, using up to 8 workers across 8 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      4       106     0.0s
+
+Symmetry detection completed in 0.0s
+Found 8 generator(s)
+
+      3163     194      1495  42.95%   13.66233766     inf                  inf     1772     46   4527    604037     5.7s
+      7660     260      3709  53.60%   16              inf                  inf     1492     51   9949     1371k    11.1s
+     10803     275      5272  59.93%   17              inf                  inf     1168     60   8967     2080k    16.5s
+     15830     353      7745  72.85%   19.6            inf                  inf      905     72   8711     2955k    21.8s
+     19925     397      9769  80.79%   21.61538462     inf                  inf     1069     88   8217     3977k    27.6s
+     24495     432     12036  84.32%   22.5            inf                  inf     1289    137   9714     4969k    33.7s
+     28826     468     14182  92.37%   23.5            inf                  inf     1265    111   9794     5916k    39.7s
+     32072     462     15808  95.23%   25.48148148     inf                  inf     1355    113   8365     6673k    44.8s
+     35360     406     17480  97.11%   26.66666667     inf                  inf     1419    152   8591     7487k    50.7s
+     37918     361     18781  98.44%   27.45454545     inf                  inf     1595    129   8617     8155k    55.9s
+     39345     270     19541  99.26%   29              inf                  inf     1785    150   9159     8757k    61.6s
+     40631      78     20280  99.84%   35.11111111     inf                  inf     1911    164   9655     9250k    66.8s
+     40777       0     20392 100.00%   inf             inf                  inf     1762    181   9953     9342k    67.7s
+
+Solving report
+  Status            Infeasible
+  Primal bound      inf
+  Dual bound        inf
+  Gap               inf
+  P-D integral      67.67
+  Solution status   -
+  Timing            67.67
+                    0.09 (Presolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.09 [39]
+                    67.58 (Solve)
+                        MIP    time [calls] = 64.40 [1]
+                        subMIP time [calls] = 3.18 [20]
+                    0.00 (Postsolve)
+                        MIP    time [calls] = 0.00 [1]
+                        subMIP time [calls] = 0.00 [39]
+  Max sub-MIP depth 8
+  Nodes             40777
+  Repair LPs        0
+  LP iterations     9342710
+                    142091 (strong br.)
+                    207789 (separation)
+                    583554 (heuristics)

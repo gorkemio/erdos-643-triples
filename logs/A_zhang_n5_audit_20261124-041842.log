@@ -1,0 +1,49 @@
+MIP has 60 rows; 30 cols; 150 nonzeros; 30 integer variables (30 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [1e+00, 2e+00]
+  Bound   [1e+00, 1e+00]
+  RHS     [1e+00, 1e+00]
+Presolving model
+60 rows, 30 cols, 150 nonzeros 0s
+60 rows, 30 cols, 150 nonzeros 0s
+Presolve reductions: rows 60(-0); columns 30(-0); nonzeros 150(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   60 rows
+   30 cols (30 binary, 0 integer, 0 implied int., 0 continuous, 0 domain fixed)
+   150 nonzeros
+   Thread count: 12 available cores, 12 logical processors, using up to 8 workers across 8 threads.
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+ z       0       0         0   0.00%   inf             -0                 Large        0      0      0         0     0.0s
+         0       0         0   0.00%   5               -0                 Large        0      0      2        27     0.0s
+         1       0         1 100.00%   -0              -0                 0.00%       94     11      4        71     0.0s
+
+Solving report
+  Status            Optimal
+  Primal bound      -0
+  Dual bound        -0
+  Gap               0%
+  P-D integral      0.01
+  Solution status   feasible
+                    0 (objective)
+  Timing            0.01
+                    0.00 (Presolve)
+                    0.01 (Solve)
+                    0.00 (Postsolve)
+  Max sub-MIP depth 0
+  Nodes             1
+  Repair LPs        0
+  LP iterations     71
+                    0 (strong br.)
+                    44 (separation)
+                    0 (heuristics)

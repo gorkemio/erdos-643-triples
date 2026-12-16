@@ -1,0 +1,1882 @@
+{
+  "phase1_wall_sec": 70.93,
+  "phase2_wall_sec": 65.73,
+  "total_wall_sec": 136.66,
+  "per_n": {
+    "8": {
+      "phase1_stats": {
+        "jobs": 72,
+        "sa_steps": 42900000,
+        "tabu_steps": 400000,
+        "ils_iters": 1860,
+        "cpu_sec": 7.566790342330933
+      },
+      "phase2_stats": {
+        "jobs": 36,
+        "sa_steps": 22500000,
+        "vpos_sa_steps": 15000000,
+        "tabu_steps": 585000,
+        "ils_iters": 1080,
+        "cpu_sec": 5.472621917724609
+      },
+      "min_viol_at_V_ge_1": {
+        "min_viol": 3,
+        "best_V_at_min_viol": 1,
+        "seed_kind": "two_k5_share2"
+      },
+      "v0_class_count": 3,
+      "v0_non_k5_h_count": 0,
+      "v0_classes": [
+        {
+          "class_id": 1,
+          "path": "search/hunt_climb/results/final/n8/n8_v0_c01_E12.json",
+          "V": 0,
+          "E": 12,
+          "shadow": 15,
+          "D": 9,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [H(4)] (disjoint) + 1 iso; deg=[8^3,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 2,
+          "path": "search/hunt_climb/results/final/n8/n8_v0_c02_E10.json",
+          "V": 0,
+          "E": 10,
+          "shadow": 10,
+          "D": 10,
+          "method": "tabu/unrestricted/empty",
+          "structure": "single K_5 + 3 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 3,
+          "path": "search/hunt_climb/results/final/n8/n8_v0_c03_E9.json",
+          "V": 0,
+          "E": 9,
+          "shadow": 12,
+          "D": 6,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [H(3)] (disjoint) + 2 iso; deg=[6^3,3^3]",
+          "is_k5_h_union": true
+        }
+      ],
+      "best_nonempty": {
+        "path": "search/hunt_climb/results/final/n8/n8_best_nonempty_V0_E12.json",
+        "V": 0,
+        "E": 12,
+        "shadow": 15,
+        "D": 9,
+        "method": "tabu/unrestricted/empty",
+        "structure": "union [H(4)] (disjoint) + 1 iso; deg=[8^3,3^4]"
+      },
+      "best_full_support": {
+        "path": "search/hunt_climb/results/final/n8/n8_best_fullsupp_V-1_E15.json",
+        "V": -1,
+        "E": 15,
+        "shadow": 18,
+        "D": 13,
+        "method": "tabu/unrestricted/star_matching",
+        "structure": "union [H(5)] (disjoint) (full supp); deg=[10^3,3^5]"
+      },
+      "best_above_max_v0": {
+        "path": "search/hunt_climb/results/final/n8/n8_best_highE_V-1_E13.json",
+        "V": -1,
+        "E": 13,
+        "shadow": 18,
+        "D": 9,
+        "method": "p2:tabu/high_density/random_greedy_maximal",
+        "structure": "0 K_5 + 1 H(k) + 1 extra edges; supp=7/8; deg=[8^3,4^3,3^1]; codeg={4:3,2:12,1:3}"
+      },
+      "best_non_block_union": {
+        "path": "search/hunt_climb/results/final/n8/n8_best_nonblock_V-1_E13.json",
+        "V": -1,
+        "E": 13,
+        "shadow": 18,
+        "D": 9,
+        "method": "p2:tabu/high_density/random_greedy_maximal",
+        "structure": "0 K_5 + 1 H(k) + 1 extra edges; supp=7/8; deg=[8^3,4^3,3^1]; codeg={4:3,2:12,1:3}"
+      }
+    },
+    "9": {
+      "phase1_stats": {
+        "jobs": 72,
+        "sa_steps": 42900000,
+        "tabu_steps": 400000,
+        "ils_iters": 1860,
+        "cpu_sec": 9.997874736785889
+      },
+      "phase2_stats": {
+        "jobs": 32,
+        "sa_steps": 15000000,
+        "vpos_sa_steps": 20000000,
+        "tabu_steps": 480000,
+        "ils_iters": 1080,
+        "cpu_sec": 5.534485340118408
+      },
+      "min_viol_at_V_ge_1": {
+        "min_viol": 3,
+        "best_V_at_min_viol": 1,
+        "seed_kind": "two_k5_share2"
+      },
+      "v0_class_count": 4,
+      "v0_non_k5_h_count": 0,
+      "v0_classes": [
+        {
+          "class_id": 1,
+          "path": "search/hunt_climb/results/final/n9/n9_v0_c01_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "sa/unrestricted/empty",
+          "structure": "two K_5 blocks sharing 1 vertex (full support)",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 2,
+          "path": "search/hunt_climb/results/final/n9/n9_v0_c02_E12.json",
+          "V": 0,
+          "E": 12,
+          "shadow": 15,
+          "D": 9,
+          "method": "sa/unrestricted/empty",
+          "structure": "union [H(4)] (disjoint) + 2 iso; deg=[8^3,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 3,
+          "path": "search/hunt_climb/results/final/n9/n9_v0_c03_E10.json",
+          "V": 0,
+          "E": 10,
+          "shadow": 10,
+          "D": 10,
+          "method": "sa/unrestricted/empty",
+          "structure": "single K_5 + 4 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 4,
+          "path": "search/hunt_climb/results/final/n9/n9_v0_c04_E9.json",
+          "V": 0,
+          "E": 9,
+          "shadow": 12,
+          "D": 6,
+          "method": "ils/unrestricted/empty",
+          "structure": "union [H(3)] (disjoint) + 3 iso; deg=[6^3,3^3]",
+          "is_k5_h_union": true
+        }
+      ],
+      "best_nonempty": {
+        "path": "search/hunt_climb/results/final/n9/n9_best_nonempty_V0_E20.json",
+        "V": 0,
+        "E": 20,
+        "shadow": 20,
+        "D": 20,
+        "method": "sa/unrestricted/empty",
+        "structure": "two K_5 blocks sharing 1 vertex (full support)"
+      },
+      "best_full_support": {
+        "path": "search/hunt_climb/results/final/n9/n9_best_fullsupp_V0_E20.json",
+        "V": 0,
+        "E": 20,
+        "shadow": 20,
+        "D": 20,
+        "method": "sa/unrestricted/empty",
+        "structure": "two K_5 blocks sharing 1 vertex (full support)"
+      },
+      "best_above_max_v0": {
+        "path": "search/hunt_climb/results/final/n9/n9_best_highE_V-5_E21.json",
+        "V": -5,
+        "E": 21,
+        "shadow": 21,
+        "D": 26,
+        "method": "p2:sa/high_density/star_matching",
+        "structure": "2 K_5 + 0 H(k) + 1 extra edges; supp=9/9; deg=[13^1,7^2,6^6]; codeg={4:2,3:18,1:1}"
+      },
+      "best_non_block_union": {
+        "path": "search/hunt_climb/results/final/n9/n9_best_nonblock_V-1_E11.json",
+        "V": -1,
+        "E": 11,
+        "shadow": 13,
+        "D": 10,
+        "method": "p2:ils/v0_harvest/k5_perturbed",
+        "structure": "1 K_5 + 0 H(k) + 1 extra edges; supp=7/9; deg=[7^1,6^4,1^2]; codeg={3:10,1:3}"
+      }
+    },
+    "10": {
+      "phase1_stats": {
+        "jobs": 72,
+        "sa_steps": 42900000,
+        "tabu_steps": 400000,
+        "ils_iters": 1860,
+        "cpu_sec": 13.06563138961792
+      },
+      "phase2_stats": {
+        "jobs": 42,
+        "sa_steps": 22500000,
+        "vpos_sa_steps": 30000000,
+        "tabu_steps": 585000,
+        "ils_iters": 1080,
+        "cpu_sec": 11.1984703540802
+      },
+      "min_viol_at_V_ge_1": {
+        "min_viol": 3,
+        "best_V_at_min_viol": 1,
+        "seed_kind": "two_k5_share2"
+      },
+      "v0_class_count": 8,
+      "v0_non_k5_h_count": 0,
+      "v0_classes": [
+        {
+          "class_id": 1,
+          "path": "search/hunt_climb/results/final/n10/n10_v0_c01_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "sa/unrestricted/empty",
+          "structure": "two K_5 blocks sharing 1 vertex + 1 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 2,
+          "path": "search/hunt_climb/results/final/n10/n10_v0_c02_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "sa/unrestricted/empty",
+          "structure": "2 vertex-disjoint K_5 blocks (full support)",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 3,
+          "path": "search/hunt_climb/results/final/n10/n10_v0_c03_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [1*K_5 + H(3)] (overlaps=[1]) (full supp); deg=[9^1,6^7,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 4,
+          "path": "search/hunt_climb/results/final/n10/n10_v0_c04_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "union [1*K_5 + H(3)] (overlaps=[1]) (full supp); deg=[12^1,6^6,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 5,
+          "path": "search/hunt_climb/results/final/n10/n10_v0_c05_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [2*H(3)] (overlaps=[2]) (full supp); deg=[9^1,6^6,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 6,
+          "path": "search/hunt_climb/results/final/n10/n10_v0_c06_E12.json",
+          "V": 0,
+          "E": 12,
+          "shadow": 15,
+          "D": 9,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [H(4)] (disjoint) + 3 iso; deg=[8^3,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 7,
+          "path": "search/hunt_climb/results/final/n10/n10_v0_c07_E10.json",
+          "V": 0,
+          "E": 10,
+          "shadow": 10,
+          "D": 10,
+          "method": "sa/unrestricted/empty",
+          "structure": "single K_5 + 5 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 8,
+          "path": "search/hunt_climb/results/final/n10/n10_v0_c08_E9.json",
+          "V": 0,
+          "E": 9,
+          "shadow": 12,
+          "D": 6,
+          "method": "sa/unrestricted/empty",
+          "structure": "union [H(3)] (disjoint) + 4 iso; deg=[6^3,3^3]",
+          "is_k5_h_union": true
+        }
+      ],
+      "best_nonempty": {
+        "path": "search/hunt_climb/results/final/n10/n10_best_nonempty_V0_E20.json",
+        "V": 0,
+        "E": 20,
+        "shadow": 20,
+        "D": 20,
+        "method": "sa/unrestricted/empty",
+        "structure": "two K_5 blocks sharing 1 vertex + 1 isolated"
+      },
+      "best_full_support": {
+        "path": "search/hunt_climb/results/final/n10/n10_best_fullsupp_V0_E20.json",
+        "V": 0,
+        "E": 20,
+        "shadow": 20,
+        "D": 20,
+        "method": "sa/unrestricted/empty",
+        "structure": "2 vertex-disjoint K_5 blocks (full support)"
+      },
+      "best_above_max_v0": {
+        "path": "search/hunt_climb/results/final/n10/n10_best_highE_V-1_E21.json",
+        "V": -1,
+        "E": 21,
+        "shadow": 23,
+        "D": 20,
+        "method": "p2:sa/high_density/star_matching",
+        "structure": "2 K_5 + 0 H(k) + 1 extra edges; supp=10/10; deg=[12^1,7^2,6^6,1^1]; codeg={3:20,1:3}"
+      },
+      "best_non_block_union": {
+        "path": "search/hunt_climb/results/final/n10/n10_best_nonblock_V-1_E21.json",
+        "V": -1,
+        "E": 21,
+        "shadow": 23,
+        "D": 20,
+        "method": "p2:sa/high_density/star_matching",
+        "structure": "2 K_5 + 0 H(k) + 1 extra edges; supp=10/10; deg=[12^1,7^2,6^6,1^1]; codeg={3:20,1:3}"
+      }
+    },
+    "11": {
+      "phase1_stats": {
+        "jobs": 72,
+        "sa_steps": 42900000,
+        "tabu_steps": 400000,
+        "ils_iters": 1860,
+        "cpu_sec": 16.635507822036743
+      },
+      "phase2_stats": {
+        "jobs": 42,
+        "sa_steps": 22500000,
+        "vpos_sa_steps": 30000000,
+        "tabu_steps": 585000,
+        "ils_iters": 1080,
+        "cpu_sec": 15.253400564193726
+      },
+      "min_viol_at_V_ge_1": {
+        "min_viol": 3,
+        "best_V_at_min_viol": 1,
+        "seed_kind": "two_k5_share2"
+      },
+      "v0_class_count": 15,
+      "v0_non_k5_h_count": 0,
+      "v0_classes": [
+        {
+          "class_id": 1,
+          "path": "search/hunt_climb/results/final/n11/n11_v0_c01_E22.json",
+          "V": 0,
+          "E": 22,
+          "shadow": 25,
+          "D": 19,
+          "method": "tabu/unrestricted/star_matching",
+          "structure": "union [1*K_5 + H(4)] (overlaps=[1]) (full supp); deg=[9^1,8^3,6^4,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 2,
+          "path": "search/hunt_climb/results/final/n11/n11_v0_c02_E21.json",
+          "V": 0,
+          "E": 21,
+          "shadow": 27,
+          "D": 15,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "union [H(4) + H(3)] (overlaps=[2]) (full supp); deg=[11^1,8^2,6^4,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 3,
+          "path": "search/hunt_climb/results/final/n11/n11_v0_c03_E21.json",
+          "V": 0,
+          "E": 21,
+          "shadow": 27,
+          "D": 15,
+          "method": "tabu/unrestricted/full_star",
+          "structure": "union [H(4) + H(3)] (overlaps=[2]) (full supp); deg=[9^1,8^3,6^3,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 4,
+          "path": "search/hunt_climb/results/final/n11/n11_v0_c04_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "tabu/unrestricted/empty",
+          "structure": "two K_5 blocks sharing 1 vertex + 2 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 5,
+          "path": "search/hunt_climb/results/final/n11/n11_v0_c05_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "sa/unrestricted/empty",
+          "structure": "2 vertex-disjoint K_5 blocks + 1 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 6,
+          "path": "search/hunt_climb/results/final/n11/n11_v0_c06_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [1*K_5 + H(3)] (overlaps=[1]) + 1 iso; deg=[9^1,6^7,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 7,
+          "path": "search/hunt_climb/results/final/n11/n11_v0_c07_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [1*K_5 + H(3)] (overlaps=[1]) + 1 iso; deg=[12^1,6^6,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 8,
+          "path": "search/hunt_climb/results/final/n11/n11_v0_c08_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "p2:tabu/v0_harvest/random_partial",
+          "structure": "union [1*K_5 + H(3)] (disjoint) (full supp); deg=[6^8,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 9,
+          "path": "search/hunt_climb/results/final/n11/n11_v0_c09_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [2*H(3)] (overlaps=[2]) + 1 iso; deg=[9^1,6^6,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 10,
+          "path": "search/hunt_climb/results/final/n11/n11_v0_c10_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [2*H(3)] (overlaps=[1]) (full supp); deg=[12^1,6^4,3^6]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 11,
+          "path": "search/hunt_climb/results/final/n11/n11_v0_c11_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "union [2*H(3)] (overlaps=[1]) (full supp); deg=[9^1,6^5,3^5]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 12,
+          "path": "search/hunt_climb/results/final/n11/n11_v0_c12_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/random_partial",
+          "structure": "union [2*H(3)] (overlaps=[1]) (full supp); deg=[6^7,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 13,
+          "path": "search/hunt_climb/results/final/n11/n11_v0_c13_E12.json",
+          "V": 0,
+          "E": 12,
+          "shadow": 15,
+          "D": 9,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "union [H(4)] (disjoint) + 4 iso; deg=[8^3,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 14,
+          "path": "search/hunt_climb/results/final/n11/n11_v0_c14_E10.json",
+          "V": 0,
+          "E": 10,
+          "shadow": 10,
+          "D": 10,
+          "method": "tabu/unrestricted/empty",
+          "structure": "single K_5 + 6 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 15,
+          "path": "search/hunt_climb/results/final/n11/n11_v0_c15_E9.json",
+          "V": 0,
+          "E": 9,
+          "shadow": 12,
+          "D": 6,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [H(3)] (disjoint) + 5 iso; deg=[6^3,3^3]",
+          "is_k5_h_union": true
+        }
+      ],
+      "best_nonempty": {
+        "path": "search/hunt_climb/results/final/n11/n11_best_nonempty_V0_E22.json",
+        "V": 0,
+        "E": 22,
+        "shadow": 25,
+        "D": 19,
+        "method": "tabu/unrestricted/star_matching",
+        "structure": "union [1*K_5 + H(4)] (overlaps=[1]) (full supp); deg=[9^1,8^3,6^4,3^3]"
+      },
+      "best_full_support": {
+        "path": "search/hunt_climb/results/final/n11/n11_best_fullsupp_V0_E22.json",
+        "V": 0,
+        "E": 22,
+        "shadow": 25,
+        "D": 19,
+        "method": "tabu/unrestricted/star_matching",
+        "structure": "union [1*K_5 + H(4)] (overlaps=[1]) (full supp); deg=[9^1,8^3,6^4,3^3]"
+      },
+      "best_above_max_v0": {
+        "path": "search/hunt_climb/results/final/n11/n11_best_highE_V-3_E26.json",
+        "V": -3,
+        "E": 26,
+        "shadow": 37,
+        "D": 18,
+        "method": "p2:tabu/high_density/star_matching",
+        "structure": "0 K_5 + 2 H(k) + 5 extra edges; supp=11/11; deg=[10^1,9^2,8^2,6^4,5^2]; codeg={4:3,3:3,2:26,1:5}"
+      },
+      "best_non_block_union": {
+        "path": "search/hunt_climb/results/final/n11/n11_best_nonblock_V-1_E21.json",
+        "V": -1,
+        "E": 21,
+        "shadow": 23,
+        "D": 20,
+        "method": "p2:ils/v0_harvest/k5_perturbed",
+        "structure": "2 K_5 + 0 H(k) + 1 extra edges; supp=11/11; deg=[12^1,7^1,6^7,1^2]; codeg={3:20,1:3}"
+      }
+    },
+    "12": {
+      "phase1_stats": {
+        "jobs": 72,
+        "sa_steps": 42900000,
+        "tabu_steps": 400000,
+        "ils_iters": 1860,
+        "cpu_sec": 22.895668029785156
+      },
+      "phase2_stats": {
+        "jobs": 44,
+        "sa_steps": 22500000,
+        "vpos_sa_steps": 35000000,
+        "tabu_steps": 585000,
+        "ils_iters": 1080,
+        "cpu_sec": 21.837989568710327
+      },
+      "min_viol_at_V_ge_1": {
+        "min_viol": 3,
+        "best_V_at_min_viol": 1,
+        "seed_kind": "two_k5_share2"
+      },
+      "v0_class_count": 17,
+      "v0_non_k5_h_count": 0,
+      "v0_classes": [
+        {
+          "class_id": 1,
+          "path": "search/hunt_climb/results/final/n12/n12_v0_c01_E30.json",
+          "V": 0,
+          "E": 30,
+          "shadow": 30,
+          "D": 30,
+          "method": "sa/unrestricted/empty",
+          "structure": "3 K_5 blocks in a triangle (3 pairwise shared vertices) (full support)",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 2,
+          "path": "search/hunt_climb/results/final/n12/n12_v0_c02_E22.json",
+          "V": 0,
+          "E": 22,
+          "shadow": 25,
+          "D": 19,
+          "method": "tabu/unrestricted/star_matching",
+          "structure": "union [1*K_5 + H(4)] (overlaps=[1]) + 1 iso; deg=[9^1,8^3,6^4,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 3,
+          "path": "search/hunt_climb/results/final/n12/n12_v0_c03_E22.json",
+          "V": 0,
+          "E": 22,
+          "shadow": 25,
+          "D": 19,
+          "method": "p2:ils/v0_harvest/random_partial",
+          "structure": "union [1*K_5 + H(4)] (overlaps=[1]) + 1 iso; deg=[14^1,8^2,6^4,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 4,
+          "path": "search/hunt_climb/results/final/n12/n12_v0_c04_E21.json",
+          "V": 0,
+          "E": 21,
+          "shadow": 27,
+          "D": 15,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "union [H(4) + H(3)] (overlaps=[2]) + 1 iso; deg=[9^1,8^3,6^3,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 5,
+          "path": "search/hunt_climb/results/final/n12/n12_v0_c05_E21.json",
+          "V": 0,
+          "E": 21,
+          "shadow": 27,
+          "D": 15,
+          "method": "p2:tabu/v0_harvest/h_3",
+          "structure": "union [H(4) + H(3)] (overlaps=[2]) + 1 iso; deg=[11^1,8^2,6^4,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 6,
+          "path": "search/hunt_climb/results/final/n12/n12_v0_c06_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "sa/unrestricted/empty",
+          "structure": "two K_5 blocks sharing 1 vertex + 3 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 7,
+          "path": "search/hunt_climb/results/final/n12/n12_v0_c07_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "sa/unrestricted/empty",
+          "structure": "2 vertex-disjoint K_5 blocks + 2 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 8,
+          "path": "search/hunt_climb/results/final/n12/n12_v0_c08_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [1*K_5 + H(3)] (overlaps=[1]) + 2 iso; deg=[9^1,6^7,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 9,
+          "path": "search/hunt_climb/results/final/n12/n12_v0_c09_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [1*K_5 + H(3)] (disjoint) + 1 iso; deg=[6^8,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 10,
+          "path": "search/hunt_climb/results/final/n12/n12_v0_c10_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [1*K_5 + H(3)] (overlaps=[1]) + 2 iso; deg=[12^1,6^6,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 11,
+          "path": "search/hunt_climb/results/final/n12/n12_v0_c11_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "union [2*H(3)] (overlaps=[1]) + 1 iso; deg=[12^1,6^4,3^6]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 12,
+          "path": "search/hunt_climb/results/final/n12/n12_v0_c12_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "union [2*H(3)] (overlaps=[2]) + 2 iso; deg=[9^1,6^6,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 13,
+          "path": "search/hunt_climb/results/final/n12/n12_v0_c13_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/k5_single",
+          "structure": "union [2*H(3)] (overlaps=[1]) + 1 iso; deg=[6^7,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 14,
+          "path": "search/hunt_climb/results/final/n12/n12_v0_c14_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/k5_intersecting",
+          "structure": "union [2*H(3)] (overlaps=[1]) + 1 iso; deg=[9^1,6^5,3^5]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 15,
+          "path": "search/hunt_climb/results/final/n12/n12_v0_c15_E12.json",
+          "V": 0,
+          "E": 12,
+          "shadow": 15,
+          "D": 9,
+          "method": "sa/unrestricted/full_star",
+          "structure": "union [H(4)] (disjoint) + 5 iso; deg=[8^3,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 16,
+          "path": "search/hunt_climb/results/final/n12/n12_v0_c16_E10.json",
+          "V": 0,
+          "E": 10,
+          "shadow": 10,
+          "D": 10,
+          "method": "sa/unrestricted/empty",
+          "structure": "single K_5 + 7 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 17,
+          "path": "search/hunt_climb/results/final/n12/n12_v0_c17_E9.json",
+          "V": 0,
+          "E": 9,
+          "shadow": 12,
+          "D": 6,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [H(3)] (disjoint) + 6 iso; deg=[6^3,3^3]",
+          "is_k5_h_union": true
+        }
+      ],
+      "best_nonempty": {
+        "path": "search/hunt_climb/results/final/n12/n12_best_nonempty_V0_E30.json",
+        "V": 0,
+        "E": 30,
+        "shadow": 30,
+        "D": 30,
+        "method": "sa/unrestricted/empty",
+        "structure": "3 K_5 blocks in a triangle (3 pairwise shared vertices) (full support)"
+      },
+      "best_full_support": {
+        "path": "search/hunt_climb/results/final/n12/n12_best_fullsupp_V0_E30.json",
+        "V": 0,
+        "E": 30,
+        "shadow": 30,
+        "D": 30,
+        "method": "sa/unrestricted/empty",
+        "structure": "3 K_5 blocks in a triangle (3 pairwise shared vertices) (full support)"
+      },
+      "best_above_max_v0": {
+        "path": "search/hunt_climb/results/final/n12/n12_best_highE_V-1_E31.json",
+        "V": -1,
+        "E": 31,
+        "shadow": 33,
+        "D": 30,
+        "method": "p2:sa/high_density/star_matching",
+        "structure": "3 K_5 + 0 H(k) + 1 extra edges; supp=12/12; deg=[12^3,7^3,6^6]; codeg={3:30,1:3}"
+      },
+      "best_non_block_union": {
+        "path": "search/hunt_climb/results/final/n12/n12_best_nonblock_V-1_E31.json",
+        "V": -1,
+        "E": 31,
+        "shadow": 33,
+        "D": 30,
+        "method": "p2:sa/high_density/star_matching",
+        "structure": "3 K_5 + 0 H(k) + 1 extra edges; supp=12/12; deg=[12^3,7^3,6^6]; codeg={3:30,1:3}"
+      }
+    },
+    "13": {
+      "phase1_stats": {
+        "jobs": 72,
+        "sa_steps": 42900000,
+        "tabu_steps": 400000,
+        "ils_iters": 1860,
+        "cpu_sec": 28.937633991241455
+      },
+      "phase2_stats": {
+        "jobs": 44,
+        "sa_steps": 22500000,
+        "vpos_sa_steps": 35000000,
+        "tabu_steps": 585000,
+        "ils_iters": 1080,
+        "cpu_sec": 29.226141214370728
+      },
+      "min_viol_at_V_ge_1": {
+        "min_viol": 3,
+        "best_V_at_min_viol": 1,
+        "seed_kind": "two_k5_share2"
+      },
+      "v0_class_count": 32,
+      "v0_non_k5_h_count": 0,
+      "v0_classes": [
+        {
+          "class_id": 1,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c01_E30.json",
+          "V": 0,
+          "E": 30,
+          "shadow": 30,
+          "D": 30,
+          "method": "sa/unrestricted/empty",
+          "structure": "3 K_5 blocks in a triangle (3 pairwise shared vertices) + 1 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 2,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c02_E30.json",
+          "V": 0,
+          "E": 30,
+          "shadow": 30,
+          "D": 30,
+          "method": "sa/unrestricted/empty",
+          "structure": "3 K_5 blocks in a path (2 shared vertices) (full support)",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 3,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c03_E30.json",
+          "V": 0,
+          "E": 30,
+          "shadow": 30,
+          "D": 30,
+          "method": "sa/unrestricted/k5_single",
+          "structure": "3 K_5 blocks in a sunflower/star (1 common vertex) (full support)",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 4,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c04_E29.json",
+          "V": 0,
+          "E": 29,
+          "shadow": 32,
+          "D": 26,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "union [2*K_5 + H(3)] (overlaps=[1, 1, 1]) (full supp); deg=[12^2,9^1,6^8,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 5,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c05_E29.json",
+          "V": 0,
+          "E": 29,
+          "shadow": 32,
+          "D": 26,
+          "method": "tabu/unrestricted/k5_single",
+          "structure": "union [2*K_5 + H(3)] (overlaps=[1, 1, 1]) (full supp); deg=[12^1,9^2,6^9,3^1]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 6,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c06_E29.json",
+          "V": 0,
+          "E": 29,
+          "shadow": 32,
+          "D": 26,
+          "method": "p2:tabu/v0_harvest/h_3",
+          "structure": "union [2*K_5 + H(3)] (overlaps=[1, 1, 1]) (full supp); deg=[12^3,6^7,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 7,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c07_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [1*K_5 + 2*H(3)] (overlaps=[1, 1, 2]) (full supp); deg=[12^1,9^2,6^8,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 8,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c08_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "p2:tabu/v0_harvest/h_3",
+          "structure": "union [1*K_5 + 2*H(3)] (overlaps=[1, 1, 2]) (full supp); deg=[12^1,9^2,6^8,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 9,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c09_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [1*K_5 + 2*H(3)] (overlaps=[1, 1, 2]) (full supp); deg=[12^2,9^1,6^7,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 10,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c10_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "p2:tabu/v0_harvest/h_4",
+          "structure": "union [1*K_5 + 2*H(3)] (overlaps=[1, 1, 2]) (full supp); deg=[9^3,6^9,3^1]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 11,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c11_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "union [3*H(3)] (overlaps=[1, 2, 2]) (full supp); deg=[12^1,9^2,6^7,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 12,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c12_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "p2:tabu/v0_harvest/h_3",
+          "structure": "union [3*H(3)] (overlaps=[1, 2, 2]) (full supp); deg=[12^1,9^2,6^7,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 13,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c13_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "tabu/unrestricted/k5_single",
+          "structure": "union [3*H(3)] (overlaps=[2, 2, 2]) (full supp); deg=[9^4,6^6,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 14,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c14_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "tabu/unrestricted/k5_perturbed",
+          "structure": "union [3*H(3)] (overlaps=[2, 2, 2]) (full supp); deg=[12^1,9^1,6^9,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 15,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c15_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "p2:tabu/v0_harvest/h_4",
+          "structure": "union [3*H(3)] (overlaps=[1, 2, 2]) (full supp); deg=[9^2,6^10,3^1]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 16,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c16_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "p2:tabu/v0_harvest/h_4",
+          "structure": "union [3*H(3)] (overlaps=[1, 2, 2]) (full supp); deg=[9^3,6^8,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 17,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c17_E22.json",
+          "V": 0,
+          "E": 22,
+          "shadow": 25,
+          "D": 19,
+          "method": "tabu/unrestricted/k5_perturbed",
+          "structure": "union [1*K_5 + H(4)] (overlaps=[1]) + 2 iso; deg=[9^1,8^3,6^4,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 18,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c18_E22.json",
+          "V": 0,
+          "E": 22,
+          "shadow": 25,
+          "D": 19,
+          "method": "p2:ils/v0_harvest/h_4",
+          "structure": "union [1*K_5 + H(4)] (overlaps=[1]) + 2 iso; deg=[14^1,8^2,6^4,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 19,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c19_E21.json",
+          "V": 0,
+          "E": 21,
+          "shadow": 27,
+          "D": 15,
+          "method": "p2:vpos_sa/vpos_attack/two_h4_share2B",
+          "structure": "union [H(4) + H(3)] (overlaps=[1]) + 1 iso; deg=[8^3,6^4,3^5]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 20,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c20_E21.json",
+          "V": 0,
+          "E": 21,
+          "shadow": 27,
+          "D": 15,
+          "method": "p2:tabu/v0_harvest/k5_intersecting",
+          "structure": "union [H(4) + H(3)] (overlaps=[2]) + 2 iso; deg=[9^1,8^3,6^3,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 21,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c21_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "sa/unrestricted/empty",
+          "structure": "two K_5 blocks sharing 1 vertex + 4 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 22,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c22_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "ils/unrestricted/empty",
+          "structure": "2 vertex-disjoint K_5 blocks + 3 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 23,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c23_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [1*K_5 + H(3)] (overlaps=[1]) + 3 iso; deg=[12^1,6^6,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 24,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c24_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "union [1*K_5 + H(3)] (overlaps=[1]) + 3 iso; deg=[9^1,6^7,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 25,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c25_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "union [1*K_5 + H(3)] (disjoint) + 2 iso; deg=[6^8,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 26,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c26_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [2*H(3)] (overlaps=[1]) + 2 iso; deg=[9^1,6^5,3^5]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 27,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c27_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/full_star",
+          "structure": "union [2*H(3)] (overlaps=[2]) + 3 iso; deg=[9^1,6^6,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 28,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c28_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/k5_single",
+          "structure": "union [2*H(3)] (overlaps=[1]) + 2 iso; deg=[6^7,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 29,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c29_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/k5_disjoint",
+          "structure": "union [2*H(3)] (overlaps=[1]) + 2 iso; deg=[12^1,6^4,3^6]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 30,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c30_E12.json",
+          "V": 0,
+          "E": 12,
+          "shadow": 15,
+          "D": 9,
+          "method": "ils/unrestricted/star_matching",
+          "structure": "union [H(4)] (disjoint) + 6 iso; deg=[8^3,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 31,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c31_E10.json",
+          "V": 0,
+          "E": 10,
+          "shadow": 10,
+          "D": 10,
+          "method": "sa/unrestricted/empty",
+          "structure": "single K_5 + 8 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 32,
+          "path": "search/hunt_climb/results/final/n13/n13_v0_c32_E9.json",
+          "V": 0,
+          "E": 9,
+          "shadow": 12,
+          "D": 6,
+          "method": "ils/unrestricted/star_matching",
+          "structure": "union [H(3)] (disjoint) + 7 iso; deg=[6^3,3^3]",
+          "is_k5_h_union": true
+        }
+      ],
+      "best_nonempty": {
+        "path": "search/hunt_climb/results/final/n13/n13_best_nonempty_V0_E30.json",
+        "V": 0,
+        "E": 30,
+        "shadow": 30,
+        "D": 30,
+        "method": "sa/unrestricted/empty",
+        "structure": "3 K_5 blocks in a triangle (3 pairwise shared vertices) + 1 isolated"
+      },
+      "best_full_support": {
+        "path": "search/hunt_climb/results/final/n13/n13_best_fullsupp_V0_E30.json",
+        "V": 0,
+        "E": 30,
+        "shadow": 30,
+        "D": 30,
+        "method": "sa/unrestricted/empty",
+        "structure": "3 K_5 blocks in a path (2 shared vertices) (full support)"
+      },
+      "best_above_max_v0": {
+        "path": "search/hunt_climb/results/final/n13/n13_best_highE_V-1_E31.json",
+        "V": -1,
+        "E": 31,
+        "shadow": 33,
+        "D": 30,
+        "method": "p2:sa/high_density/star_matching",
+        "structure": "3 K_5 + 0 H(k) + 1 extra edges; supp=13/13; deg=[12^3,7^2,6^7,1^1]; codeg={3:30,1:3}"
+      },
+      "best_non_block_union": {
+        "path": "search/hunt_climb/results/final/n13/n13_best_nonblock_V-1_E31.json",
+        "V": -1,
+        "E": 31,
+        "shadow": 33,
+        "D": 30,
+        "method": "p2:sa/high_density/star_matching",
+        "structure": "3 K_5 + 0 H(k) + 1 extra edges; supp=13/13; deg=[12^3,7^2,6^7,1^1]; codeg={3:30,1:3}"
+      }
+    },
+    "14": {
+      "phase1_stats": {
+        "jobs": 72,
+        "sa_steps": 42900000,
+        "tabu_steps": 400000,
+        "ils_iters": 1860,
+        "cpu_sec": 41.777796030044556
+      },
+      "phase2_stats": {
+        "jobs": 44,
+        "sa_steps": 22500000,
+        "vpos_sa_steps": 35000000,
+        "tabu_steps": 585000,
+        "ils_iters": 1080,
+        "cpu_sec": 41.56747031211853
+      },
+      "min_viol_at_V_ge_1": {
+        "min_viol": 3,
+        "best_V_at_min_viol": 1,
+        "seed_kind": "two_k5_share2"
+      },
+      "v0_class_count": 52,
+      "v0_non_k5_h_count": 0,
+      "v0_classes": [
+        {
+          "class_id": 1,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c01_E40.json",
+          "V": 0,
+          "E": 40,
+          "shadow": 40,
+          "D": 40,
+          "method": "sa/unrestricted/empty",
+          "structure": "4 K_5 blocks in K_4-intersection (6 pairwise shared vertices) (full support)",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 2,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c02_E36.json",
+          "V": 0,
+          "E": 36,
+          "shadow": 48,
+          "D": 24,
+          "method": "p2:tabu/v0_harvest/random_partial",
+          "structure": "union [4*H(3)] (overlaps=[1, 2, 2, 2, 2, 2]) (full supp); deg=[12^1,9^6,6^7]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 3,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c03_E31.json",
+          "V": 0,
+          "E": 31,
+          "shadow": 37,
+          "D": 25,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "union [1*K_5 + H(4) + H(3)] (overlaps=[1, 1, 2]) (full supp); deg=[9^3,8^3,6^6,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 4,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c04_E30.json",
+          "V": 0,
+          "E": 30,
+          "shadow": 30,
+          "D": 30,
+          "method": "tabu/unrestricted/empty",
+          "structure": "3 K_5 blocks in a path (2 shared vertices) + 1 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 5,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c05_E30.json",
+          "V": 0,
+          "E": 30,
+          "shadow": 30,
+          "D": 30,
+          "method": "sa/unrestricted/empty",
+          "structure": "3 K_5 blocks in a triangle (3 pairwise shared vertices) + 2 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 6,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c06_E30.json",
+          "V": 0,
+          "E": 30,
+          "shadow": 30,
+          "D": 30,
+          "method": "sa/unrestricted/k5_single",
+          "structure": "3 K_5 blocks in a sunflower/star (1 common vertex) + 1 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 7,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c07_E30.json",
+          "V": 0,
+          "E": 30,
+          "shadow": 30,
+          "D": 30,
+          "method": "tabu/unrestricted/k5_intersecting",
+          "structure": "3 K_5 blocks (two sharing 1 vertex + one disjoint) (full support)",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 8,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c08_E30.json",
+          "V": 0,
+          "E": 30,
+          "shadow": 39,
+          "D": 21,
+          "method": "p2:tabu/v0_harvest/k5_intersecting",
+          "structure": "union [H(4) + 2*H(3)] (overlaps=[1, 2, 2]) (full supp); deg=[9^3,8^3,6^5,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 9,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c09_E30.json",
+          "V": 0,
+          "E": 30,
+          "shadow": 39,
+          "D": 21,
+          "method": "p2:tabu/v0_harvest/k5_intersecting",
+          "structure": "union [H(4) + 2*H(3)] (overlaps=[2, 2, 2]) (full supp); deg=[11^1,9^3,8^2,6^4,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 10,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c10_E30.json",
+          "V": 0,
+          "E": 30,
+          "shadow": 39,
+          "D": 21,
+          "method": "p2:tabu/v0_harvest/random_partial",
+          "structure": "union [H(4) + 2*H(3)] (overlaps=[2, 2, 2]) (full supp); deg=[9^4,8^3,6^3,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 11,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c11_E29.json",
+          "V": 0,
+          "E": 29,
+          "shadow": 32,
+          "D": 26,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [2*K_5 + H(3)] (overlaps=[1, 1, 1]) + 1 iso; deg=[12^2,9^1,6^8,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 12,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c12_E29.json",
+          "V": 0,
+          "E": 29,
+          "shadow": 32,
+          "D": 26,
+          "method": "tabu/unrestricted/star_matching",
+          "structure": "union [2*K_5 + H(3)] (overlaps=[1, 1, 1]) + 1 iso; deg=[12^1,9^2,6^9,3^1]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 13,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c13_E29.json",
+          "V": 0,
+          "E": 29,
+          "shadow": 32,
+          "D": 26,
+          "method": "tabu/unrestricted/k5_disjoint",
+          "structure": "union [2*K_5 + H(3)] (overlaps=[1, 1]) (full supp); deg=[12^1,9^1,6^10,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 14,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c14_E29.json",
+          "V": 0,
+          "E": 29,
+          "shadow": 32,
+          "D": 26,
+          "method": "p2:tabu/v0_harvest/h_4",
+          "structure": "union [2*K_5 + H(3)] (overlaps=[1, 1]) (full supp); deg=[9^2,6^11,3^1]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 15,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c15_E29.json",
+          "V": 0,
+          "E": 29,
+          "shadow": 32,
+          "D": 26,
+          "method": "p2:tabu/v0_harvest/k5_perturbed",
+          "structure": "union [2*K_5 + H(3)] (overlaps=[1, 1, 1]) + 1 iso; deg=[12^3,6^7,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 16,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c16_E29.json",
+          "V": 0,
+          "E": 29,
+          "shadow": 32,
+          "D": 26,
+          "method": "p2:tabu/v0_harvest/random_partial",
+          "structure": "union [2*K_5 + H(3)] (overlaps=[1, 1]) (full supp); deg=[12^1,9^1,6^10,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 17,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c17_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "union [1*K_5 + 2*H(3)] (overlaps=[1, 1, 1]) (full supp); deg=[9^3,6^8,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 18,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c18_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "union [1*K_5 + 2*H(3)] (overlaps=[1, 1, 1]) (full supp); deg=[12^1,9^2,6^7,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 19,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c19_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "union [1*K_5 + 2*H(3)] (overlaps=[1, 1, 2]) + 1 iso; deg=[12^1,9^2,6^8,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 20,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c20_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "ils/unrestricted/random_partial",
+          "structure": "union [1*K_5 + 2*H(3)] (overlaps=[1, 1, 2]) + 1 iso; deg=[12^1,9^2,6^8,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 21,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c21_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "union [1*K_5 + 2*H(3)] (overlaps=[1, 1, 1]) (full supp); deg=[12^1,9^1,6^9,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 22,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c22_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/k5_single",
+          "structure": "union [1*K_5 + 2*H(3)] (overlaps=[1, 1, 2]) + 1 iso; deg=[12^2,9^1,6^7,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 23,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c23_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/k5_single",
+          "structure": "union [1*K_5 + 2*H(3)] (overlaps=[1, 2]) (full supp); deg=[9^2,6^10,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 24,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c24_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/k5_disjoint",
+          "structure": "union [1*K_5 + 2*H(3)] (overlaps=[1, 1, 2]) + 1 iso; deg=[9^3,6^9,3^1]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 25,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c25_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/k5_disjoint",
+          "structure": "union [1*K_5 + 2*H(3)] (overlaps=[1, 1, 1]) (full supp); deg=[12^2,9^1,6^6,3^5]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 26,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c26_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/k5_intersecting",
+          "structure": "union [1*K_5 + 2*H(3)] (overlaps=[1, 1, 1]) (full supp); deg=[12^2,6^8,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 27,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c27_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "p2:tabu/v0_harvest/k5_intersecting",
+          "structure": "union [1*K_5 + 2*H(3)] (overlaps=[1, 1, 1]) (full supp); deg=[12^1,9^2,6^7,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 28,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c28_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "tabu/unrestricted/full_star",
+          "structure": "union [3*H(3)] (overlaps=[1, 1, 2]) (full supp); deg=[9^2,6^9,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 29,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c29_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "p2:tabu/v0_harvest/k5_perturbed",
+          "structure": "union [3*H(3)] (overlaps=[2, 2]) (full supp); deg=[9^2,6^9,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 30,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c30_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "tabu/unrestricted/k5_single",
+          "structure": "union [3*H(3)] (overlaps=[2, 2, 2]) + 1 iso; deg=[9^4,6^6,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 31,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c31_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "p2:tabu/v0_harvest/h_3",
+          "structure": "union [3*H(3)] (overlaps=[1, 2, 2]) + 1 iso; deg=[9^3,6^8,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 32,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c32_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "p2:tabu/v0_harvest/h_4",
+          "structure": "union [3*H(3)] (overlaps=[1, 2, 2]) + 1 iso; deg=[9^3,6^8,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 33,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c33_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "p2:tabu/v0_harvest/h_4",
+          "structure": "union [3*H(3)] (overlaps=[2, 2, 2]) + 1 iso; deg=[12^1,9^1,6^9,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 34,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c34_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "p2:tabu/v0_harvest/k5_perturbed",
+          "structure": "union [3*H(3)] (overlaps=[1, 1, 2]) (full supp); deg=[9^3,6^7,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 35,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c35_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "p2:tabu/v0_harvest/k5_perturbed",
+          "structure": "union [3*H(3)] (overlaps=[1, 1, 2]) (full supp); deg=[9^3,6^7,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 36,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c36_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "p2:tabu/v0_harvest/k5_perturbed",
+          "structure": "union [3*H(3)] (overlaps=[1, 2, 2]) + 1 iso; deg=[12^1,9^2,6^7,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 37,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c37_E22.json",
+          "V": 0,
+          "E": 22,
+          "shadow": 25,
+          "D": 19,
+          "method": "tabu/unrestricted/k5_intersecting",
+          "structure": "union [1*K_5 + H(4)] (overlaps=[1]) + 3 iso; deg=[9^1,8^3,6^4,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 38,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c38_E22.json",
+          "V": 0,
+          "E": 22,
+          "shadow": 25,
+          "D": 19,
+          "method": "p2:ils/v0_harvest/h_4",
+          "structure": "union [1*K_5 + H(4)] (overlaps=[1]) + 3 iso; deg=[14^1,8^2,6^4,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 39,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c39_E22.json",
+          "V": 0,
+          "E": 22,
+          "shadow": 25,
+          "D": 19,
+          "method": "p2:ils/v0_harvest/h_4",
+          "structure": "union [1*K_5 + H(4)] (disjoint) + 2 iso; deg=[8^3,6^5,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 40,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c40_E21.json",
+          "V": 0,
+          "E": 21,
+          "shadow": 27,
+          "D": 15,
+          "method": "p2:vpos_sa/vpos_attack/two_h4_share2B",
+          "structure": "union [H(4) + H(3)] (overlaps=[1]) + 2 iso; deg=[8^3,6^4,3^5]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 41,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c41_E21.json",
+          "V": 0,
+          "E": 21,
+          "shadow": 27,
+          "D": 15,
+          "method": "p2:tabu/v0_harvest/h_4",
+          "structure": "union [H(4) + H(3)] (overlaps=[2]) + 3 iso; deg=[11^1,8^2,6^4,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 42,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c42_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "tabu/unrestricted/empty",
+          "structure": "2 vertex-disjoint K_5 blocks + 4 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 43,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c43_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "sa/unrestricted/empty",
+          "structure": "two K_5 blocks sharing 1 vertex + 5 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 44,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c44_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/empty",
+          "structure": "union [1*K_5 + H(3)] (disjoint) + 3 iso; deg=[6^8,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 45,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c45_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "union [1*K_5 + H(3)] (overlaps=[1]) + 4 iso; deg=[12^1,6^6,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 46,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c46_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/k5_single",
+          "structure": "union [1*K_5 + H(3)] (overlaps=[1]) + 4 iso; deg=[9^1,6^7,3^2]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 47,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c47_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/random_greedy_maximal",
+          "structure": "union [2*H(3)] (overlaps=[1]) + 3 iso; deg=[6^7,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 48,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c48_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "ils/unrestricted/random_partial",
+          "structure": "union [2*H(3)] (overlaps=[2]) + 4 iso; deg=[9^1,6^6,3^3]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 49,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c49_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "p2:vpos_sa/vpos_attack/k6_full",
+          "structure": "union [2*H(3)] (overlaps=[1]) + 3 iso; deg=[12^1,6^4,3^6]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 50,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c50_E12.json",
+          "V": 0,
+          "E": 12,
+          "shadow": 15,
+          "D": 9,
+          "method": "p2:vpos_sa/vpos_attack/k5_plus_h3_share2",
+          "structure": "union [H(4)] (disjoint) + 7 iso; deg=[8^3,3^4]",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 51,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c51_E10.json",
+          "V": 0,
+          "E": 10,
+          "shadow": 10,
+          "D": 10,
+          "method": "tabu/unrestricted/empty",
+          "structure": "single K_5 + 9 isolated",
+          "is_k5_h_union": true
+        },
+        {
+          "class_id": 52,
+          "path": "search/hunt_climb/results/final/n14/n14_v0_c52_E9.json",
+          "V": 0,
+          "E": 9,
+          "shadow": 12,
+          "D": 6,
+          "method": "p2:vpos_sa/vpos_attack/k6_full",
+          "structure": "union [H(3)] (disjoint) + 8 iso; deg=[6^3,3^3]",
+          "is_k5_h_union": true
+        }
+      ],
+      "best_nonempty": {
+        "path": "search/hunt_climb/results/final/n14/n14_best_nonempty_V0_E40.json",
+        "V": 0,
+        "E": 40,
+        "shadow": 40,
+        "D": 40,
+        "method": "sa/unrestricted/empty",
+        "structure": "4 K_5 blocks in K_4-intersection (6 pairwise shared vertices) (full support)"
+      },
+      "best_full_support": {
+        "path": "search/hunt_climb/results/final/n14/n14_best_fullsupp_V0_E40.json",
+        "V": 0,
+        "E": 40,
+        "shadow": 40,
+        "D": 40,
+        "method": "sa/unrestricted/empty",
+        "structure": "4 K_5 blocks in K_4-intersection (6 pairwise shared vertices) (full support)"
+      },
+      "best_above_max_v0": {
+        "path": "search/hunt_climb/results/final/n14/n14_best_highE_V-1_E41.json",
+        "V": -1,
+        "E": 41,
+        "shadow": 43,
+        "D": 40,
+        "method": "p2:ils/v0_harvest/k5_perturbed",
+        "structure": "4 K_5 + 0 H(k) + 1 extra edges; supp=14/14; deg=[12^6,7^3,6^5]; codeg={3:40,1:3}"
+      },
+      "best_non_block_union": {
+        "path": "search/hunt_climb/results/final/n14/n14_best_nonblock_V-1_E41.json",
+        "V": -1,
+        "E": 41,
+        "shadow": 43,
+        "D": 40,
+        "method": "p2:ils/v0_harvest/k5_perturbed",
+        "structure": "4 K_5 + 0 H(k) + 1 extra edges; supp=14/14; deg=[12^6,7^3,6^5]; codeg={3:40,1:3}"
+      }
+    }
+  }
+}

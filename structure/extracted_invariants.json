@@ -1,0 +1,7030 @@
+{
+  "elementary_n3_to_n5": [
+    {
+      "label": "K_3^(3)",
+      "n": 3,
+      "edges_count": 1,
+      "ye": 1,
+      "diff_ye": 0,
+      "max_pairs_cn2": 3,
+      "degree_sequence": [
+        1,
+        1,
+        1
+      ],
+      "max_deg": 1,
+      "min_deg": 1,
+      "full_star_deg_threshold": 1,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0,
+        1,
+        2
+      ],
+      "lemma6_applies": false,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 6,
+      "shadow": 3,
+      "D": 0,
+      "V": -1,
+      "link_types": [
+        {
+          "vertices": [
+            0,
+            1,
+            2
+          ],
+          "count": 3,
+          "degree": 1,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "K2"
+        }
+      ]
+    },
+    {
+      "label": "K_4^(3)",
+      "n": 4,
+      "edges_count": 4,
+      "ye": 4,
+      "diff_ye": 0,
+      "max_pairs_cn2": 6,
+      "degree_sequence": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_deg": 3,
+      "min_deg": 3,
+      "full_star_deg_threshold": 3,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "lemma6_applies": false,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 24,
+      "shadow": 6,
+      "D": 6,
+      "V": -4,
+      "link_types": [
+        {
+          "vertices": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "count": 4,
+          "degree": 3,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            2,
+            2,
+            2
+          ],
+          "triangles": 1,
+          "components": "K3"
+        }
+      ]
+    },
+    {
+      "label": "K_5^(3)",
+      "n": 5,
+      "edges_count": 10,
+      "ye": 7,
+      "diff_ye": 3,
+      "max_pairs_cn2": 10,
+      "degree_sequence": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "max_deg": 6,
+      "min_deg": 6,
+      "full_star_deg_threshold": 6,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "lemma6_applies": false,
+      "non_star_edges_pairwise_disjoint": false,
+      "aut": 120,
+      "shadow": 10,
+      "D": 10,
+      "V": 0,
+      "link_types": [
+        {
+          "vertices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "count": 5,
+          "degree": 6,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "triangles": 4,
+          "components": "K4"
+        }
+      ]
+    }
+  ],
+  "n6_exhaustive": {
+    "n": 6,
+    "m": 11,
+    "exhaustive_c20_11_checked": 167960,
+    "total_labelled_extremal": 5120,
+    "num_isomorphism_classes": 18,
+    "orbit_sum_check": 5120,
+    "classes": [
+      {
+        "label": "n6_class_01",
+        "n": 6,
+        "edges_count": 11,
+        "ye": 11,
+        "diff_ye": 0,
+        "max_pairs_cn2": 15,
+        "degree_sequence": [
+          10,
+          5,
+          5,
+          5,
+          4,
+          4
+        ],
+        "max_deg": 10,
+        "min_deg": 4,
+        "full_star_deg_threshold": 10,
+        "has_full_star": true,
+        "full_star_vertices": [
+          0
+        ],
+        "lemma6_applies": true,
+        "non_star_edges_pairwise_disjoint": true,
+        "aut": 12,
+        "shadow": 15,
+        "D": 13,
+        "V": -6,
+        "link_types": [
+          {
+            "vertices": [
+              0
+            ],
+            "count": 1,
+            "degree": 10,
+            "missing_from_complete": 0,
+            "link_deg_seq": [
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "triangles": 10,
+            "components": "K5"
+          },
+          {
+            "vertices": [
+              1,
+              2,
+              3
+            ],
+            "count": 3,
+            "degree": 5,
+            "missing_from_complete": 5,
+            "link_deg_seq": [
+              4,
+              2,
+              2,
+              1,
+              1
+            ],
+            "triangles": 1,
+            "components": "G(5,5;deg=[4, 2, 2, 1, 1])"
+          },
+          {
+            "vertices": [
+              4,
+              5
+            ],
+            "count": 2,
+            "degree": 4,
+            "missing_from_complete": 6,
+            "link_deg_seq": [
+              4,
+              1,
+              1,
+              1,
+              1
+            ],
+            "triangles": 0,
+            "components": "K1,4"
+          }
+        ],
+        "orbit_size": 60,
+        "representative_edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "class_id": 1
+      },
+      {
+        "label": "n6_class_02",
+        "n": 6,
+        "edges_count": 11,
+        "ye": 11,
+        "diff_ye": 0,
+        "max_pairs_cn2": 15,
+        "degree_sequence": [
+          9,
+          6,
+          6,
+          5,
+          4,
+          3
+        ],
+        "max_deg": 9,
+        "min_deg": 3,
+        "full_star_deg_threshold": 10,
+        "has_full_star": false,
+        "full_star_vertices": [],
+        "lemma6_applies": false,
+        "non_star_edges_pairwise_disjoint": null,
+        "aut": 2,
+        "shadow": 14,
+        "D": 14,
+        "V": -6,
+        "link_types": [
+          {
+            "vertices": [
+              0
+            ],
+            "count": 1,
+            "degree": 9,
+            "missing_from_complete": 1,
+            "link_deg_seq": [
+              4,
+              4,
+              4,
+              3,
+              3
+            ],
+            "triangles": 7,
+            "components": "K5-e"
+          },
+          {
+            "vertices": [
+              1,
+              2
+            ],
+            "count": 2,
+            "degree": 6,
+            "missing_from_complete": 4,
+            "link_deg_seq": [
+              4,
+              3,
+              2,
+              2,
+              1
+            ],
+            "triangles": 2,
+            "components": "G(5,6;deg=[4, 3, 2, 2, 1])"
+          },
+          {
+            "vertices": [
+              3
+            ],
+            "count": 1,
+            "degree": 5,
+            "missing_from_complete": 5,
+            "link_deg_seq": [
+              4,
+              2,
+              2,
+              1,
+              1
+            ],
+            "triangles": 1,
+            "components": "G(5,5;deg=[4, 2, 2, 1, 1])"
+          },
+          {
+            "vertices": [
+              4
+            ],
+            "count": 1,
+            "degree": 4,
+            "missing_from_complete": 6,
+            "link_deg_seq": [
+              3,
+              2,
+              2,
+              1,
+              0
+            ],
+            "triangles": 1,
+            "components": "G(4,4;deg=[3, 2, 2, 1]) + K1"
+          },
+          {
+            "vertices": [
+              5
+            ],
+            "count": 1,
+            "degree": 3,
+            "missing_from_complete": 7,
+            "link_deg_seq": [
+              3,
+              1,
+              1,
+              1,
+              0
+            ],
+            "triangles": 0,
+            "components": "K1,3 + K1"
+          }
+        ],
+        "orbit_size": 360,
+        "representative_edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        "class_id": 2
+      },
+      {
+        "label": "n6_class_03",
+        "n": 6,
+        "edges_count": 11,
+        "ye": 11,
+        "diff_ye": 0,
+        "max_pairs_cn2": 15,
+        "degree_sequence": [
+          9,
+          6,
+          5,
+          5,
+          4,
+          4
+        ],
+        "max_deg": 9,
+        "min_deg": 4,
+        "full_star_deg_threshold": 10,
+        "has_full_star": false,
+        "full_star_vertices": [],
+        "lemma6_applies": false,
+        "non_star_edges_pairwise_disjoint": null,
+        "aut": 4,
+        "shadow": 15,
+        "D": 15,
+        "V": -8,
+        "link_types": [
+          {
+            "vertices": [
+              0
+            ],
+            "count": 1,
+            "degree": 9,
+            "missing_from_complete": 1,
+            "link_deg_seq": [
+              4,
+              4,
+              4,
+              3,
+              3
+            ],
+            "triangles": 7,
+            "components": "K5-e"
+          },
+          {
+            "vertices": [
+              1
+            ],
+            "count": 1,
+            "degree": 6,
+            "missing_from_complete": 4,
+            "link_deg_seq": [
+              4,
+              2,
+              2,
+              2,
+              2
+            ],
+            "triangles": 2,
+            "components": "G(5,6;deg=[4, 2, 2, 2, 2])"
+          },
+          {
+            "vertices": [
+              2,
+              3
+            ],
+            "count": 2,
+            "degree": 5,
+            "missing_from_complete": 5,
+            "link_deg_seq": [
+              4,
+              2,
+              2,
+              1,
+              1
+            ],
+            "triangles": 1,
+            "components": "G(5,5;deg=[4, 2, 2, 1, 1])"
+          },
+          {
+            "vertices": [
+              4,
+              5
+            ],
+            "count": 2,
+            "degree": 4,
+            "missing_from_complete": 6,
+            "link_deg_seq": [
+              3,
+              2,
+              1,
+              1,
+              1
+            ],
+            "triangles": 0,
+            "components": "G(5,4;deg=[3, 2, 1, 1, 1])"
+          }
+        ],
+        "orbit_size": 180,
+        "representative_edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        "class_id": 3
+      },
+      {
+        "label": "n6_class_04",
+        "n": 6,
+        "edges_count": 11,
+        "ye": 11,
+        "diff_ye": 0,
+        "max_pairs_cn2": 15,
+        "degree_sequence": [
+          8,
+          7,
+          7,
+          4,
+          4,
+          3
+        ],
+        "max_deg": 8,
+        "min_deg": 3,
+        "full_star_deg_threshold": 10,
+        "has_full_star": false,
+        "full_star_vertices": [],
+        "lemma6_applies": false,
+        "non_star_edges_pairwise_disjoint": null,
+        "aut": 4,
+        "shadow": 13,
+        "D": 15,
+        "V": -6,
+        "link_types": [
+          {
+            "vertices": [
+              0
+            ],
+            "count": 1,
+            "degree": 8,
+            "missing_from_complete": 2,
+            "link_deg_seq": [
+              4,
+              4,
+              3,
+              3,
+              2
+            ],
+            "triangles": 5,
+            "components": "G(5,8;deg=[4, 4, 3, 3, 2])"
+          },
+          {
+            "vertices": [
+              1,
+              2
+            ],
+            "count": 2,
+            "degree": 7,
+            "missing_from_complete": 3,
+            "link_deg_seq": [
+              4,
+              4,
+              2,
+              2,
+              2
+            ],
+            "triangles": 3,
+            "components": "G(5,7;deg=[4, 4, 2, 2, 2])"
+          },
+          {
+            "vertices": [
+              3,
+              4
+            ],
+            "count": 2,
+            "degree": 4,
+            "missing_from_complete": 6,
+            "link_deg_seq": [
+              3,
+              2,
+              2,
+              1,
+              0
+            ],
+            "triangles": 1,
+            "components": "G(4,4;deg=[3, 2, 2, 1]) + K1"
+          },
+          {
+            "vertices": [
+              5
+            ],
+            "count": 1,
+            "degree": 3,
+            "missing_from_complete": 7,
+            "link_deg_seq": [
+              2,
+              2,
+              2,
+              0,
+              0
+            ],
+            "triangles": 1,
+            "components": "K3 + 2*K1"
+          }
+        ],
+        "orbit_size": 180,
+        "representative_edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            5
+          ]
+        ],
+        "class_id": 4
+      },
+      {
+        "label": "n6_class_05",
+        "n": 6,
+        "edges_count": 11,
+        "ye": 11,
+        "diff_ye": 0,
+        "max_pairs_cn2": 15,
+        "degree_sequence": [
+          8,
+          7,
+          6,
+          5,
+          5,
+          2
+        ],
+        "max_deg": 8,
+        "min_deg": 2,
+        "full_star_deg_threshold": 10,
+        "has_full_star": false,
+        "full_star_vertices": [],
+        "lemma6_applies": false,
+        "non_star_edges_pairwise_disjoint": null,
+        "aut": 2,
+        "shadow": 13,
+        "D": 14,
+        "V": -5,
+        "link_types": [
+          {
+            "vertices": [
+              0
+            ],
+            "count": 1,
+            "degree": 8,
+            "missing_from_complete": 2,
+            "link_deg_seq": [
+              4,
+              4,
+              3,
+              3,
+              2
+            ],
+            "triangles": 5,
+            "components": "G(5,8;deg=[4, 4, 3, 3, 2])"
+          },
+          {
+            "vertices": [
+              1
+            ],
+            "count": 1,
+            "degree": 7,
+            "missing_from_complete": 3,
+            "link_deg_seq": [
+              4,
+              3,
+              3,
+              3,
+              1
+            ],
+            "triangles": 4,
+            "components": "G(5,7;deg=[4, 3, 3, 3, 1])"
+          },
+          {
+            "vertices": [
+              2
+            ],
+            "count": 1,
+            "degree": 6,
+            "missing_from_complete": 4,
+            "link_deg_seq": [
+              4,
+              3,
+              2,
+              2,
+              1
+            ],
+            "triangles": 2,
+            "components": "G(5,6;deg=[4, 3, 2, 2, 1])"
+          },
+          {
+            "vertices": [
+              3,
+              4
+            ],
+            "count": 2,
+            "degree": 5,
+            "missing_from_complete": 5,
+            "link_deg_seq": [
+              3,
+              3,
+              2,
+              2,
+              0
+            ],
+            "triangles": 2,
+            "components": "K4-e + K1"
+          },
+          {
+            "vertices": [
+              5
+            ],
+            "count": 1,
+            "degree": 2,
+            "missing_from_complete": 8,
+            "link_deg_seq": [
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "triangles": 0,
+            "components": "K1,2 + 2*K1"
+          }
+        ],
+        "orbit_size": 360,
+        "representative_edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "class_id": 5
+      },
+      {
+        "label": "n6_class_06",
+        "n": 6,
+        "edges_count": 11,
+        "ye": 11,
+        "diff_ye": 0,
+        "max_pairs_cn2": 15,
+        "degree_sequence": [
+          8,
+          7,
+          6,
+          5,
+          4,
+          3
+        ],
+        "max_deg": 8,
+        "min_deg": 3,
+        "full_star_deg_threshold": 10,
+        "has_full_star": false,
+        "full_star_vertices": [],
+        "lemma6_applies": false,
+        "non_star_edges_pairwise_disjoint": null,
+        "aut": 1,
+        "shadow": 14,
+        "D": 15,
+        "V": -7,
+        "link_types": [
+          {
+            "vertices": [
+              0
+            ],
+            "count": 1,
+            "degree": 8,
+            "missing_from_complete": 2,
+            "link_deg_seq": [
+              4,
+              4,
+              3,
+              3,
+              2
+            ],
+            "triangles": 5,
+            "components": "G(5,8;deg=[4, 4, 3, 3, 2])"
+          },
+          {
+            "vertices": [
+              1
+            ],
+            "count": 1,
+            "degree": 7,
+            "missing_from_complete": 3,
+            "link_deg_seq": [
+              4,
+              3,
+              3,
+              2,
+              2
+            ],
+            "triangles": 3,
+            "components": "G(5,7;deg=[4, 3, 3, 2, 2])"
+          },
+          {
+            "vertices": [
+              2
+            ],
+            "count": 1,
+            "degree": 6,
+            "missing_from_complete": 4,
+            "link_deg_seq": [
+              4,
+              3,
+              2,
+              2,
+              1
+            ],
+            "triangles": 2,
+            "components": "G(5,6;deg=[4, 3, 2, 2, 1])"
+          },
+          {
+            "vertices": [
+              3
+            ],
+            "count": 1,
+            "degree": 5,
+            "missing_from_complete": 5,
+            "link_deg_seq": [
+              3,
+              3,
+              2,
+              1,
+              1
+            ],
+            "triangles": 1,
+            "components": "G(5,5;deg=[3, 3, 2, 1, 1])"
+          },
+          {
+            "vertices": [
+              4
+            ],
+            "count": 1,
+            "degree": 4,
+            "missing_from_complete": 6,
+            "link_deg_seq": [
+              3,
+              2,
+              2,
+              1,
+              0
+            ],
+            "triangles": 1,
+            "components": "G(4,4;deg=[3, 2, 2, 1]) + K1"
+          },
+          {
+            "vertices": [
+              5
+            ],
+            "count": 1,
+            "degree": 3,
+            "missing_from_complete": 7,
+            "link_deg_seq": [
+              2,
+              2,
+              1,
+              1,
+              0
+            ],
+            "triangles": 0,
+            "components": "P4 + K1"
+          }
+        ],
+        "orbit_size": 720,
+        "representative_edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            5
+          ]
+        ],
+        "class_id": 6
+      },
+      {
+        "label": "n6_class_07",
+        "n": 6,
+        "edges_count": 11,
+        "ye": 11,
+        "diff_ye": 0,
+        "max_pairs_cn2": 15,
+        "degree_sequence": [
+          8,
+          7,
+          5,
+          5,
+          4,
+          4
+        ],
+        "max_deg": 8,
+        "min_deg": 4,
+        "full_star_deg_threshold": 10,
+        "has_full_star": false,
+        "full_star_vertices": [],
+        "lemma6_applies": false,
+        "non_star_edges_pairwise_disjoint": null,
+        "aut": 2,
+        "shadow": 15,
+        "D": 15,
+        "V": -8,
+        "link_types": [
+          {
+            "vertices": [
+              0
+            ],
+            "count": 1,
+            "degree": 8,
+            "missing_from_complete": 2,
+            "link_deg_seq": [
+              4,
+              3,
+              3,
+              3,
+              3
+            ],
+            "triangles": 4,
+            "components": "G(5,8;deg=[4, 3, 3, 3, 3])"
+          },
+          {
+            "vertices": [
+              1
+            ],
+            "count": 1,
+            "degree": 7,
+            "missing_from_complete": 3,
+            "link_deg_seq": [
+              4,
+              3,
+              3,
+              2,
+              2
+            ],
+            "triangles": 3,
+            "components": "G(5,7;deg=[4, 3, 3, 2, 2])"
+          },
+          {
+            "vertices": [
+              2,
+              3
+            ],
+            "count": 2,
+            "degree": 5,
+            "missing_from_complete": 5,
+            "link_deg_seq": [
+              3,
+              3,
+              2,
+              1,
+              1
+            ],
+            "triangles": 1,
+            "components": "G(5,5;deg=[3, 3, 2, 1, 1])"
+          },
+          {
+            "vertices": [
+              4,
+              5
+            ],
+            "count": 2,
+            "degree": 4,
+            "missing_from_complete": 6,
+            "link_deg_seq": [
+              3,
+              2,
+              1,
+              1,
+              1
+            ],
+            "triangles": 0,
+            "components": "G(5,4;deg=[3, 2, 1, 1, 1])"
+          }
+        ],
+        "orbit_size": 360,
+        "representative_edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "class_id": 7
+      },
+      {
+        "label": "n6_class_08",
+        "n": 6,
+        "edges_count": 11,
+        "ye": 11,
+        "diff_ye": 0,
+        "max_pairs_cn2": 15,
+        "degree_sequence": [
+          8,
+          6,
+          6,
+          5,
+          5,
+          3
+        ],
+        "max_deg": 8,
+        "min_deg": 3,
+        "full_star_deg_threshold": 10,
+        "has_full_star": false,
+        "full_star_vertices": [],
+        "lemma6_applies": false,
+        "non_star_edges_pairwise_disjoint": null,
+        "aut": 4,
+        "shadow": 15,
+        "D": 15,
+        "V": -8,
+        "link_types": [
+          {
+            "vertices": [
+              0
+            ],
+            "count": 1,
+            "degree": 8,
+            "missing_from_complete": 2,
+            "link_deg_seq": [
+              4,
+              4,
+              3,
+              3,
+              2
+            ],
+            "triangles": 5,
+            "components": "G(5,8;deg=[4, 4, 3, 3, 2])"
+          },
+          {
+            "vertices": [
+              1,
+              2
+            ],
+            "count": 2,
+            "degree": 6,
+            "missing_from_complete": 4,
+            "link_deg_seq": [
+              4,
+              3,
+              2,
+              2,
+              1
+            ],
+            "triangles": 2,
+            "components": "G(5,6;deg=[4, 3, 2, 2, 1])"
+          },
+          {
+            "vertices": [
+              3,
+              4
+            ],
+            "count": 2,
+            "degree": 5,
+            "missing_from_complete": 5,
+            "link_deg_seq": [
+              3,
+              2,
+              2,
+              2,
+              1
+            ],
+            "triangles": 1,
+            "components": "G(5,5;deg=[3, 2, 2, 2, 1])"
+          },
+          {
+            "vertices": [
+              5
+            ],
+            "count": 1,
+            "degree": 3,
+            "missing_from_complete": 7,
+            "link_deg_seq": [
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "triangles": 0,
+            "components": "K1,2 + K2"
+          }
+        ],
+        "orbit_size": 180,
+        "representative_edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "class_id": 8
+      },
+      {
+        "label": "n6_class_09",
+        "n": 6,
+        "edges_count": 11,
+        "ye": 11,
+        "diff_ye": 0,
+        "max_pairs_cn2": 15,
+        "degree_sequence": [
+          8,
+          6,
+          5,
+          5,
+          5,
+          4
+        ],
+        "max_deg": 8,
+        "min_deg": 4,
+        "full_star_deg_threshold": 10,
+        "has_full_star": false,
+        "full_star_vertices": [],
+        "lemma6_applies": false,
+        "non_star_edges_pairwise_disjoint": null,
+        "aut": 2,
+        "shadow": 15,
+        "D": 14,
+        "V": -7,
+        "link_types": [
+          {
+            "vertices": [
+              0
+            ],
+            "count": 1,
+            "degree": 8,
+            "missing_from_complete": 2,
+            "link_deg_seq": [
+              4,
+              3,
+              3,
+              3,
+              3
+            ],
+            "triangles": 4,
+            "components": "G(5,8;deg=[4, 3, 3, 3, 3])"
+          },
+          {
+            "vertices": [
+              1
+            ],
+            "count": 1,
+            "degree": 6,
+            "missing_from_complete": 4,
+            "link_deg_seq": [
+              4,
+              2,
+              2,
+              2,
+              2
+            ],
+            "triangles": 2,
+            "components": "G(5,6;deg=[4, 2, 2, 2, 2])"
+          },
+          {
+            "vertices": [
+              2
+            ],
+            "count": 1,
+            "degree": 5,
+            "missing_from_complete": 5,
+            "link_deg_seq": [
+              3,
+              2,
+              2,
+              2,
+              1
+            ],
+            "triangles": 1,
+            "components": "G(5,5;deg=[3, 2, 2, 2, 1])"
+          },
+          {
+            "vertices": [
+              3,
+              4
+            ],
+            "count": 2,
+            "degree": 5,
+            "missing_from_complete": 5,
+            "link_deg_seq": [
+              3,
+              2,
+              2,
+              2,
+              1
+            ],
+            "triangles": 0,
+            "components": "G(5,5;deg=[3, 2, 2, 2, 1])"
+          },
+          {
+            "vertices": [
+              5
+            ],
+            "count": 1,
+            "degree": 4,
+            "missing_from_complete": 6,
+            "link_deg_seq": [
+              3,
+              2,
+              1,
+              1,
+              1
+            ],
+            "triangles": 0,
+            "components": "G(5,4;deg=[3, 2, 1, 1, 1])"
+          }
+        ],
+        "orbit_size": 360,
+        "representative_edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "class_id": 9
+      },
+      {
+        "label": "n6_class_10",
+        "n": 6,
+        "edges_count": 11,
+        "ye": 11,
+        "diff_ye": 0,
+        "max_pairs_cn2": 15,
+        "degree_sequence": [
+          7,
+          7,
+          7,
+          4,
+          4,
+          4
+        ],
+        "max_deg": 7,
+        "min_deg": 4,
+        "full_star_deg_threshold": 10,
+        "has_full_star": false,
+        "full_star_vertices": [],
+        "lemma6_applies": false,
+        "non_star_edges_pairwise_disjoint": null,
+        "aut": 36,
+        "shadow": 15,
+        "D": 15,
+        "V": -8,
+        "link_types": [
+          {
+            "vertices": [
+              0,
+              1,
+              2
+            ],
+            "count": 3,
+            "degree": 7,
+            "missing_from_complete": 3,
+            "link_deg_seq": [
+              4,
+              4,
+              2,
+              2,
+              2
+            ],
+            "triangles": 3,
+            "components": "G(5,7;deg=[4, 4, 2, 2, 2])"
+          },
+          {
+            "vertices": [
+              3,
+              4,
+              5
+            ],
+            "count": 3,
+            "degree": 4,
+            "missing_from_complete": 6,
+            "link_deg_seq": [
+              2,
+              2,
+              2,
+              1,
+              1
+            ],
+            "triangles": 1,
+            "components": "K3 + K2"
+          }
+        ],
+        "orbit_size": 20,
+        "representative_edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "class_id": 10
+      },
+      {
+        "label": "n6_class_11",
+        "n": 6,
+        "edges_count": 11,
+        "ye": 11,
+        "diff_ye": 0,
+        "max_pairs_cn2": 15,
+        "degree_sequence": [
+          7,
+          7,
+          6,
+          6,
+          6,
+          1
+        ],
+        "max_deg": 7,
+        "min_deg": 1,
+        "full_star_deg_threshold": 10,
+        "has_full_star": false,
+        "full_star_vertices": [],
+        "lemma6_applies": false,
+        "non_star_edges_pairwise_disjoint": null,
+        "aut": 12,
+        "shadow": 12,
+        "D": 13,
+        "V": -3,
+        "link_types": [
+          {
+            "vertices": [
+              0,
+              1
+            ],
+            "count": 2,
+            "degree": 7,
+            "missing_from_complete": 3,
+            "link_deg_seq": [
+              4,
+              3,
+              3,
+              3,
+              1
+            ],
+            "triangles": 4,
+            "components": "G(5,7;deg=[4, 3, 3, 3, 1])"
+          },
+          {
+            "vertices": [
+              2,
+              3,
+              4
+            ],
+            "count": 3,
+            "degree": 6,
+            "missing_from_complete": 4,
+            "link_deg_seq": [
+              3,
+              3,
+              3,
+              3,
+              0
+            ],
+            "triangles": 4,
+            "components": "K4 + K1"
+          },
+          {
+            "vertices": [
+              5
+            ],
+            "count": 1,
+            "degree": 1,
+            "missing_from_complete": 9,
+            "link_deg_seq": [
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "triangles": 0,
+            "components": "K2 + 3*K1"
+          }
+        ],
+        "orbit_size": 60,
+        "representative_edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "class_id": 11
+      },
+      {
+        "label": "n6_class_12",
+        "n": 6,
+        "edges_count": 11,
+        "ye": 11,
+        "diff_ye": 0,
+        "max_pairs_cn2": 15,
+        "degree_sequence": [
+          7,
+          7,
+          6,
+          6,
+          5,
+          2
+        ],
+        "max_deg": 7,
+        "min_deg": 2,
+        "full_star_deg_threshold": 10,
+        "has_full_star": false,
+        "full_star_vertices": [],
+        "lemma6_applies": false,
+        "non_star_edges_pairwise_disjoint": null,
+        "aut": 4,
+        "shadow": 14,
+        "D": 15,
+        "V": -7,
+        "link_types": [
+          {
+            "vertices": [
+              0,
+              1
+            ],
+            "count": 2,
+            "degree": 7,
+            "missing_from_complete": 3,
+            "link_deg_seq": [
+              4,
+              3,
+              3,
+              3,
+              1
+            ],
+            "triangles": 4,
+            "components": "G(5,7;deg=[4, 3, 3, 3, 1])"
+          },
+          {
+            "vertices": [
+              2,
+              3
+            ],
+            "count": 2,
+            "degree": 6,
+            "missing_from_complete": 4,
+            "link_deg_seq": [
+              3,
+              3,
+              3,
+              2,
+              1
+            ],
+            "triangles": 2,
+            "components": "G(5,6;deg=[3, 3, 3, 2, 1])"
+          },
+          {
+            "vertices": [
+              4
+            ],
+            "count": 1,
+            "degree": 5,
+            "missing_from_complete": 5,
+            "link_deg_seq": [
+              3,
+              3,
+              2,
+              2,
+              0
+            ],
+            "triangles": 2,
+            "components": "K4-e + K1"
+          },
+          {
+            "vertices": [
+              5
+            ],
+            "count": 1,
+            "degree": 2,
+            "missing_from_complete": 8,
+            "link_deg_seq": [
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "triangles": 0,
+            "components": "2*K2 + K1"
+          }
+        ],
+        "orbit_size": 180,
+        "representative_edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            5
+          ]
+        ],
+        "class_id": 12
+      },
+      {
+        "label": "n6_class_13",
+        "n": 6,
+        "edges_count": 11,
+        "ye": 11,
+        "diff_ye": 0,
+        "max_pairs_cn2": 15,
+        "degree_sequence": [
+          7,
+          7,
+          6,
+          6,
+          4,
+          3
+        ],
+        "max_deg": 7,
+        "min_deg": 3,
+        "full_star_deg_threshold": 10,
+        "has_full_star": false,
+        "full_star_vertices": [],
+        "lemma6_applies": false,
+        "non_star_edges_pairwise_disjoint": null,
+        "aut": 2,
+        "shadow": 14,
+        "D": 15,
+        "V": -7,
+        "link_types": [
+          {
+            "vertices": [
+              0,
+              1
+            ],
+            "count": 2,
+            "degree": 7,
+            "missing_from_complete": 3,
+            "link_deg_seq": [
+              4,
+              3,
+              3,
+              2,
+              2
+            ],
+            "triangles": 3,
+            "components": "G(5,7;deg=[4, 3, 3, 2, 2])"
+          },
+          {
+            "vertices": [
+              2,
+              3
+            ],
+            "count": 2,
+            "degree": 6,
+            "missing_from_complete": 4,
+            "link_deg_seq": [
+              3,
+              3,
+              3,
+              2,
+              1
+            ],
+            "triangles": 2,
+            "components": "G(5,6;deg=[3, 3, 3, 2, 1])"
+          },
+          {
+            "vertices": [
+              4
+            ],
+            "count": 1,
+            "degree": 4,
+            "missing_from_complete": 6,
+            "link_deg_seq": [
+              2,
+              2,
+              2,
+              2,
+              0
+            ],
+            "triangles": 0,
+            "components": "C4 + K1"
+          },
+          {
+            "vertices": [
+              5
+            ],
+            "count": 1,
+            "degree": 3,
+            "missing_from_complete": 7,
+            "link_deg_seq": [
+              2,
+              2,
+              1,
+              1,
+              0
+            ],
+            "triangles": 0,
+            "components": "P4 + K1"
+          }
+        ],
+        "orbit_size": 360,
+        "representative_edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "class_id": 13
+      },
+      {
+        "label": "n6_class_14",
+        "n": 6,
+        "edges_count": 11,
+        "ye": 11,
+        "diff_ye": 0,
+        "max_pairs_cn2": 15,
+        "degree_sequence": [
+          7,
+          7,
+          6,
+          5,
+          4,
+          4
+        ],
+        "max_deg": 7,
+        "min_deg": 4,
+        "full_star_deg_threshold": 10,
+        "has_full_star": false,
+        "full_star_vertices": [],
+        "lemma6_applies": false,
+        "non_star_edges_pairwise_disjoint": null,
+        "aut": 2,
+        "shadow": 15,
+        "D": 15,
+        "V": -8,
+        "link_types": [
+          {
+            "vertices": [
+              0,
+              1
+            ],
+            "count": 2,
+            "degree": 7,
+            "missing_from_complete": 3,
+            "link_deg_seq": [
+              4,
+              3,
+              3,
+              2,
+              2
+            ],
+            "triangles": 3,
+            "components": "G(5,7;deg=[4, 3, 3, 2, 2])"
+          },
+          {
+            "vertices": [
+              2
+            ],
+            "count": 1,
+            "degree": 6,
+            "missing_from_complete": 4,
+            "link_deg_seq": [
+              3,
+              3,
+              2,
+              2,
+              2
+            ],
+            "triangles": 1,
+            "components": "G(5,6;deg=[3, 3, 2, 2, 2])"
+          },
+          {
+            "vertices": [
+              3
+            ],
+            "count": 1,
+            "degree": 5,
+            "missing_from_complete": 5,
+            "link_deg_seq": [
+              3,
+              3,
+              2,
+              1,
+              1
+            ],
+            "triangles": 1,
+            "components": "G(5,5;deg=[3, 3, 2, 1, 1])"
+          },
+          {
+            "vertices": [
+              4,
+              5
+            ],
+            "count": 2,
+            "degree": 4,
+            "missing_from_complete": 6,
+            "link_deg_seq": [
+              2,
+              2,
+              2,
+              1,
+              1
+            ],
+            "triangles": 0,
+            "components": "P5"
+          }
+        ],
+        "orbit_size": 360,
+        "representative_edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            4,
+            5
+          ]
+        ],
+        "class_id": 14
+      },
+      {
+        "label": "n6_class_15",
+        "n": 6,
+        "edges_count": 11,
+        "ye": 11,
+        "diff_ye": 0,
+        "max_pairs_cn2": 15,
+        "degree_sequence": [
+          7,
+          6,
+          6,
+          6,
+          5,
+          3
+        ],
+        "max_deg": 7,
+        "min_deg": 3,
+        "full_star_deg_threshold": 10,
+        "has_full_star": false,
+        "full_star_vertices": [],
+        "lemma6_applies": false,
+        "non_star_edges_pairwise_disjoint": null,
+        "aut": 2,
+        "shadow": 15,
+        "D": 14,
+        "V": -7,
+        "link_types": [
+          {
+            "vertices": [
+              0
+            ],
+            "count": 1,
+            "degree": 7,
+            "missing_from_complete": 3,
+            "link_deg_seq": [
+              3,
+              3,
+              3,
+              3,
+              2
+            ],
+            "triangles": 2,
+            "components": "G(5,7;deg=[3, 3, 3, 3, 2])"
+          },
+          {
+            "vertices": [
+              1,
+              2,
+              3
+            ],
+            "count": 3,
+            "degree": 6,
+            "missing_from_complete": 4,
+            "link_deg_seq": [
+              3,
+              3,
+              3,
+              2,
+              1
+            ],
+            "triangles": 2,
+            "components": "G(5,6;deg=[3, 3, 3, 2, 1])"
+          },
+          {
+            "vertices": [
+              4
+            ],
+            "count": 1,
+            "degree": 5,
+            "missing_from_complete": 5,
+            "link_deg_seq": [
+              3,
+              2,
+              2,
+              2,
+              1
+            ],
+            "triangles": 0,
+            "components": "G(5,5;deg=[3, 2, 2, 2, 1])"
+          },
+          {
+            "vertices": [
+              5
+            ],
+            "count": 1,
+            "degree": 3,
+            "missing_from_complete": 7,
+            "link_deg_seq": [
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "triangles": 0,
+            "components": "K1,2 + K2"
+          }
+        ],
+        "orbit_size": 360,
+        "representative_edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "class_id": 15
+      },
+      {
+        "label": "n6_class_16",
+        "n": 6,
+        "edges_count": 11,
+        "ye": 11,
+        "diff_ye": 0,
+        "max_pairs_cn2": 15,
+        "degree_sequence": [
+          7,
+          6,
+          6,
+          5,
+          5,
+          4
+        ],
+        "max_deg": 7,
+        "min_deg": 4,
+        "full_star_deg_threshold": 10,
+        "has_full_star": false,
+        "full_star_vertices": [],
+        "lemma6_applies": false,
+        "non_star_edges_pairwise_disjoint": null,
+        "aut": 4,
+        "shadow": 15,
+        "D": 11,
+        "V": -4,
+        "link_types": [
+          {
+            "vertices": [
+              0
+            ],
+            "count": 1,
+            "degree": 7,
+            "missing_from_complete": 3,
+            "link_deg_seq": [
+              3,
+              3,
+              3,
+              3,
+              2
+            ],
+            "triangles": 2,
+            "components": "G(5,7;deg=[3, 3, 3, 3, 2])"
+          },
+          {
+            "vertices": [
+              3,
+              4
+            ],
+            "count": 2,
+            "degree": 6,
+            "missing_from_complete": 4,
+            "link_deg_seq": [
+              3,
+              3,
+              2,
+              2,
+              2
+            ],
+            "triangles": 0,
+            "components": "G(5,6;deg=[3, 3, 2, 2, 2])"
+          },
+          {
+            "vertices": [
+              1,
+              2
+            ],
+            "count": 2,
+            "degree": 5,
+            "missing_from_complete": 5,
+            "link_deg_seq": [
+              3,
+              2,
+              2,
+              2,
+              1
+            ],
+            "triangles": 1,
+            "components": "G(5,5;deg=[3, 2, 2, 2, 1])"
+          },
+          {
+            "vertices": [
+              5
+            ],
+            "count": 1,
+            "degree": 4,
+            "missing_from_complete": 6,
+            "link_deg_seq": [
+              2,
+              2,
+              2,
+              1,
+              1
+            ],
+            "triangles": 1,
+            "components": "K3 + K2"
+          }
+        ],
+        "orbit_size": 180,
+        "representative_edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "class_id": 16
+      },
+      {
+        "label": "n6_class_17",
+        "n": 6,
+        "edges_count": 11,
+        "ye": 11,
+        "diff_ye": 0,
+        "max_pairs_cn2": 15,
+        "degree_sequence": [
+          7,
+          6,
+          6,
+          5,
+          5,
+          4
+        ],
+        "max_deg": 7,
+        "min_deg": 4,
+        "full_star_deg_threshold": 10,
+        "has_full_star": false,
+        "full_star_vertices": [],
+        "lemma6_applies": false,
+        "non_star_edges_pairwise_disjoint": null,
+        "aut": 1,
+        "shadow": 15,
+        "D": 13,
+        "V": -6,
+        "link_types": [
+          {
+            "vertices": [
+              0
+            ],
+            "count": 1,
+            "degree": 7,
+            "missing_from_complete": 3,
+            "link_deg_seq": [
+              3,
+              3,
+              3,
+              3,
+              2
+            ],
+            "triangles": 2,
+            "components": "G(5,7;deg=[3, 3, 3, 3, 2])"
+          },
+          {
+            "vertices": [
+              1,
+              3
+            ],
+            "count": 2,
+            "degree": 6,
+            "missing_from_complete": 4,
+            "link_deg_seq": [
+              3,
+              3,
+              2,
+              2,
+              2
+            ],
+            "triangles": 1,
+            "components": "G(5,6;deg=[3, 3, 2, 2, 2])"
+          },
+          {
+            "vertices": [
+              2
+            ],
+            "count": 1,
+            "degree": 5,
+            "missing_from_complete": 5,
+            "link_deg_seq": [
+              3,
+              2,
+              2,
+              2,
+              1
+            ],
+            "triangles": 1,
+            "components": "G(5,5;deg=[3, 2, 2, 2, 1])"
+          },
+          {
+            "vertices": [
+              4
+            ],
+            "count": 1,
+            "degree": 5,
+            "missing_from_complete": 5,
+            "link_deg_seq": [
+              3,
+              2,
+              2,
+              2,
+              1
+            ],
+            "triangles": 0,
+            "components": "G(5,5;deg=[3, 2, 2, 2, 1])"
+          },
+          {
+            "vertices": [
+              5
+            ],
+            "count": 1,
+            "degree": 4,
+            "missing_from_complete": 6,
+            "link_deg_seq": [
+              2,
+              2,
+              2,
+              1,
+              1
+            ],
+            "triangles": 0,
+            "components": "P5"
+          }
+        ],
+        "orbit_size": 720,
+        "representative_edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "class_id": 17
+      },
+      {
+        "label": "n6_class_18",
+        "n": 6,
+        "edges_count": 11,
+        "ye": 11,
+        "diff_ye": 0,
+        "max_pairs_cn2": 15,
+        "degree_sequence": [
+          6,
+          6,
+          6,
+          5,
+          5,
+          5
+        ],
+        "max_deg": 6,
+        "min_deg": 5,
+        "full_star_deg_threshold": 10,
+        "has_full_star": false,
+        "full_star_vertices": [],
+        "lemma6_applies": false,
+        "non_star_edges_pairwise_disjoint": null,
+        "aut": 6,
+        "shadow": 15,
+        "D": 15,
+        "V": -8,
+        "link_types": [
+          {
+            "vertices": [
+              0,
+              1,
+              2
+            ],
+            "count": 3,
+            "degree": 6,
+            "missing_from_complete": 4,
+            "link_deg_seq": [
+              3,
+              3,
+              2,
+              2,
+              2
+            ],
+            "triangles": 1,
+            "components": "G(5,6;deg=[3, 3, 2, 2, 2])"
+          },
+          {
+            "vertices": [
+              3,
+              4,
+              5
+            ],
+            "count": 3,
+            "degree": 5,
+            "missing_from_complete": 5,
+            "link_deg_seq": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "triangles": 0,
+            "components": "C5"
+          }
+        ],
+        "orbit_size": 120,
+        "representative_edges": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "class_id": 18
+      }
+    ]
+  },
+  "certified_extremal_n7_n8": [
+    {
+      "label": "extremal_n7.json#class1",
+      "n": 7,
+      "edges_count": 17,
+      "ye": 17,
+      "diff_ye": 0,
+      "max_pairs_cn2": 21,
+      "degree_sequence": [
+        15,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "max_deg": 15,
+      "min_deg": 6,
+      "full_star_deg_threshold": 15,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 72,
+      "shadow": 21,
+      "D": 21,
+      "V": -8,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 15,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "triangles": 20,
+          "components": "K6"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 6,
+          "degree": 6,
+          "missing_from_complete": 9,
+          "link_deg_seq": [
+            5,
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(6,6;deg=[5, 2, 2, 1, 1, 1])"
+        }
+      ],
+      "source_file": "structure/extremal_n7.json"
+    },
+    {
+      "label": "extremal_n8.json#class1",
+      "n": 8,
+      "edges_count": 23,
+      "ye": 23,
+      "diff_ye": 0,
+      "max_pairs_cn2": 28,
+      "degree_sequence": [
+        21,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        6
+      ],
+      "max_deg": 21,
+      "min_deg": 6,
+      "full_star_deg_threshold": 21,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 72,
+      "shadow": 28,
+      "D": 27,
+      "V": -9,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 21,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "triangles": 35,
+          "components": "K7"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 6,
+          "degree": 7,
+          "missing_from_complete": 14,
+          "link_deg_seq": [
+            6,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(7,7;deg=[6, 2, 2, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            7
+          ],
+          "count": 1,
+          "degree": 6,
+          "missing_from_complete": 15,
+          "link_deg_seq": [
+            6,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "K1,6"
+        }
+      ],
+      "source_file": "structure/extremal_n8.json"
+    }
+  ],
+  "witnesses": [
+    {
+      "label": "t3_n6_construction.json",
+      "n": 6,
+      "edges_count": 11,
+      "ye": 11,
+      "diff_ye": 0,
+      "max_pairs_cn2": 15,
+      "degree_sequence": [
+        10,
+        5,
+        5,
+        5,
+        4,
+        4
+      ],
+      "max_deg": 10,
+      "min_deg": 4,
+      "full_star_deg_threshold": 10,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 12,
+      "shadow": 15,
+      "D": 13,
+      "V": -6,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 10,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "triangles": 10,
+          "components": "K5"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3
+          ],
+          "count": 3,
+          "degree": 5,
+          "missing_from_complete": 5,
+          "link_deg_seq": [
+            4,
+            2,
+            2,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(5,5;deg=[4, 2, 2, 1, 1])"
+        },
+        {
+          "vertices": [
+            4,
+            5
+          ],
+          "count": 2,
+          "degree": 4,
+          "missing_from_complete": 6,
+          "link_deg_seq": [
+            4,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "K1,4"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    },
+    {
+      "label": "t3_n7_A_17.json",
+      "n": 7,
+      "edges_count": 17,
+      "ye": 17,
+      "diff_ye": 0,
+      "max_pairs_cn2": 21,
+      "degree_sequence": [
+        15,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "max_deg": 15,
+      "min_deg": 6,
+      "full_star_deg_threshold": 15,
+      "has_full_star": true,
+      "full_star_vertices": [
+        4
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 72,
+      "shadow": 21,
+      "D": 21,
+      "V": -8,
+      "link_types": [
+        {
+          "vertices": [
+            4
+          ],
+          "count": 1,
+          "degree": 15,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "triangles": 20,
+          "components": "K6"
+        },
+        {
+          "vertices": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6
+          ],
+          "count": 6,
+          "degree": 6,
+          "missing_from_complete": 9,
+          "link_deg_seq": [
+            5,
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(6,6;deg=[5, 2, 2, 1, 1, 1])"
+        }
+      ],
+      "found_by": "A",
+      "method": "HiGHS 1.16.0, plain model, maximisation"
+    },
+    {
+      "label": "t3_n7_B_17.json",
+      "n": 7,
+      "edges_count": 17,
+      "ye": 17,
+      "diff_ye": 0,
+      "max_pairs_cn2": 21,
+      "degree_sequence": [
+        15,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "max_deg": 15,
+      "min_deg": 6,
+      "full_star_deg_threshold": 15,
+      "has_full_star": true,
+      "full_star_vertices": [
+        5
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 72,
+      "shadow": 21,
+      "D": 21,
+      "V": -8,
+      "link_types": [
+        {
+          "vertices": [
+            5
+          ],
+          "count": 1,
+          "degree": 15,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "triangles": 20,
+          "components": "K6"
+        },
+        {
+          "vertices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6
+          ],
+          "count": 6,
+          "degree": 6,
+          "missing_from_complete": 9,
+          "link_deg_seq": [
+            5,
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(6,6;deg=[5, 2, 2, 1, 1, 1])"
+        }
+      ],
+      "found_by": "B",
+      "method": "SCIP 10.0 (pyscipopt 6.3.0), plain model, maximisation"
+    },
+    {
+      "label": "t3_n7_construction.json",
+      "n": 7,
+      "edges_count": 17,
+      "ye": 17,
+      "diff_ye": 0,
+      "max_pairs_cn2": 21,
+      "degree_sequence": [
+        15,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "max_deg": 15,
+      "min_deg": 6,
+      "full_star_deg_threshold": 15,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 72,
+      "shadow": 21,
+      "D": 21,
+      "V": -8,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 15,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "triangles": 20,
+          "components": "K6"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 6,
+          "degree": 6,
+          "missing_from_complete": 9,
+          "link_deg_seq": [
+            5,
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(6,6;deg=[5, 2, 2, 1, 1, 1])"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    },
+    {
+      "label": "t3_n8_A_23.json",
+      "n": 8,
+      "edges_count": 23,
+      "ye": 23,
+      "diff_ye": 0,
+      "max_pairs_cn2": 28,
+      "degree_sequence": [
+        21,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        6
+      ],
+      "max_deg": 21,
+      "min_deg": 6,
+      "full_star_deg_threshold": 21,
+      "has_full_star": true,
+      "full_star_vertices": [
+        3
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 72,
+      "shadow": 28,
+      "D": 27,
+      "V": -9,
+      "link_types": [
+        {
+          "vertices": [
+            3
+          ],
+          "count": 1,
+          "degree": 21,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "triangles": 35,
+          "components": "K7"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "count": 6,
+          "degree": 7,
+          "missing_from_complete": 14,
+          "link_deg_seq": [
+            6,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(7,7;deg=[6, 2, 2, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 6,
+          "missing_from_complete": 15,
+          "link_deg_seq": [
+            6,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "K1,6"
+        }
+      ],
+      "found_by": "A",
+      "method": "HiGHS 1.16.0, plain model, maximisation"
+    },
+    {
+      "label": "t3_n8_B_23.json",
+      "n": 8,
+      "edges_count": 23,
+      "ye": 23,
+      "diff_ye": 0,
+      "max_pairs_cn2": 28,
+      "degree_sequence": [
+        21,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        6
+      ],
+      "max_deg": 21,
+      "min_deg": 6,
+      "full_star_deg_threshold": 21,
+      "has_full_star": true,
+      "full_star_vertices": [
+        3
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 72,
+      "shadow": 28,
+      "D": 27,
+      "V": -9,
+      "link_types": [
+        {
+          "vertices": [
+            3
+          ],
+          "count": 1,
+          "degree": 21,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "triangles": 35,
+          "components": "K7"
+        },
+        {
+          "vertices": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            7
+          ],
+          "count": 6,
+          "degree": 7,
+          "missing_from_complete": 14,
+          "link_deg_seq": [
+            6,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(7,7;deg=[6, 2, 2, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            6
+          ],
+          "count": 1,
+          "degree": 6,
+          "missing_from_complete": 15,
+          "link_deg_seq": [
+            6,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "K1,6"
+        }
+      ],
+      "found_by": "B",
+      "method": "SCIP 10.0 (pyscipopt 6.3.0), plain model, maximisation"
+    },
+    {
+      "label": "t3_n8_construction.json",
+      "n": 8,
+      "edges_count": 23,
+      "ye": 23,
+      "diff_ye": 0,
+      "max_pairs_cn2": 28,
+      "degree_sequence": [
+        21,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        6
+      ],
+      "max_deg": 21,
+      "min_deg": 6,
+      "full_star_deg_threshold": 21,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 72,
+      "shadow": 28,
+      "D": 27,
+      "V": -9,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 21,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "triangles": 35,
+          "components": "K7"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 6,
+          "degree": 7,
+          "missing_from_complete": 14,
+          "link_deg_seq": [
+            6,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(7,7;deg=[6, 2, 2, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            7
+          ],
+          "count": 1,
+          "degree": 6,
+          "missing_from_complete": 15,
+          "link_deg_seq": [
+            6,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "K1,6"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    },
+    {
+      "label": "t3_n9_agent_30.json",
+      "n": 9,
+      "edges_count": 30,
+      "ye": 30,
+      "diff_ye": 0,
+      "max_pairs_cn2": 36,
+      "degree_sequence": [
+        27,
+        9,
+        8,
+        8,
+        8,
+        8,
+        8,
+        7,
+        7
+      ],
+      "max_deg": 27,
+      "min_deg": 7,
+      "full_star_deg_threshold": 28,
+      "has_full_star": false,
+      "full_star_vertices": [],
+      "lemma6_applies": false,
+      "non_star_edges_pairwise_disjoint": null,
+      "aut": 24,
+      "shadow": 36,
+      "D": 36,
+      "V": -12,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 27,
+          "missing_from_complete": 1,
+          "link_deg_seq": [
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            6,
+            6
+          ],
+          "triangles": 50,
+          "components": "K8-e"
+        },
+        {
+          "vertices": [
+            1
+          ],
+          "count": 1,
+          "degree": 9,
+          "missing_from_complete": 19,
+          "link_deg_seq": [
+            7,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "triangles": 2,
+          "components": "G(8,9;deg=[7, 2, 2, 2, 2, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 5,
+          "degree": 8,
+          "missing_from_complete": 20,
+          "link_deg_seq": [
+            7,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(8,8;deg=[7, 2, 2, 1, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            7,
+            8
+          ],
+          "count": 2,
+          "degree": 7,
+          "missing_from_complete": 21,
+          "link_deg_seq": [
+            6,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "G(8,7;deg=[6, 2, 1, 1, 1, 1, 1, 1])"
+        }
+      ],
+      "found_by": "agent",
+      "method": "degree-bounded HiGHS ILP (n9_m30_nonstar)"
+    },
+    {
+      "label": "t3_n9_construction.json",
+      "n": 9,
+      "edges_count": 30,
+      "ye": 30,
+      "diff_ye": 0,
+      "max_pairs_cn2": 36,
+      "degree_sequence": [
+        28,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        7,
+        7
+      ],
+      "max_deg": 28,
+      "min_deg": 7,
+      "full_star_deg_threshold": 28,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 144,
+      "shadow": 36,
+      "D": 34,
+      "V": -10,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 28,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          "triangles": 56,
+          "components": "K8"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "count": 6,
+          "degree": 8,
+          "missing_from_complete": 20,
+          "link_deg_seq": [
+            7,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(8,8;deg=[7, 2, 2, 1, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            7,
+            8
+          ],
+          "count": 2,
+          "degree": 7,
+          "missing_from_complete": 21,
+          "link_deg_seq": [
+            7,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "K1,7"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    },
+    {
+      "label": "t3_n10_construction.json",
+      "n": 10,
+      "edges_count": 39,
+      "ye": 39,
+      "diff_ye": 0,
+      "max_pairs_cn2": 45,
+      "degree_sequence": [
+        36,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "max_deg": 36,
+      "min_deg": 9,
+      "full_star_deg_threshold": 36,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 1296,
+      "shadow": 45,
+      "D": 45,
+      "V": -12,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 36,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "triangles": 84,
+          "components": "K9"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "count": 9,
+          "degree": 9,
+          "missing_from_complete": 27,
+          "link_deg_seq": [
+            8,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(9,9;deg=[8, 2, 2, 1, 1, 1, 1, 1, 1])"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    },
+    {
+      "label": "t3_n11_construction.json",
+      "n": 11,
+      "edges_count": 48,
+      "ye": 48,
+      "diff_ye": 0,
+      "max_pairs_cn2": 55,
+      "degree_sequence": [
+        45,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        9
+      ],
+      "max_deg": 45,
+      "min_deg": 9,
+      "full_star_deg_threshold": 45,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 1296,
+      "shadow": 55,
+      "D": 54,
+      "V": -13,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 45,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          "triangles": 120,
+          "components": "K10"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "count": 9,
+          "degree": 10,
+          "missing_from_complete": 35,
+          "link_deg_seq": [
+            9,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(10,10;deg=[9, 2, 2, 1, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            10
+          ],
+          "count": 1,
+          "degree": 9,
+          "missing_from_complete": 36,
+          "link_deg_seq": [
+            9,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "K1,9"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    },
+    {
+      "label": "t3_n12_agent_58.json",
+      "n": 12,
+      "edges_count": 58,
+      "ye": 58,
+      "diff_ye": 0,
+      "max_pairs_cn2": 66,
+      "degree_sequence": [
+        54,
+        12,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        10,
+        10
+      ],
+      "max_deg": 54,
+      "min_deg": 10,
+      "full_star_deg_threshold": 55,
+      "has_full_star": false,
+      "full_star_vertices": [],
+      "lemma6_applies": false,
+      "non_star_edges_pairwise_disjoint": null,
+      "aut": 288,
+      "shadow": 66,
+      "D": 66,
+      "V": -16,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 54,
+          "missing_from_complete": 1,
+          "link_deg_seq": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            9,
+            9
+          ],
+          "triangles": 156,
+          "components": "K11-e"
+        },
+        {
+          "vertices": [
+            2
+          ],
+          "count": 1,
+          "degree": 12,
+          "missing_from_complete": 43,
+          "link_deg_seq": [
+            10,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 2,
+          "components": "G(11,12;deg=[10, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            11
+          ],
+          "count": 8,
+          "degree": 11,
+          "missing_from_complete": 44,
+          "link_deg_seq": [
+            10,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(11,11;deg=[10, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            9,
+            10
+          ],
+          "count": 2,
+          "degree": 10,
+          "missing_from_complete": 45,
+          "link_deg_seq": [
+            9,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "G(11,10;deg=[9, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        }
+      ],
+      "found_by": "agent",
+      "method": "tabu_breakout (star_gentle, max_deg=54)"
+    },
+    {
+      "label": "t3_n12_construction.json",
+      "n": 12,
+      "edges_count": 58,
+      "ye": 58,
+      "diff_ye": 0,
+      "max_pairs_cn2": 66,
+      "degree_sequence": [
+        55,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        10,
+        10
+      ],
+      "max_deg": 55,
+      "min_deg": 10,
+      "full_star_deg_threshold": 55,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 2592,
+      "shadow": 66,
+      "D": 64,
+      "V": -14,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 55,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "triangles": 165,
+          "components": "K11"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "count": 9,
+          "degree": 11,
+          "missing_from_complete": 44,
+          "link_deg_seq": [
+            10,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(11,11;deg=[10, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            10,
+            11
+          ],
+          "count": 2,
+          "degree": 10,
+          "missing_from_complete": 45,
+          "link_deg_seq": [
+            10,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "K1,10"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    },
+    {
+      "label": "t3_n13_construction.json",
+      "n": 13,
+      "edges_count": 70,
+      "ye": 70,
+      "diff_ye": 0,
+      "max_pairs_cn2": 78,
+      "degree_sequence": [
+        66,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "max_deg": 66,
+      "min_deg": 12,
+      "full_star_deg_threshold": 66,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 31104,
+      "shadow": 78,
+      "D": 78,
+      "V": -16,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 66,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11
+          ],
+          "triangles": 220,
+          "components": "K12"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "count": 12,
+          "degree": 12,
+          "missing_from_complete": 54,
+          "link_deg_seq": [
+            11,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(12,12;deg=[11, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    },
+    {
+      "label": "t3_n14_construction.json",
+      "n": 14,
+      "edges_count": 82,
+      "ye": 82,
+      "diff_ye": 0,
+      "max_pairs_cn2": 91,
+      "degree_sequence": [
+        78,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        12
+      ],
+      "max_deg": 78,
+      "min_deg": 12,
+      "full_star_deg_threshold": 78,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 31104,
+      "shadow": 91,
+      "D": 90,
+      "V": -17,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 78,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "triangles": 286,
+          "components": "K13"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "count": 12,
+          "degree": 13,
+          "missing_from_complete": 65,
+          "link_deg_seq": [
+            12,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(13,13;deg=[12, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            13
+          ],
+          "count": 1,
+          "degree": 12,
+          "missing_from_complete": 66,
+          "link_deg_seq": [
+            12,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "K1,12"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    },
+    {
+      "label": "t3_n15_agent_95.json",
+      "n": 15,
+      "edges_count": 95,
+      "ye": 95,
+      "diff_ye": 0,
+      "max_pairs_cn2": 105,
+      "degree_sequence": [
+        90,
+        15,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        13,
+        13
+      ],
+      "max_deg": 90,
+      "min_deg": 13,
+      "full_star_deg_threshold": 91,
+      "has_full_star": false,
+      "full_star_vertices": [],
+      "lemma6_applies": false,
+      "non_star_edges_pairwise_disjoint": null,
+      "aut": 5184,
+      "shadow": 105,
+      "D": 105,
+      "V": -20,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 90,
+          "missing_from_complete": 1,
+          "link_deg_seq": [
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            12,
+            12
+          ],
+          "triangles": 352,
+          "components": "K14-e"
+        },
+        {
+          "vertices": [
+            1
+          ],
+          "count": 1,
+          "degree": 15,
+          "missing_from_complete": 76,
+          "link_deg_seq": [
+            13,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 2,
+          "components": "G(14,15;deg=[13, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "count": 11,
+          "degree": 14,
+          "missing_from_complete": 77,
+          "link_deg_seq": [
+            13,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(14,14;deg=[13, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            2,
+            3
+          ],
+          "count": 2,
+          "degree": 13,
+          "missing_from_complete": 78,
+          "link_deg_seq": [
+            12,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "G(14,13;deg=[12, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        }
+      ],
+      "found_by": "agent",
+      "method": "star minus 1 edge + 2-petal sunflower + disjoint matching (generalized from n=9 ILP)"
+    },
+    {
+      "label": "t3_n15_construction.json",
+      "n": 15,
+      "edges_count": 95,
+      "ye": 95,
+      "diff_ye": 0,
+      "max_pairs_cn2": 105,
+      "degree_sequence": [
+        91,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        13,
+        13
+      ],
+      "max_deg": 91,
+      "min_deg": 13,
+      "full_star_deg_threshold": 91,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 62208,
+      "shadow": 105,
+      "D": 103,
+      "V": -18,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 91,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13
+          ],
+          "triangles": 364,
+          "components": "K14"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "count": 12,
+          "degree": 14,
+          "missing_from_complete": 77,
+          "link_deg_seq": [
+            13,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(14,14;deg=[13, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            13,
+            14
+          ],
+          "count": 2,
+          "degree": 13,
+          "missing_from_complete": 78,
+          "link_deg_seq": [
+            13,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "K1,13"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    },
+    {
+      "label": "t3_n16_construction.json",
+      "n": 16,
+      "edges_count": 110,
+      "ye": 110,
+      "diff_ye": 0,
+      "max_pairs_cn2": 120,
+      "degree_sequence": [
+        105,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "max_deg": 105,
+      "min_deg": 15,
+      "full_star_deg_threshold": 105,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 933120,
+      "shadow": 120,
+      "D": 120,
+      "V": -20,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 105,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14
+          ],
+          "triangles": 455,
+          "components": "K15"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "count": 15,
+          "degree": 15,
+          "missing_from_complete": 90,
+          "link_deg_seq": [
+            14,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(15,15;deg=[14, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    },
+    {
+      "label": "t3_n17_construction.json",
+      "n": 17,
+      "edges_count": 125,
+      "ye": 125,
+      "diff_ye": 0,
+      "max_pairs_cn2": 136,
+      "degree_sequence": [
+        120,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        15
+      ],
+      "max_deg": 120,
+      "min_deg": 15,
+      "full_star_deg_threshold": 120,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 933120,
+      "shadow": 136,
+      "D": 135,
+      "V": -21,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 120,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "triangles": 560,
+          "components": "K16"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "count": 15,
+          "degree": 16,
+          "missing_from_complete": 104,
+          "link_deg_seq": [
+            15,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(16,16;deg=[15, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            16
+          ],
+          "count": 1,
+          "degree": 15,
+          "missing_from_complete": 105,
+          "link_deg_seq": [
+            15,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "K1,15"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    },
+    {
+      "label": "t3_n18_agent_141.json",
+      "n": 18,
+      "edges_count": 141,
+      "ye": 141,
+      "diff_ye": 0,
+      "max_pairs_cn2": 153,
+      "degree_sequence": [
+        135,
+        18,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        16,
+        16
+      ],
+      "max_deg": 135,
+      "min_deg": 16,
+      "full_star_deg_threshold": 136,
+      "has_full_star": false,
+      "full_star_vertices": [],
+      "lemma6_applies": false,
+      "non_star_edges_pairwise_disjoint": null,
+      "aut": 124416,
+      "shadow": 153,
+      "D": 153,
+      "V": -24,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 135,
+          "missing_from_complete": 1,
+          "link_deg_seq": [
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            15,
+            15
+          ],
+          "triangles": 665,
+          "components": "K17-e"
+        },
+        {
+          "vertices": [
+            1
+          ],
+          "count": 1,
+          "degree": 18,
+          "missing_from_complete": 118,
+          "link_deg_seq": [
+            16,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 2,
+          "components": "G(17,18;deg=[16, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "count": 14,
+          "degree": 17,
+          "missing_from_complete": 119,
+          "link_deg_seq": [
+            16,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(17,17;deg=[16, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            2,
+            3
+          ],
+          "count": 2,
+          "degree": 16,
+          "missing_from_complete": 120,
+          "link_deg_seq": [
+            15,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "G(17,16;deg=[15, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        }
+      ],
+      "found_by": "agent",
+      "method": "star minus 1 edge + 2-petal sunflower + disjoint matching (generalized from n=9 ILP)"
+    },
+    {
+      "label": "t3_n18_construction.json",
+      "n": 18,
+      "edges_count": 141,
+      "ye": 141,
+      "diff_ye": 0,
+      "max_pairs_cn2": 153,
+      "degree_sequence": [
+        136,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        16,
+        16
+      ],
+      "max_deg": 136,
+      "min_deg": 16,
+      "full_star_deg_threshold": 136,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 1866240,
+      "shadow": 153,
+      "D": 151,
+      "V": -22,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 136,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16
+          ],
+          "triangles": 680,
+          "components": "K17"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "count": 15,
+          "degree": 17,
+          "missing_from_complete": 119,
+          "link_deg_seq": [
+            16,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(17,17;deg=[16, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            16,
+            17
+          ],
+          "count": 2,
+          "degree": 16,
+          "missing_from_complete": 120,
+          "link_deg_seq": [
+            16,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "K1,16"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    },
+    {
+      "label": "t3_n19_construction.json",
+      "n": 19,
+      "edges_count": 159,
+      "ye": 159,
+      "diff_ye": 0,
+      "max_pairs_cn2": 171,
+      "degree_sequence": [
+        153,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "max_deg": 153,
+      "min_deg": 18,
+      "full_star_deg_threshold": 153,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 33592320,
+      "shadow": 171,
+      "D": 171,
+      "V": -24,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 153,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17,
+            17
+          ],
+          "triangles": 816,
+          "components": "K18"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "count": 18,
+          "degree": 18,
+          "missing_from_complete": 135,
+          "link_deg_seq": [
+            17,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(18,18;deg=[17, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    },
+    {
+      "label": "t3_n20_construction_180.json",
+      "n": 20,
+      "edges_count": 180,
+      "ye": 177,
+      "diff_ye": 3,
+      "max_pairs_cn2": 190,
+      "degree_sequence": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "max_deg": 27,
+      "min_deg": 27,
+      "full_star_deg_threshold": 171,
+      "has_full_star": false,
+      "full_star_vertices": [],
+      "lemma6_applies": false,
+      "non_star_edges_pairwise_disjoint": null,
+      "aut": 5760,
+      "shadow": 190,
+      "D": 190,
+      "V": -20,
+      "link_types": [
+        {
+          "vertices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "count": 20,
+          "degree": 27,
+          "missing_from_complete": 144,
+          "link_deg_seq": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            2
+          ],
+          "triangles": 17,
+          "components": "4*K4 + K3"
+        }
+      ],
+      "found_by": "construction",
+      "method": "PG(2,4) minus one point: all triples inside the truncated lines"
+    },
+    {
+      "label": "t3_n20_construction.json",
+      "n": 20,
+      "edges_count": 177,
+      "ye": 177,
+      "diff_ye": 0,
+      "max_pairs_cn2": 190,
+      "degree_sequence": [
+        171,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        18
+      ],
+      "max_deg": 171,
+      "min_deg": 18,
+      "full_star_deg_threshold": 171,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 33592320,
+      "shadow": 190,
+      "D": 189,
+      "V": -25,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 171,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18
+          ],
+          "triangles": 969,
+          "components": "K19"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "count": 18,
+          "degree": 19,
+          "missing_from_complete": 152,
+          "link_deg_seq": [
+            18,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(19,19;deg=[18, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            19
+          ],
+          "count": 1,
+          "degree": 18,
+          "missing_from_complete": 153,
+          "link_deg_seq": [
+            18,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "K1,18"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    },
+    {
+      "label": "t3_n21_construction_210.json",
+      "n": 21,
+      "edges_count": 210,
+      "ye": 196,
+      "diff_ye": 14,
+      "max_pairs_cn2": 210,
+      "degree_sequence": [
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "max_deg": 30,
+      "min_deg": 30,
+      "full_star_deg_threshold": 190,
+      "has_full_star": false,
+      "full_star_vertices": [],
+      "lemma6_applies": false,
+      "non_star_edges_pairwise_disjoint": null,
+      "aut": 120960,
+      "shadow": 210,
+      "D": 210,
+      "V": 0,
+      "link_types": [
+        {
+          "vertices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "count": 21,
+          "degree": 30,
+          "missing_from_complete": 160,
+          "link_deg_seq": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "triangles": 20,
+          "components": "5*K4"
+        }
+      ],
+      "found_by": "construction",
+      "method": "PG(2,4): all triples inside the 21 lines (Furedi 1984, S(2,5,21))"
+    },
+    {
+      "label": "t3_n21_construction.json",
+      "n": 21,
+      "edges_count": 196,
+      "ye": 196,
+      "diff_ye": 0,
+      "max_pairs_cn2": 210,
+      "degree_sequence": [
+        190,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        19,
+        19
+      ],
+      "max_deg": 190,
+      "min_deg": 19,
+      "full_star_deg_threshold": 190,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 67184640,
+      "shadow": 210,
+      "D": 208,
+      "V": -26,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 190,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19,
+            19
+          ],
+          "triangles": 1140,
+          "components": "K20"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "count": 18,
+          "degree": 20,
+          "missing_from_complete": 170,
+          "link_deg_seq": [
+            19,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(20,20;deg=[19, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            19,
+            20
+          ],
+          "count": 2,
+          "degree": 19,
+          "missing_from_complete": 171,
+          "link_deg_seq": [
+            19,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "K1,19"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    },
+    {
+      "label": "t3_n22_construction.json",
+      "n": 22,
+      "edges_count": 217,
+      "ye": 217,
+      "diff_ye": 0,
+      "max_pairs_cn2": 231,
+      "degree_sequence": [
+        210,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21
+      ],
+      "max_deg": 210,
+      "min_deg": 21,
+      "full_star_deg_threshold": 210,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 1410877440,
+      "shadow": 231,
+      "D": 231,
+      "V": -28,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 210,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20
+          ],
+          "triangles": 1330,
+          "components": "K21"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "count": 21,
+          "degree": 21,
+          "missing_from_complete": 189,
+          "link_deg_seq": [
+            20,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(21,21;deg=[20, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    },
+    {
+      "label": "t3_n23_construction.json",
+      "n": 23,
+      "edges_count": 238,
+      "ye": 238,
+      "diff_ye": 0,
+      "max_pairs_cn2": 253,
+      "degree_sequence": [
+        231,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        21
+      ],
+      "max_deg": 231,
+      "min_deg": 21,
+      "full_star_deg_threshold": 231,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 1410877440,
+      "shadow": 253,
+      "D": 252,
+      "V": -29,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 231,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21,
+            21
+          ],
+          "triangles": 1540,
+          "components": "K22"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "count": 21,
+          "degree": 22,
+          "missing_from_complete": 209,
+          "link_deg_seq": [
+            21,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(22,22;deg=[21, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            22
+          ],
+          "count": 1,
+          "degree": 21,
+          "missing_from_complete": 210,
+          "link_deg_seq": [
+            21,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "K1,21"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    },
+    {
+      "label": "t3_n24_construction_264.json",
+      "n": 24,
+      "edges_count": 264,
+      "ye": 260,
+      "diff_ye": 4,
+      "max_pairs_cn2": 276,
+      "degree_sequence": [
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33,
+        33
+      ],
+      "max_deg": 33,
+      "min_deg": 33,
+      "full_star_deg_threshold": 253,
+      "has_full_star": false,
+      "full_star_vertices": [],
+      "lemma6_applies": false,
+      "non_star_edges_pairwise_disjoint": null,
+      "aut": 480,
+      "shadow": 276,
+      "D": 276,
+      "V": -24,
+      "link_types": [
+        {
+          "vertices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "count": 24,
+          "degree": 33,
+          "missing_from_complete": 220,
+          "link_deg_seq": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            2
+          ],
+          "triangles": 21,
+          "components": "5*K4 + K3"
+        }
+      ],
+      "found_by": "construction",
+      "method": "AG(2,5) minus one point: all triples inside the truncated lines"
+    },
+    {
+      "label": "t3_n24_construction.json",
+      "n": 24,
+      "edges_count": 260,
+      "ye": 260,
+      "diff_ye": 0,
+      "max_pairs_cn2": 276,
+      "degree_sequence": [
+        253,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        22,
+        22
+      ],
+      "max_deg": 253,
+      "min_deg": 22,
+      "full_star_deg_threshold": 253,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 2821754880,
+      "shadow": 276,
+      "D": 274,
+      "V": -30,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 253,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            22,
+            22,
+            22,
+            22,
+            22,
+            22,
+            22,
+            22,
+            22,
+            22,
+            22,
+            22,
+            22,
+            22,
+            22,
+            22,
+            22,
+            22,
+            22,
+            22,
+            22,
+            22,
+            22
+          ],
+          "triangles": 1771,
+          "components": "K23"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "count": 21,
+          "degree": 23,
+          "missing_from_complete": 230,
+          "link_deg_seq": [
+            22,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(23,23;deg=[22, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        },
+        {
+          "vertices": [
+            22,
+            23
+          ],
+          "count": 2,
+          "degree": 22,
+          "missing_from_complete": 231,
+          "link_deg_seq": [
+            22,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 0,
+          "components": "K1,22"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    },
+    {
+      "label": "t3_n25_construction_300.json",
+      "n": 25,
+      "edges_count": 300,
+      "ye": 284,
+      "diff_ye": 16,
+      "max_pairs_cn2": 300,
+      "degree_sequence": [
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36,
+        36
+      ],
+      "max_deg": 36,
+      "min_deg": 36,
+      "full_star_deg_threshold": 276,
+      "has_full_star": false,
+      "full_star_vertices": [],
+      "lemma6_applies": false,
+      "non_star_edges_pairwise_disjoint": null,
+      "aut": 12000,
+      "shadow": 300,
+      "D": 300,
+      "V": 0,
+      "link_types": [
+        {
+          "vertices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "count": 25,
+          "degree": 36,
+          "missing_from_complete": 240,
+          "link_deg_seq": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "triangles": 24,
+          "components": "6*K4"
+        }
+      ],
+      "found_by": "construction",
+      "method": "AG(2,5): all triples inside the 30 lines (Furedi 1984, S(2,5,25))"
+    },
+    {
+      "label": "t3_n25_construction.json",
+      "n": 25,
+      "edges_count": 284,
+      "ye": 284,
+      "diff_ye": 0,
+      "max_pairs_cn2": 300,
+      "degree_sequence": [
+        276,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "max_deg": 276,
+      "min_deg": 24,
+      "full_star_deg_threshold": 276,
+      "has_full_star": true,
+      "full_star_vertices": [
+        0
+      ],
+      "lemma6_applies": true,
+      "non_star_edges_pairwise_disjoint": true,
+      "aut": 67722117120,
+      "shadow": 300,
+      "D": 300,
+      "V": -32,
+      "link_types": [
+        {
+          "vertices": [
+            0
+          ],
+          "count": 1,
+          "degree": 276,
+          "missing_from_complete": 0,
+          "link_deg_seq": [
+            23,
+            23,
+            23,
+            23,
+            23,
+            23,
+            23,
+            23,
+            23,
+            23,
+            23,
+            23,
+            23,
+            23,
+            23,
+            23,
+            23,
+            23,
+            23,
+            23,
+            23,
+            23,
+            23,
+            23
+          ],
+          "triangles": 2024,
+          "components": "K24"
+        },
+        {
+          "vertices": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24
+          ],
+          "count": 24,
+          "degree": 24,
+          "missing_from_complete": 252,
+          "link_deg_seq": [
+            23,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "triangles": 1,
+          "components": "G(24,24;deg=[23, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1])"
+        }
+      ],
+      "found_by": "construction",
+      "method": "star + floor((n-1)/t) disjoint edges (Furedi 1984)"
+    }
+  ]
+}

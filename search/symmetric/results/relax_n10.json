@@ -1,0 +1,166 @@
+{
+  "n": 10,
+  "ye": 39,
+  "best_any": {
+    "edge_count": 39,
+    "source": "relax_Z2_c3_f4",
+    "is_full_star": true
+  },
+  "best_nonstar": {
+    "edge_count": 38,
+    "source": "seed_n10_r1_m38_Z3wrZ2_f4_nostar",
+    "degree_sequence": [
+      35,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      8,
+      8
+    ]
+  },
+  "subgroup_results": [
+    {
+      "group": "relax_Z2_c3_f4",
+      "num_orbits": 68,
+      "num_alive": 68,
+      "status": "Optimal",
+      "edge_count": 39,
+      "is_full_star": true,
+      "max_degree": 36,
+      "elapsed": 0.8509,
+      "nonstar_edge_count": 38,
+      "nonstar_status": "Optimal",
+      "nonstar_elapsed": 1.4368
+    },
+    {
+      "group": "relax_Z2_c4_f2",
+      "num_orbits": 64,
+      "num_alive": 64,
+      "status": "Optimal",
+      "edge_count": 39,
+      "is_full_star": true,
+      "max_degree": 36,
+      "elapsed": 2.2384,
+      "nonstar_edge_count": 38,
+      "nonstar_status": "Optimal",
+      "nonstar_elapsed": 3.9577
+    },
+    {
+      "group": "relax_Z2_c5_f0",
+      "num_orbits": 60,
+      "num_alive": 60,
+      "status": "Optimal",
+      "edge_count": 30,
+      "is_full_star": false,
+      "max_degree": 9,
+      "elapsed": 0.3203
+    },
+    {
+      "group": "relax_Z3_c2_f4",
+      "num_orbits": 44,
+      "num_alive": 44,
+      "status": "Optimal",
+      "edge_count": 39,
+      "is_full_star": true,
+      "max_degree": 36,
+      "elapsed": 0.4519,
+      "nonstar_edge_count": 38,
+      "nonstar_status": "Optimal",
+      "nonstar_elapsed": 0.9831
+    },
+    {
+      "group": "relax_Z3_c3_f1",
+      "num_orbits": 42,
+      "num_alive": 42,
+      "status": "Optimal",
+      "edge_count": 39,
+      "is_full_star": true,
+      "max_degree": 36,
+      "elapsed": 2.1519,
+      "nonstar_edge_count": 37,
+      "nonstar_status": "Optimal",
+      "nonstar_elapsed": 2.6412
+    },
+    {
+      "group": "relax_Z4_c2_f2",
+      "num_orbits": 32,
+      "num_alive": 32,
+      "status": "Optimal",
+      "edge_count": 36,
+      "is_full_star": false,
+      "max_degree": 32,
+      "elapsed": 0.0984
+    },
+    {
+      "group": "relax_Z5_c2_f0",
+      "num_orbits": 24,
+      "num_alive": 24,
+      "status": "Optimal",
+      "edge_count": 30,
+      "is_full_star": false,
+      "max_degree": 10,
+      "elapsed": 0.6029
+    }
+  ],
+  "lns_logs": [
+    {
+      "seed": "seed_lowdeg_n10_r1_m30_Z_10",
+      "mode": "nonstar",
+      "init_m": 30,
+      "best_m": 31,
+      "best_is_star": false,
+      "best_max_degree": 12,
+      "rounds": 10
+    },
+    {
+      "seed": "seed_lowdeg_n10_r1_m30_Z_10",
+      "mode": "unrestricted",
+      "init_m": 30,
+      "best_m": 31,
+      "best_is_star": false,
+      "best_max_degree": 11,
+      "rounds": 10
+    },
+    {
+      "seed": "seed_lowdeg_n10_r2_m30_Z5_c2_f0",
+      "mode": "nonstar",
+      "init_m": 30,
+      "best_m": 31,
+      "best_is_star": false,
+      "best_max_degree": 12,
+      "rounds": 10
+    },
+    {
+      "seed": "seed_lowdeg_n10_r2_m30_Z5_c2_f0",
+      "mode": "unrestricted",
+      "init_m": 30,
+      "best_m": 39,
+      "best_is_star": true,
+      "best_max_degree": 36,
+      "rounds": 10
+    },
+    {
+      "seed": "seed_n10_r1_m38_Z3wrZ2_f4_nostar",
+      "mode": "nonstar",
+      "init_m": 38,
+      "best_m": 38,
+      "best_is_star": false,
+      "best_max_degree": 35,
+      "rounds": 6
+    },
+    {
+      "seed": "seed_n10_r2_m38_Z6_x_Z2_intrans_f2_nostar",
+      "mode": "nonstar",
+      "init_m": 38,
+      "best_m": 38,
+      "best_is_star": false,
+      "best_max_degree": 35,
+      "rounds": 6
+    }
+  ],
+  "elapsed_sec": 87.0
+}

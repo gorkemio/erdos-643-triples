@@ -1,0 +1,1340 @@
+{
+  "phase": "phase1_main",
+  "wall_sec": 70.93,
+  "total_jobs": 504,
+  "per_n": {
+    "8": {
+      "stats": {
+        "jobs": 72,
+        "sa_steps": 42900000,
+        "tabu_steps": 400000,
+        "ils_iters": 1860,
+        "cpu_sec": 7.566790342330933
+      },
+      "v0_classes": [
+        {
+          "class_id": 1,
+          "path": "search/hunt_climb/results/n8/n8_v0_class01_E12.json",
+          "V": 0,
+          "E": 12,
+          "shadow": 15,
+          "D": 9,
+          "method": "tabu/unrestricted/empty",
+          "structure": "K_5-free avoiding family; supp=7/8; deg=[8^3,3^4]; codeg={4:3,2:12}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 2,
+          "path": "search/hunt_climb/results/n8/n8_v0_class02_E10.json",
+          "V": 0,
+          "E": 10,
+          "shadow": 10,
+          "D": 10,
+          "method": "tabu/unrestricted/empty",
+          "structure": "single K_5 + 3 isolated",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 3,
+          "path": "search/hunt_climb/results/n8/n8_v0_class03_E9.json",
+          "V": 0,
+          "E": 9,
+          "shadow": 12,
+          "D": 6,
+          "method": "tabu/unrestricted/empty",
+          "structure": "K_5-free avoiding family; supp=6/8; deg=[6^3,3^3]; codeg={3:3,2:9}",
+          "is_pure_k5_packing": false
+        }
+      ],
+      "best_nonempty": {
+        "path": "search/hunt_climb/results/n8/n8_best_nonempty_V0_E12.json",
+        "V": 0,
+        "E": 12,
+        "shadow": 15,
+        "D": 9,
+        "method": "tabu/unrestricted/empty",
+        "structure": "K_5-free avoiding family; supp=7/8; deg=[8^3,3^4]; codeg={4:3,2:12}"
+      },
+      "best_non_k5": {
+        "path": "search/hunt_climb/results/n8/n8_best_nonk5_V0_E12.json",
+        "V": 0,
+        "E": 12,
+        "shadow": 15,
+        "D": 9,
+        "method": "tabu/unrestricted/empty",
+        "structure": "K_5-free avoiding family; supp=7/8; deg=[8^3,3^4]; codeg={4:3,2:12}"
+      },
+      "best_full_support": {
+        "path": "search/hunt_climb/results/n8/n8_best_fullsupp_V-1_E15.json",
+        "V": -1,
+        "E": 15,
+        "shadow": 18,
+        "D": 13,
+        "method": "tabu/unrestricted/star_matching",
+        "structure": "K_5-free avoiding family; supp=8/8; deg=[10^3,3^5]; codeg={5:3,2:15}"
+      }
+    },
+    "9": {
+      "stats": {
+        "jobs": 72,
+        "sa_steps": 42900000,
+        "tabu_steps": 400000,
+        "ils_iters": 1860,
+        "cpu_sec": 9.997874736785889
+      },
+      "v0_classes": [
+        {
+          "class_id": 1,
+          "path": "search/hunt_climb/results/n9/n9_v0_class01_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "sa/unrestricted/empty",
+          "structure": "two K_5 blocks sharing 1 vertex (full support)",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 2,
+          "path": "search/hunt_climb/results/n9/n9_v0_class02_E12.json",
+          "V": 0,
+          "E": 12,
+          "shadow": 15,
+          "D": 9,
+          "method": "sa/unrestricted/empty",
+          "structure": "K_5-free avoiding family; supp=7/9; deg=[8^3,3^4]; codeg={4:3,2:12}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 3,
+          "path": "search/hunt_climb/results/n9/n9_v0_class03_E10.json",
+          "V": 0,
+          "E": 10,
+          "shadow": 10,
+          "D": 10,
+          "method": "sa/unrestricted/empty",
+          "structure": "single K_5 + 4 isolated",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 4,
+          "path": "search/hunt_climb/results/n9/n9_v0_class04_E9.json",
+          "V": 0,
+          "E": 9,
+          "shadow": 12,
+          "D": 6,
+          "method": "ils/unrestricted/empty",
+          "structure": "K_5-free avoiding family; supp=6/9; deg=[6^3,3^3]; codeg={3:3,2:9}",
+          "is_pure_k5_packing": false
+        }
+      ],
+      "best_nonempty": {
+        "path": "search/hunt_climb/results/n9/n9_best_nonempty_V0_E20.json",
+        "V": 0,
+        "E": 20,
+        "shadow": 20,
+        "D": 20,
+        "method": "sa/unrestricted/empty",
+        "structure": "two K_5 blocks sharing 1 vertex (full support)"
+      },
+      "best_non_k5": {
+        "path": "search/hunt_climb/results/n9/n9_best_nonk5_V0_E12.json",
+        "V": 0,
+        "E": 12,
+        "shadow": 15,
+        "D": 9,
+        "method": "sa/unrestricted/empty",
+        "structure": "K_5-free avoiding family; supp=7/9; deg=[8^3,3^4]; codeg={4:3,2:12}"
+      },
+      "best_full_support": {
+        "path": "search/hunt_climb/results/n9/n9_best_fullsupp_V0_E20.json",
+        "V": 0,
+        "E": 20,
+        "shadow": 20,
+        "D": 20,
+        "method": "sa/unrestricted/empty",
+        "structure": "two K_5 blocks sharing 1 vertex (full support)"
+      }
+    },
+    "10": {
+      "stats": {
+        "jobs": 72,
+        "sa_steps": 42900000,
+        "tabu_steps": 400000,
+        "ils_iters": 1860,
+        "cpu_sec": 13.06563138961792
+      },
+      "v0_classes": [
+        {
+          "class_id": 1,
+          "path": "search/hunt_climb/results/n10/n10_v0_class01_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "sa/unrestricted/empty",
+          "structure": "two K_5 blocks sharing 1 vertex + 1 isolated",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 2,
+          "path": "search/hunt_climb/results/n10/n10_v0_class02_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "sa/unrestricted/empty",
+          "structure": "2 vertex-disjoint K_5 blocks (full support)",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 3,
+          "path": "search/hunt_climb/results/n10/n10_v0_class03_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/empty",
+          "structure": "1 K_5 block(s) + 9 extra edges; supp=10/10; deg=[9^1,6^7,3^2]; codeg={3:13,2:9}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 4,
+          "path": "search/hunt_climb/results/n10/n10_v0_class04_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "1 K_5 block(s) + 9 extra edges; supp=10/10; deg=[12^1,6^6,3^3]; codeg={3:13,2:9}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 5,
+          "path": "search/hunt_climb/results/n10/n10_v0_class05_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/empty",
+          "structure": "K_5-free avoiding family; supp=10/10; deg=[9^1,6^6,3^3]; codeg={3:6,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 6,
+          "path": "search/hunt_climb/results/n10/n10_v0_class06_E12.json",
+          "V": 0,
+          "E": 12,
+          "shadow": 15,
+          "D": 9,
+          "method": "tabu/unrestricted/empty",
+          "structure": "K_5-free avoiding family; supp=7/10; deg=[8^3,3^4]; codeg={4:3,2:12}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 7,
+          "path": "search/hunt_climb/results/n10/n10_v0_class07_E10.json",
+          "V": 0,
+          "E": 10,
+          "shadow": 10,
+          "D": 10,
+          "method": "sa/unrestricted/empty",
+          "structure": "single K_5 + 5 isolated",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 8,
+          "path": "search/hunt_climb/results/n10/n10_v0_class08_E9.json",
+          "V": 0,
+          "E": 9,
+          "shadow": 12,
+          "D": 6,
+          "method": "sa/unrestricted/empty",
+          "structure": "K_5-free avoiding family; supp=6/10; deg=[6^3,3^3]; codeg={3:3,2:9}",
+          "is_pure_k5_packing": false
+        }
+      ],
+      "best_nonempty": {
+        "path": "search/hunt_climb/results/n10/n10_best_nonempty_V0_E20.json",
+        "V": 0,
+        "E": 20,
+        "shadow": 20,
+        "D": 20,
+        "method": "sa/unrestricted/empty",
+        "structure": "two K_5 blocks sharing 1 vertex + 1 isolated"
+      },
+      "best_non_k5": {
+        "path": "search/hunt_climb/results/n10/n10_best_nonk5_V0_E19.json",
+        "V": 0,
+        "E": 19,
+        "shadow": 22,
+        "D": 16,
+        "method": "tabu/unrestricted/empty",
+        "structure": "1 K_5 block(s) + 9 extra edges; supp=10/10; deg=[9^1,6^7,3^2]; codeg={3:13,2:9}"
+      },
+      "best_full_support": {
+        "path": "search/hunt_climb/results/n10/n10_best_fullsupp_V0_E20.json",
+        "V": 0,
+        "E": 20,
+        "shadow": 20,
+        "D": 20,
+        "method": "sa/unrestricted/empty",
+        "structure": "2 vertex-disjoint K_5 blocks (full support)"
+      }
+    },
+    "11": {
+      "stats": {
+        "jobs": 72,
+        "sa_steps": 42900000,
+        "tabu_steps": 400000,
+        "ils_iters": 1860,
+        "cpu_sec": 16.635507822036743
+      },
+      "v0_classes": [
+        {
+          "class_id": 1,
+          "path": "search/hunt_climb/results/n11/n11_v0_class01_E22.json",
+          "V": 0,
+          "E": 22,
+          "shadow": 25,
+          "D": 19,
+          "method": "tabu/unrestricted/star_matching",
+          "structure": "1 K_5 block(s) + 12 extra edges; supp=11/11; deg=[9^1,8^3,6^4,3^3]; codeg={4:3,3:10,2:12}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 2,
+          "path": "search/hunt_climb/results/n11/n11_v0_class02_E21.json",
+          "V": 0,
+          "E": 21,
+          "shadow": 27,
+          "D": 15,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "K_5-free avoiding family; supp=11/11; deg=[11^1,8^2,6^4,3^4]; codeg={4:3,3:3,2:21}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 3,
+          "path": "search/hunt_climb/results/n11/n11_v0_class03_E21.json",
+          "V": 0,
+          "E": 21,
+          "shadow": 27,
+          "D": 15,
+          "method": "tabu/unrestricted/full_star",
+          "structure": "K_5-free avoiding family; supp=11/11; deg=[9^1,8^3,6^3,3^4]; codeg={4:3,3:3,2:21}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 4,
+          "path": "search/hunt_climb/results/n11/n11_v0_class04_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "tabu/unrestricted/empty",
+          "structure": "two K_5 blocks sharing 1 vertex + 2 isolated",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 5,
+          "path": "search/hunt_climb/results/n11/n11_v0_class05_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "sa/unrestricted/empty",
+          "structure": "2 vertex-disjoint K_5 blocks + 1 isolated",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 6,
+          "path": "search/hunt_climb/results/n11/n11_v0_class06_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/empty",
+          "structure": "1 K_5 block(s) + 9 extra edges; supp=10/11; deg=[9^1,6^7,3^2]; codeg={3:13,2:9}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 7,
+          "path": "search/hunt_climb/results/n11/n11_v0_class07_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/empty",
+          "structure": "1 K_5 block(s) + 9 extra edges; supp=10/11; deg=[12^1,6^6,3^3]; codeg={3:13,2:9}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 8,
+          "path": "search/hunt_climb/results/n11/n11_v0_class08_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/empty",
+          "structure": "K_5-free avoiding family; supp=10/11; deg=[9^1,6^6,3^3]; codeg={3:6,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 9,
+          "path": "search/hunt_climb/results/n11/n11_v0_class09_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/empty",
+          "structure": "K_5-free avoiding family; supp=11/11; deg=[12^1,6^4,3^6]; codeg={3:6,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 10,
+          "path": "search/hunt_climb/results/n11/n11_v0_class10_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "K_5-free avoiding family; supp=11/11; deg=[9^1,6^5,3^5]; codeg={3:6,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 11,
+          "path": "search/hunt_climb/results/n11/n11_v0_class11_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/random_partial",
+          "structure": "K_5-free avoiding family; supp=11/11; deg=[6^7,3^4]; codeg={3:6,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 12,
+          "path": "search/hunt_climb/results/n11/n11_v0_class12_E12.json",
+          "V": 0,
+          "E": 12,
+          "shadow": 15,
+          "D": 9,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "K_5-free avoiding family; supp=7/11; deg=[8^3,3^4]; codeg={4:3,2:12}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 13,
+          "path": "search/hunt_climb/results/n11/n11_v0_class13_E10.json",
+          "V": 0,
+          "E": 10,
+          "shadow": 10,
+          "D": 10,
+          "method": "tabu/unrestricted/empty",
+          "structure": "single K_5 + 6 isolated",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 14,
+          "path": "search/hunt_climb/results/n11/n11_v0_class14_E9.json",
+          "V": 0,
+          "E": 9,
+          "shadow": 12,
+          "D": 6,
+          "method": "tabu/unrestricted/empty",
+          "structure": "K_5-free avoiding family; supp=6/11; deg=[6^3,3^3]; codeg={3:3,2:9}",
+          "is_pure_k5_packing": false
+        }
+      ],
+      "best_nonempty": {
+        "path": "search/hunt_climb/results/n11/n11_best_nonempty_V0_E22.json",
+        "V": 0,
+        "E": 22,
+        "shadow": 25,
+        "D": 19,
+        "method": "tabu/unrestricted/star_matching",
+        "structure": "1 K_5 block(s) + 12 extra edges; supp=11/11; deg=[9^1,8^3,6^4,3^3]; codeg={4:3,3:10,2:12}"
+      },
+      "best_non_k5": {
+        "path": "search/hunt_climb/results/n11/n11_best_nonk5_V0_E22.json",
+        "V": 0,
+        "E": 22,
+        "shadow": 25,
+        "D": 19,
+        "method": "tabu/unrestricted/star_matching",
+        "structure": "1 K_5 block(s) + 12 extra edges; supp=11/11; deg=[9^1,8^3,6^4,3^3]; codeg={4:3,3:10,2:12}"
+      },
+      "best_full_support": {
+        "path": "search/hunt_climb/results/n11/n11_best_fullsupp_V0_E22.json",
+        "V": 0,
+        "E": 22,
+        "shadow": 25,
+        "D": 19,
+        "method": "tabu/unrestricted/star_matching",
+        "structure": "1 K_5 block(s) + 12 extra edges; supp=11/11; deg=[9^1,8^3,6^4,3^3]; codeg={4:3,3:10,2:12}"
+      }
+    },
+    "12": {
+      "stats": {
+        "jobs": 72,
+        "sa_steps": 42900000,
+        "tabu_steps": 400000,
+        "ils_iters": 1860,
+        "cpu_sec": 22.895668029785156
+      },
+      "v0_classes": [
+        {
+          "class_id": 1,
+          "path": "search/hunt_climb/results/n12/n12_v0_class01_E30.json",
+          "V": 0,
+          "E": 30,
+          "shadow": 30,
+          "D": 30,
+          "method": "sa/unrestricted/empty",
+          "structure": "3 K_5 blocks in a triangle (3 pairwise shared vertices) (full support)",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 2,
+          "path": "search/hunt_climb/results/n12/n12_v0_class02_E22.json",
+          "V": 0,
+          "E": 22,
+          "shadow": 25,
+          "D": 19,
+          "method": "tabu/unrestricted/star_matching",
+          "structure": "1 K_5 block(s) + 12 extra edges; supp=11/12; deg=[9^1,8^3,6^4,3^3]; codeg={4:3,3:10,2:12}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 3,
+          "path": "search/hunt_climb/results/n12/n12_v0_class03_E21.json",
+          "V": 0,
+          "E": 21,
+          "shadow": 27,
+          "D": 15,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "K_5-free avoiding family; supp=11/12; deg=[9^1,8^3,6^3,3^4]; codeg={4:3,3:3,2:21}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 4,
+          "path": "search/hunt_climb/results/n12/n12_v0_class04_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "sa/unrestricted/empty",
+          "structure": "two K_5 blocks sharing 1 vertex + 3 isolated",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 5,
+          "path": "search/hunt_climb/results/n12/n12_v0_class05_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "sa/unrestricted/empty",
+          "structure": "2 vertex-disjoint K_5 blocks + 2 isolated",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 6,
+          "path": "search/hunt_climb/results/n12/n12_v0_class06_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/empty",
+          "structure": "1 K_5 block(s) + 9 extra edges; supp=10/12; deg=[9^1,6^7,3^2]; codeg={3:13,2:9}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 7,
+          "path": "search/hunt_climb/results/n12/n12_v0_class07_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/empty",
+          "structure": "1 K_5 block(s) + 9 extra edges; supp=11/12; deg=[6^8,3^3]; codeg={3:13,2:9}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 8,
+          "path": "search/hunt_climb/results/n12/n12_v0_class08_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/empty",
+          "structure": "1 K_5 block(s) + 9 extra edges; supp=10/12; deg=[12^1,6^6,3^3]; codeg={3:13,2:9}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 9,
+          "path": "search/hunt_climb/results/n12/n12_v0_class09_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "K_5-free avoiding family; supp=11/12; deg=[12^1,6^4,3^6]; codeg={3:6,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 10,
+          "path": "search/hunt_climb/results/n12/n12_v0_class10_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "K_5-free avoiding family; supp=10/12; deg=[9^1,6^6,3^3]; codeg={3:6,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 11,
+          "path": "search/hunt_climb/results/n12/n12_v0_class11_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/k5_single",
+          "structure": "K_5-free avoiding family; supp=11/12; deg=[6^7,3^4]; codeg={3:6,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 12,
+          "path": "search/hunt_climb/results/n12/n12_v0_class12_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/k5_intersecting",
+          "structure": "K_5-free avoiding family; supp=11/12; deg=[9^1,6^5,3^5]; codeg={3:6,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 13,
+          "path": "search/hunt_climb/results/n12/n12_v0_class13_E12.json",
+          "V": 0,
+          "E": 12,
+          "shadow": 15,
+          "D": 9,
+          "method": "sa/unrestricted/full_star",
+          "structure": "K_5-free avoiding family; supp=7/12; deg=[8^3,3^4]; codeg={4:3,2:12}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 14,
+          "path": "search/hunt_climb/results/n12/n12_v0_class14_E10.json",
+          "V": 0,
+          "E": 10,
+          "shadow": 10,
+          "D": 10,
+          "method": "sa/unrestricted/empty",
+          "structure": "single K_5 + 7 isolated",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 15,
+          "path": "search/hunt_climb/results/n12/n12_v0_class15_E9.json",
+          "V": 0,
+          "E": 9,
+          "shadow": 12,
+          "D": 6,
+          "method": "tabu/unrestricted/empty",
+          "structure": "K_5-free avoiding family; supp=6/12; deg=[6^3,3^3]; codeg={3:3,2:9}",
+          "is_pure_k5_packing": false
+        }
+      ],
+      "best_nonempty": {
+        "path": "search/hunt_climb/results/n12/n12_best_nonempty_V0_E30.json",
+        "V": 0,
+        "E": 30,
+        "shadow": 30,
+        "D": 30,
+        "method": "sa/unrestricted/empty",
+        "structure": "3 K_5 blocks in a triangle (3 pairwise shared vertices) (full support)"
+      },
+      "best_non_k5": {
+        "path": "search/hunt_climb/results/n12/n12_best_nonk5_V0_E22.json",
+        "V": 0,
+        "E": 22,
+        "shadow": 25,
+        "D": 19,
+        "method": "tabu/unrestricted/star_matching",
+        "structure": "1 K_5 block(s) + 12 extra edges; supp=11/12; deg=[9^1,8^3,6^4,3^3]; codeg={4:3,3:10,2:12}"
+      },
+      "best_full_support": {
+        "path": "search/hunt_climb/results/n12/n12_best_fullsupp_V0_E30.json",
+        "V": 0,
+        "E": 30,
+        "shadow": 30,
+        "D": 30,
+        "method": "sa/unrestricted/empty",
+        "structure": "3 K_5 blocks in a triangle (3 pairwise shared vertices) (full support)"
+      }
+    },
+    "13": {
+      "stats": {
+        "jobs": 72,
+        "sa_steps": 42900000,
+        "tabu_steps": 400000,
+        "ils_iters": 1860,
+        "cpu_sec": 28.937633991241455
+      },
+      "v0_classes": [
+        {
+          "class_id": 1,
+          "path": "search/hunt_climb/results/n13/n13_v0_class01_E30.json",
+          "V": 0,
+          "E": 30,
+          "shadow": 30,
+          "D": 30,
+          "method": "sa/unrestricted/empty",
+          "structure": "3 K_5 blocks in a triangle (3 pairwise shared vertices) + 1 isolated",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 2,
+          "path": "search/hunt_climb/results/n13/n13_v0_class02_E30.json",
+          "V": 0,
+          "E": 30,
+          "shadow": 30,
+          "D": 30,
+          "method": "sa/unrestricted/empty",
+          "structure": "3 K_5 blocks in a path (2 shared vertices) (full support)",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 3,
+          "path": "search/hunt_climb/results/n13/n13_v0_class03_E30.json",
+          "V": 0,
+          "E": 30,
+          "shadow": 30,
+          "D": 30,
+          "method": "sa/unrestricted/k5_single",
+          "structure": "3 K_5 blocks in a sunflower/star (1 common vertex) (full support)",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 4,
+          "path": "search/hunt_climb/results/n13/n13_v0_class04_E29.json",
+          "V": 0,
+          "E": 29,
+          "shadow": 32,
+          "D": 26,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "2 K_5 block(s) + 9 extra edges; supp=13/13; deg=[12^2,9^1,6^8,3^2]; codeg={3:23,2:9}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 5,
+          "path": "search/hunt_climb/results/n13/n13_v0_class05_E29.json",
+          "V": 0,
+          "E": 29,
+          "shadow": 32,
+          "D": 26,
+          "method": "tabu/unrestricted/k5_single",
+          "structure": "2 K_5 block(s) + 9 extra edges; supp=13/13; deg=[12^1,9^2,6^9,3^1]; codeg={3:23,2:9}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 6,
+          "path": "search/hunt_climb/results/n13/n13_v0_class06_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/empty",
+          "structure": "1 K_5 block(s) + 18 extra edges; supp=13/13; deg=[12^1,9^2,6^8,3^2]; codeg={3:16,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 7,
+          "path": "search/hunt_climb/results/n13/n13_v0_class07_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/empty",
+          "structure": "1 K_5 block(s) + 18 extra edges; supp=13/13; deg=[12^2,9^1,6^7,3^3]; codeg={3:16,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 8,
+          "path": "search/hunt_climb/results/n13/n13_v0_class08_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "K_5-free avoiding family; supp=13/13; deg=[12^1,9^2,6^7,3^3]; codeg={3:9,2:27}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 9,
+          "path": "search/hunt_climb/results/n13/n13_v0_class09_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "tabu/unrestricted/k5_single",
+          "structure": "K_5-free avoiding family; supp=13/13; deg=[9^4,6^6,3^3]; codeg={3:9,2:27}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 10,
+          "path": "search/hunt_climb/results/n13/n13_v0_class10_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "tabu/unrestricted/k5_perturbed",
+          "structure": "K_5-free avoiding family; supp=13/13; deg=[12^1,9^1,6^9,3^2]; codeg={3:9,2:27}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 11,
+          "path": "search/hunt_climb/results/n13/n13_v0_class11_E22.json",
+          "V": 0,
+          "E": 22,
+          "shadow": 25,
+          "D": 19,
+          "method": "tabu/unrestricted/k5_perturbed",
+          "structure": "1 K_5 block(s) + 12 extra edges; supp=11/13; deg=[9^1,8^3,6^4,3^3]; codeg={4:3,3:10,2:12}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 12,
+          "path": "search/hunt_climb/results/n13/n13_v0_class12_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "sa/unrestricted/empty",
+          "structure": "two K_5 blocks sharing 1 vertex + 4 isolated",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 13,
+          "path": "search/hunt_climb/results/n13/n13_v0_class13_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "ils/unrestricted/empty",
+          "structure": "2 vertex-disjoint K_5 blocks + 3 isolated",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 14,
+          "path": "search/hunt_climb/results/n13/n13_v0_class14_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/empty",
+          "structure": "1 K_5 block(s) + 9 extra edges; supp=10/13; deg=[12^1,6^6,3^3]; codeg={3:13,2:9}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 15,
+          "path": "search/hunt_climb/results/n13/n13_v0_class15_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "1 K_5 block(s) + 9 extra edges; supp=10/13; deg=[9^1,6^7,3^2]; codeg={3:13,2:9}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 16,
+          "path": "search/hunt_climb/results/n13/n13_v0_class16_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "1 K_5 block(s) + 9 extra edges; supp=11/13; deg=[6^8,3^3]; codeg={3:13,2:9}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 17,
+          "path": "search/hunt_climb/results/n13/n13_v0_class17_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/empty",
+          "structure": "K_5-free avoiding family; supp=11/13; deg=[9^1,6^5,3^5]; codeg={3:6,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 18,
+          "path": "search/hunt_climb/results/n13/n13_v0_class18_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/full_star",
+          "structure": "K_5-free avoiding family; supp=10/13; deg=[9^1,6^6,3^3]; codeg={3:6,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 19,
+          "path": "search/hunt_climb/results/n13/n13_v0_class19_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/k5_single",
+          "structure": "K_5-free avoiding family; supp=11/13; deg=[6^7,3^4]; codeg={3:6,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 20,
+          "path": "search/hunt_climb/results/n13/n13_v0_class20_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/k5_disjoint",
+          "structure": "K_5-free avoiding family; supp=11/13; deg=[12^1,6^4,3^6]; codeg={3:6,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 21,
+          "path": "search/hunt_climb/results/n13/n13_v0_class21_E12.json",
+          "V": 0,
+          "E": 12,
+          "shadow": 15,
+          "D": 9,
+          "method": "ils/unrestricted/star_matching",
+          "structure": "K_5-free avoiding family; supp=7/13; deg=[8^3,3^4]; codeg={4:3,2:12}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 22,
+          "path": "search/hunt_climb/results/n13/n13_v0_class22_E10.json",
+          "V": 0,
+          "E": 10,
+          "shadow": 10,
+          "D": 10,
+          "method": "sa/unrestricted/empty",
+          "structure": "single K_5 + 8 isolated",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 23,
+          "path": "search/hunt_climb/results/n13/n13_v0_class23_E9.json",
+          "V": 0,
+          "E": 9,
+          "shadow": 12,
+          "D": 6,
+          "method": "ils/unrestricted/star_matching",
+          "structure": "K_5-free avoiding family; supp=6/13; deg=[6^3,3^3]; codeg={3:3,2:9}",
+          "is_pure_k5_packing": false
+        }
+      ],
+      "best_nonempty": {
+        "path": "search/hunt_climb/results/n13/n13_best_nonempty_V0_E30.json",
+        "V": 0,
+        "E": 30,
+        "shadow": 30,
+        "D": 30,
+        "method": "sa/unrestricted/empty",
+        "structure": "3 K_5 blocks in a triangle (3 pairwise shared vertices) + 1 isolated"
+      },
+      "best_non_k5": {
+        "path": "search/hunt_climb/results/n13/n13_best_nonk5_V0_E29.json",
+        "V": 0,
+        "E": 29,
+        "shadow": 32,
+        "D": 26,
+        "method": "tabu/unrestricted/random_small",
+        "structure": "2 K_5 block(s) + 9 extra edges; supp=13/13; deg=[12^2,9^1,6^8,3^2]; codeg={3:23,2:9}"
+      },
+      "best_full_support": {
+        "path": "search/hunt_climb/results/n13/n13_best_fullsupp_V0_E30.json",
+        "V": 0,
+        "E": 30,
+        "shadow": 30,
+        "D": 30,
+        "method": "sa/unrestricted/empty",
+        "structure": "3 K_5 blocks in a path (2 shared vertices) (full support)"
+      }
+    },
+    "14": {
+      "stats": {
+        "jobs": 72,
+        "sa_steps": 42900000,
+        "tabu_steps": 400000,
+        "ils_iters": 1860,
+        "cpu_sec": 41.777796030044556
+      },
+      "v0_classes": [
+        {
+          "class_id": 1,
+          "path": "search/hunt_climb/results/n14/n14_v0_class01_E40.json",
+          "V": 0,
+          "E": 40,
+          "shadow": 40,
+          "D": 40,
+          "method": "sa/unrestricted/empty",
+          "structure": "4 K_5 blocks in K_4-intersection (6 pairwise shared vertices) (full support)",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 2,
+          "path": "search/hunt_climb/results/n14/n14_v0_class02_E31.json",
+          "V": 0,
+          "E": 31,
+          "shadow": 37,
+          "D": 25,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "1 K_5 block(s) + 21 extra edges; supp=14/14; deg=[9^3,8^3,6^6,3^2]; codeg={4:3,3:13,2:21}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 3,
+          "path": "search/hunt_climb/results/n14/n14_v0_class03_E30.json",
+          "V": 0,
+          "E": 30,
+          "shadow": 30,
+          "D": 30,
+          "method": "tabu/unrestricted/empty",
+          "structure": "3 K_5 blocks in a path (2 shared vertices) + 1 isolated",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 4,
+          "path": "search/hunt_climb/results/n14/n14_v0_class04_E30.json",
+          "V": 0,
+          "E": 30,
+          "shadow": 30,
+          "D": 30,
+          "method": "sa/unrestricted/empty",
+          "structure": "3 K_5 blocks in a triangle (3 pairwise shared vertices) + 2 isolated",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 5,
+          "path": "search/hunt_climb/results/n14/n14_v0_class05_E30.json",
+          "V": 0,
+          "E": 30,
+          "shadow": 30,
+          "D": 30,
+          "method": "sa/unrestricted/k5_single",
+          "structure": "3 K_5 blocks in a sunflower/star (1 common vertex) + 1 isolated",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 6,
+          "path": "search/hunt_climb/results/n14/n14_v0_class06_E30.json",
+          "V": 0,
+          "E": 30,
+          "shadow": 30,
+          "D": 30,
+          "method": "tabu/unrestricted/k5_intersecting",
+          "structure": "3 K_5 blocks (two sharing 1 vertex + one disjoint) (full support)",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 7,
+          "path": "search/hunt_climb/results/n14/n14_v0_class07_E29.json",
+          "V": 0,
+          "E": 29,
+          "shadow": 32,
+          "D": 26,
+          "method": "tabu/unrestricted/empty",
+          "structure": "2 K_5 block(s) + 9 extra edges; supp=13/14; deg=[12^2,9^1,6^8,3^2]; codeg={3:23,2:9}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 8,
+          "path": "search/hunt_climb/results/n14/n14_v0_class08_E29.json",
+          "V": 0,
+          "E": 29,
+          "shadow": 32,
+          "D": 26,
+          "method": "tabu/unrestricted/star_matching",
+          "structure": "2 K_5 block(s) + 9 extra edges; supp=13/14; deg=[12^1,9^2,6^9,3^1]; codeg={3:23,2:9}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 9,
+          "path": "search/hunt_climb/results/n14/n14_v0_class09_E29.json",
+          "V": 0,
+          "E": 29,
+          "shadow": 32,
+          "D": 26,
+          "method": "tabu/unrestricted/k5_disjoint",
+          "structure": "2 K_5 block(s) + 9 extra edges; supp=14/14; deg=[12^1,9^1,6^10,3^2]; codeg={3:23,2:9}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 10,
+          "path": "search/hunt_climb/results/n14/n14_v0_class10_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "1 K_5 block(s) + 18 extra edges; supp=14/14; deg=[9^3,6^8,3^3]; codeg={3:16,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 11,
+          "path": "search/hunt_climb/results/n14/n14_v0_class11_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "1 K_5 block(s) + 18 extra edges; supp=14/14; deg=[12^1,9^2,6^7,3^4]; codeg={3:16,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 12,
+          "path": "search/hunt_climb/results/n14/n14_v0_class12_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "1 K_5 block(s) + 18 extra edges; supp=13/14; deg=[12^1,9^2,6^8,3^2]; codeg={3:16,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 13,
+          "path": "search/hunt_climb/results/n14/n14_v0_class13_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "ils/unrestricted/random_partial",
+          "structure": "1 K_5 block(s) + 18 extra edges; supp=13/14; deg=[12^1,9^2,6^8,3^2]; codeg={3:16,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 14,
+          "path": "search/hunt_climb/results/n14/n14_v0_class14_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "1 K_5 block(s) + 18 extra edges; supp=14/14; deg=[12^1,9^1,6^9,3^3]; codeg={3:16,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 15,
+          "path": "search/hunt_climb/results/n14/n14_v0_class15_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/k5_single",
+          "structure": "1 K_5 block(s) + 18 extra edges; supp=13/14; deg=[12^2,9^1,6^7,3^3]; codeg={3:16,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 16,
+          "path": "search/hunt_climb/results/n14/n14_v0_class16_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/k5_single",
+          "structure": "1 K_5 block(s) + 18 extra edges; supp=14/14; deg=[9^2,6^10,3^2]; codeg={3:16,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 17,
+          "path": "search/hunt_climb/results/n14/n14_v0_class17_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/k5_disjoint",
+          "structure": "1 K_5 block(s) + 18 extra edges; supp=13/14; deg=[9^3,6^9,3^1]; codeg={3:16,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 18,
+          "path": "search/hunt_climb/results/n14/n14_v0_class18_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/k5_disjoint",
+          "structure": "1 K_5 block(s) + 18 extra edges; supp=14/14; deg=[12^2,9^1,6^6,3^5]; codeg={3:16,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 19,
+          "path": "search/hunt_climb/results/n14/n14_v0_class19_E28.json",
+          "V": 0,
+          "E": 28,
+          "shadow": 34,
+          "D": 22,
+          "method": "tabu/unrestricted/k5_intersecting",
+          "structure": "1 K_5 block(s) + 18 extra edges; supp=14/14; deg=[12^2,6^8,3^4]; codeg={3:16,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 20,
+          "path": "search/hunt_climb/results/n14/n14_v0_class20_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "tabu/unrestricted/full_star",
+          "structure": "K_5-free avoiding family; supp=14/14; deg=[9^2,6^9,3^3]; codeg={3:9,2:27}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 21,
+          "path": "search/hunt_climb/results/n14/n14_v0_class21_E27.json",
+          "V": 0,
+          "E": 27,
+          "shadow": 36,
+          "D": 18,
+          "method": "tabu/unrestricted/k5_single",
+          "structure": "K_5-free avoiding family; supp=13/14; deg=[9^4,6^6,3^3]; codeg={3:9,2:27}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 22,
+          "path": "search/hunt_climb/results/n14/n14_v0_class22_E22.json",
+          "V": 0,
+          "E": 22,
+          "shadow": 25,
+          "D": 19,
+          "method": "tabu/unrestricted/k5_intersecting",
+          "structure": "1 K_5 block(s) + 12 extra edges; supp=11/14; deg=[9^1,8^3,6^4,3^3]; codeg={4:3,3:10,2:12}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 23,
+          "path": "search/hunt_climb/results/n14/n14_v0_class23_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "tabu/unrestricted/empty",
+          "structure": "2 vertex-disjoint K_5 blocks + 4 isolated",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 24,
+          "path": "search/hunt_climb/results/n14/n14_v0_class24_E20.json",
+          "V": 0,
+          "E": 20,
+          "shadow": 20,
+          "D": 20,
+          "method": "sa/unrestricted/empty",
+          "structure": "two K_5 blocks sharing 1 vertex + 5 isolated",
+          "is_pure_k5_packing": true
+        },
+        {
+          "class_id": 25,
+          "path": "search/hunt_climb/results/n14/n14_v0_class25_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/empty",
+          "structure": "1 K_5 block(s) + 9 extra edges; supp=11/14; deg=[6^8,3^3]; codeg={3:13,2:9}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 26,
+          "path": "search/hunt_climb/results/n14/n14_v0_class26_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/random_small",
+          "structure": "1 K_5 block(s) + 9 extra edges; supp=10/14; deg=[12^1,6^6,3^3]; codeg={3:13,2:9}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 27,
+          "path": "search/hunt_climb/results/n14/n14_v0_class27_E19.json",
+          "V": 0,
+          "E": 19,
+          "shadow": 22,
+          "D": 16,
+          "method": "tabu/unrestricted/k5_single",
+          "structure": "1 K_5 block(s) + 9 extra edges; supp=10/14; deg=[9^1,6^7,3^2]; codeg={3:13,2:9}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 28,
+          "path": "search/hunt_climb/results/n14/n14_v0_class28_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "tabu/unrestricted/random_greedy_maximal",
+          "structure": "K_5-free avoiding family; supp=11/14; deg=[6^7,3^4]; codeg={3:6,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 29,
+          "path": "search/hunt_climb/results/n14/n14_v0_class29_E18.json",
+          "V": 0,
+          "E": 18,
+          "shadow": 24,
+          "D": 12,
+          "method": "ils/unrestricted/random_partial",
+          "structure": "K_5-free avoiding family; supp=10/14; deg=[9^1,6^6,3^3]; codeg={3:6,2:18}",
+          "is_pure_k5_packing": false
+        },
+        {
+          "class_id": 30,
+          "path": "search/hunt_climb/results/n14/n14_v0_class30_E10.json",
+          "V": 0,
+          "E": 10,
+          "shadow": 10,
+          "D": 10,
+          "method": "tabu/unrestricted/empty",
+          "structure": "single K_5 + 9 isolated",
+          "is_pure_k5_packing": true
+        }
+      ],
+      "best_nonempty": {
+        "path": "search/hunt_climb/results/n14/n14_best_nonempty_V0_E40.json",
+        "V": 0,
+        "E": 40,
+        "shadow": 40,
+        "D": 40,
+        "method": "sa/unrestricted/empty",
+        "structure": "4 K_5 blocks in K_4-intersection (6 pairwise shared vertices) (full support)"
+      },
+      "best_non_k5": {
+        "path": "search/hunt_climb/results/n14/n14_best_nonk5_V0_E31.json",
+        "V": 0,
+        "E": 31,
+        "shadow": 37,
+        "D": 25,
+        "method": "tabu/unrestricted/random_small",
+        "structure": "1 K_5 block(s) + 21 extra edges; supp=14/14; deg=[9^3,8^3,6^6,3^2]; codeg={4:3,3:13,2:21}"
+      },
+      "best_full_support": {
+        "path": "search/hunt_climb/results/n14/n14_best_fullsupp_V0_E40.json",
+        "V": 0,
+        "E": 40,
+        "shadow": 40,
+        "D": 40,
+        "method": "sa/unrestricted/empty",
+        "structure": "4 K_5 blocks in K_4-intersection (6 pairwise shared vertices) (full support)"
+      }
+    }
+  }
+}

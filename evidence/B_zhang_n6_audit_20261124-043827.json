@@ -1,0 +1,32 @@
+{
+ "date": "2026-11-24 04:38:27",
+ "deps": {},
+ "details": {
+  "code_sha": "e18f54224143c31fc84d282f5d760575ad91c52ba5f7df9b9a5adafaaba2b154",
+  "log": "operator/runs/scip/audit_n6_20261124-043827.log",
+  "log_sha256": "92ef618daea29c530cc008f013ea850d65ae1c626155f61931341d3d7e5662cb",
+  "nodes": 7,
+  "seconds": 0.24,
+  "solver": "SCIP 10.0 (pyscipopt 6.3.0)",
+  "threads": 8
+ },
+ "line": "B",
+ "m": null,
+ "maximiser": [],
+ "method": "zhang",
+ "n": 6,
+ "result": "OPTIMAL",
+ "schema": 2,
+ "signature": "0c25443753324d60395656a5b3f7d8ad6152842a1961d88d86e74654e340b728",
+ "stats": {
+  "d": 0,
+  "edges": 0,
+  "shadow": 0
+ },
+ "t": 3,
+ "value": 0,
+ "weights": [
+  1,
+  1
+ ]
+}

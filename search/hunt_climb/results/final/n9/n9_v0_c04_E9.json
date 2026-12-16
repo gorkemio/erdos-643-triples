@@ -1,0 +1,1 @@
+{"n": 9, "t": 3, "edges": [[1, 2, 7], [1, 2, 8], [1, 7, 8], [2, 3, 7], [2, 3, 8], [2, 5, 7], [2, 5, 8], [3, 7, 8], [5, 7, 8]], "found_by": "agent", "method": "hunt_climb ils/unrestricted/empty", "date": "2026-11-24"}

@@ -1,0 +1,183 @@
+{
+  "n": 14,
+  "ye": 82,
+  "best_any": {
+    "edge_count": 82,
+    "source": "relax_Z2_c6_f2",
+    "is_full_star": true
+  },
+  "best_nonstar": {
+    "edge_count": 81,
+    "source": "seed_n14_r1_m81_Z3_c3_shift_f5_nostar",
+    "degree_sequence": [
+      77,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      12,
+      11
+    ]
+  },
+  "subgroup_results": [
+    {
+      "group": "relax_Z2_c5_f4",
+      "num_orbits": 194,
+      "num_alive": 194,
+      "status": "Time limit reached",
+      "edge_count": 81,
+      "is_full_star": false,
+      "max_degree": 76,
+      "elapsed": 5.0315
+    },
+    {
+      "group": "relax_Z2_c6_f2",
+      "num_orbits": 188,
+      "num_alive": 188,
+      "status": "Time limit reached",
+      "edge_count": 82,
+      "is_full_star": true,
+      "max_degree": 78,
+      "elapsed": 5.0239,
+      "nonstar_edge_count": 81,
+      "nonstar_status": "Time limit reached",
+      "nonstar_elapsed": 5.0262
+    },
+    {
+      "group": "relax_Z2_c7_f0",
+      "num_orbits": 182,
+      "num_alive": 182,
+      "status": "Time limit reached",
+      "edge_count": 58,
+      "is_full_star": false,
+      "max_degree": 14,
+      "elapsed": 5.0268
+    },
+    {
+      "group": "relax_Z3_c3_f5",
+      "num_orbits": 130,
+      "num_alive": 130,
+      "status": "Time limit reached",
+      "edge_count": 82,
+      "is_full_star": true,
+      "max_degree": 78,
+      "elapsed": 5.0174,
+      "nonstar_edge_count": 81,
+      "nonstar_status": "Time limit reached",
+      "nonstar_elapsed": 5.018
+    },
+    {
+      "group": "relax_Z3_c4_f2",
+      "num_orbits": 124,
+      "num_alive": 124,
+      "status": "Time limit reached",
+      "edge_count": 81,
+      "is_full_star": true,
+      "max_degree": 78,
+      "elapsed": 5.0164,
+      "nonstar_edge_count": 78,
+      "nonstar_status": "Time limit reached",
+      "nonstar_elapsed": 5.0165
+    },
+    {
+      "group": "relax_Z4_c3_f2",
+      "num_orbits": 94,
+      "num_alive": 94,
+      "status": "Time limit reached",
+      "edge_count": 82,
+      "is_full_star": true,
+      "max_degree": 78,
+      "elapsed": 5.0132,
+      "nonstar_edge_count": 80,
+      "nonstar_status": "Time limit reached",
+      "nonstar_elapsed": 5.0133
+    },
+    {
+      "group": "relax_Z5_c2_f4",
+      "num_orbits": 76,
+      "num_alive": 76,
+      "status": "Time limit reached",
+      "edge_count": 79,
+      "is_full_star": false,
+      "max_degree": 73,
+      "elapsed": 5.011
+    },
+    {
+      "group": "relax_V4_on12_f2",
+      "num_orbits": 100,
+      "num_alive": 100,
+      "status": "Time limit reached",
+      "edge_count": 82,
+      "is_full_star": true,
+      "max_degree": 78,
+      "elapsed": 5.013,
+      "nonstar_edge_count": 80,
+      "nonstar_status": "Time limit reached",
+      "nonstar_elapsed": 5.013
+    }
+  ],
+  "lns_logs": [
+    {
+      "seed": "seed_lowdeg_n14_r1_m65_Z_13_fix1_nostar",
+      "mode": "nonstar",
+      "init_m": 65,
+      "best_m": 65,
+      "best_is_star": false,
+      "best_max_degree": 14,
+      "rounds": 10
+    },
+    {
+      "seed": "seed_lowdeg_n14_r1_m65_Z_13_fix1_nostar",
+      "mode": "unrestricted",
+      "init_m": 65,
+      "best_m": 65,
+      "best_is_star": false,
+      "best_max_degree": 14,
+      "rounds": 10
+    },
+    {
+      "seed": "seed_lowdeg_n14_r2_m64_PG24_delBaer_GL32_sub_ord8",
+      "mode": "nonstar",
+      "init_m": 64,
+      "best_m": 64,
+      "best_is_star": false,
+      "best_max_degree": 16,
+      "rounds": 10
+    },
+    {
+      "seed": "seed_lowdeg_n14_r2_m64_PG24_delBaer_GL32_sub_ord8",
+      "mode": "unrestricted",
+      "init_m": 64,
+      "best_m": 64,
+      "best_is_star": false,
+      "best_max_degree": 16,
+      "rounds": 10
+    },
+    {
+      "seed": "seed_n14_r1_m81_Z3_c3_shift_f5_nostar",
+      "mode": "nonstar",
+      "init_m": 81,
+      "best_m": 81,
+      "best_is_star": false,
+      "best_max_degree": 77,
+      "rounds": 6
+    },
+    {
+      "seed": "seed_n14_r2_m81_Z3wrZ2_f8_nostar",
+      "mode": "nonstar",
+      "init_m": 81,
+      "best_m": 81,
+      "best_is_star": false,
+      "best_max_degree": 77,
+      "rounds": 6
+    }
+  ],
+  "elapsed_sec": 108.48
+}

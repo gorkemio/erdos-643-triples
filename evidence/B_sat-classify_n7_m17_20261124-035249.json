@@ -1,0 +1,141 @@
+{
+ "classes": [
+  {
+   "aut": 72,
+   "degrees": [
+    15,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "edges": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     1,
+     6
+    ],
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     0,
+     2,
+     5
+    ],
+    [
+     0,
+     2,
+     6
+    ],
+    [
+     0,
+     3,
+     4
+    ],
+    [
+     0,
+     3,
+     5
+    ],
+    [
+     0,
+     3,
+     6
+    ],
+    [
+     0,
+     4,
+     5
+    ],
+    [
+     0,
+     4,
+     6
+    ],
+    [
+     0,
+     5,
+     6
+    ],
+    [
+     1,
+     2,
+     6
+    ],
+    [
+     3,
+     4,
+     5
+    ]
+   ]
+  }
+ ],
+ "date": "2026-11-24 03:52:49",
+ "deps": {
+  "6": 11
+ },
+ "details": {
+  "blocking_clauses": 70,
+  "check_seconds": 0.7,
+  "checker": "drat-trim: s VERIFIED",
+  "cnf_sha256": "7615cb7bcdf55f271b28139d162cf22709a2aa0510c61329f8ffd01ae0d91ec6",
+  "encoding": {
+   "G": {
+    "6": 11
+   },
+   "base_clauses": 315,
+   "clauses": 5683,
+   "edge_vars": 35,
+   "exact": true,
+   "m": 17,
+   "n": 7,
+   "sort": true,
+   "t": 3,
+   "vars": 1353
+  },
+  "proof_bytes": 1868318,
+  "proof_sha256": "bf1b8fb880084030ea7570b0d69083e278b111515a187515b8080061a1ce3f2b",
+  "solve_seconds": 0.92,
+  "solver": "CaDiCaL 3.1.0",
+  "total_seconds": 1.7,
+  "workdir": "operator/runs/sat/classify_n7_20261124-035247"
+ },
+ "line": "B",
+ "m": 17,
+ "method": "sat-classify",
+ "n": 7,
+ "result": "COMPLETE",
+ "schema": 2,
+ "signature": "84e5069ca6ebc9a03fe364d5368168e0818f89b7bac36a122ed0d7b7ebf4742f",
+ "t": 3
+}

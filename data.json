@@ -1,0 +1,152 @@
+{
+ "audit": {
+  "5": {
+   "A": 0,
+   "B": 0
+  },
+  "6": {
+   "A": 0,
+   "B": 0
+  },
+  "7": {
+   "A": 0,
+   "B": 0
+  },
+  "8": {
+   "A": 0,
+   "B": 0
+  }
+ },
+ "certified": {
+  "3": 1,
+  "4": 4,
+  "5": 10,
+  "6": 11,
+  "7": 17,
+  "8": 23,
+  "9": 30
+ },
+ "classification": {
+  "7": 1,
+  "8": 1
+ },
+ "generated": "2026-12-10 10:42:30",
+ "lower_bounds": {
+  "10": {
+   "edges": 39,
+   "file": "t3_n10_construction.json",
+   "pairs": 45,
+   "star_matching": 39
+  },
+  "11": {
+   "edges": 48,
+   "file": "t3_n11_construction.json",
+   "pairs": 55,
+   "star_matching": 48
+  },
+  "12": {
+   "edges": 58,
+   "file": "t3_n12_construction.json",
+   "pairs": 66,
+   "star_matching": 58
+  },
+  "13": {
+   "edges": 70,
+   "file": "t3_n13_construction.json",
+   "pairs": 78,
+   "star_matching": 70
+  },
+  "14": {
+   "edges": 82,
+   "file": "t3_n14_construction.json",
+   "pairs": 91,
+   "star_matching": 82
+  },
+  "15": {
+   "edges": 95,
+   "file": "t3_n15_construction.json",
+   "pairs": 105,
+   "star_matching": 95
+  },
+  "16": {
+   "edges": 110,
+   "file": "t3_n16_construction.json",
+   "pairs": 120,
+   "star_matching": 110
+  },
+  "17": {
+   "edges": 125,
+   "file": "t3_n17_construction.json",
+   "pairs": 136,
+   "star_matching": 125
+  },
+  "18": {
+   "edges": 141,
+   "file": "t3_n18_construction.json",
+   "pairs": 153,
+   "star_matching": 141
+  },
+  "19": {
+   "edges": 159,
+   "file": "t3_n19_construction.json",
+   "pairs": 171,
+   "star_matching": 159
+  },
+  "20": {
+   "edges": 180,
+   "file": "t3_n20_construction_180.json",
+   "pairs": 190,
+   "star_matching": 177
+  },
+  "21": {
+   "edges": 210,
+   "file": "t3_n21_construction_210.json",
+   "pairs": 210,
+   "star_matching": 196
+  },
+  "22": {
+   "edges": 217,
+   "file": "t3_n22_construction.json",
+   "pairs": 231,
+   "star_matching": 217
+  },
+  "23": {
+   "edges": 238,
+   "file": "t3_n23_construction.json",
+   "pairs": 253,
+   "star_matching": 238
+  },
+  "24": {
+   "edges": 264,
+   "file": "t3_n24_construction_264.json",
+   "pairs": 276,
+   "star_matching": 260
+  },
+  "25": {
+   "edges": 300,
+   "file": "t3_n25_construction_300.json",
+   "pairs": 300,
+   "star_matching": 284
+  },
+  "7": {
+   "edges": 17,
+   "file": "t3_n7_construction.json",
+   "pairs": 21,
+   "star_matching": 17
+  },
+  "8": {
+   "edges": 23,
+   "file": "t3_n8_construction.json",
+   "pairs": 28,
+   "star_matching": 23
+  },
+  "9": {
+   "edges": 30,
+   "file": "t3_n9_construction.json",
+   "pairs": 36,
+   "star_matching": 30
+  }
+ },
+ "problem": 643,
+ "t": 3
+}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: dataset
+title: "Erdős problem #643 for triples: small cases (computations, certificates and a classification)"
+authors:
+  - family-names: "Özdemir"
+    given-names: "Görkem İnanç"
+version: 1.0.0
+date-released: 2026-12-09
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/gorkemio/erdos-643-triples"
+url: "https://erdos643.gorkem.io"
+keywords:
+  - "Erdős problem 643"
+  - "3-uniform hypergraphs"
+  - "generalized 4-cycles"
+  - "extremal combinatorics"
+  - "integer linear programming"
+  - "SAT"
+  - "DRAT"

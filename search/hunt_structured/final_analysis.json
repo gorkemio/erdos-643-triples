@@ -1,0 +1,744 @@
+{
+  "elapsed_sec": 7.22,
+  "total_v0_classes_le14": 146,
+  "by_gluing_type": {
+    "atom": 3,
+    "lemma5": 49,
+    "non_lemma5_ov2": 94
+  },
+  "deep_reports": [
+    {
+      "label": "atom_K5_in_n8",
+      "n": 8,
+      "base_E": 10,
+      "base_V": 0,
+      "best_neighbor_V": -1,
+      "best_neighbor_E": 11,
+      "best_neighbor_move": "1-add",
+      "bridge_cands": 0,
+      "evals": {
+        "1-del": 10,
+        "1-add": 46,
+        "1-for-1": 460,
+        "2-for-2": 46575
+      },
+      "new_v0": []
+    },
+    {
+      "label": "atom_T33_in_n8",
+      "n": 8,
+      "base_E": 9,
+      "base_V": 0,
+      "best_neighbor_V": -1,
+      "best_neighbor_E": 10,
+      "best_neighbor_move": "1-add",
+      "bridge_cands": 11,
+      "evals": {
+        "1-del": 9,
+        "1-add": 47,
+        "1-for-1": 423,
+        "2-for-2": 38916,
+        "3-bridge-add": 165
+      },
+      "new_v0": []
+    },
+    {
+      "label": "atom_T34_in_n8",
+      "n": 8,
+      "base_E": 12,
+      "base_V": 0,
+      "best_neighbor_V": -1,
+      "best_neighbor_E": 13,
+      "best_neighbor_move": "1-add",
+      "bridge_cands": 23,
+      "evals": {
+        "1-del": 12,
+        "1-add": 44,
+        "1-for-1": 528,
+        "2-for-2": 62436,
+        "3-bridge-add": 816
+      },
+      "new_v0": []
+    },
+    {
+      "label": "near0_T35_n8",
+      "n": 8,
+      "base_E": 15,
+      "base_V": -1,
+      "best_neighbor_V": -2,
+      "best_neighbor_E": 16,
+      "best_neighbor_move": "1-add",
+      "bridge_cands": 41,
+      "evals": {
+        "1-del": 15,
+        "1-add": 41,
+        "1-for-1": 615,
+        "2-for-2": 47600,
+        "3-bridge-add": 816
+      },
+      "new_v0": []
+    },
+    {
+      "label": "near0_T33_plus_B_n8",
+      "n": 8,
+      "base_E": 10,
+      "base_V": -1,
+      "best_neighbor_V": 0,
+      "best_neighbor_E": 9,
+      "best_neighbor_move": "1-del",
+      "bridge_cands": 10,
+      "evals": {
+        "1-del": 10,
+        "1-add": 46,
+        "1-for-1": 460,
+        "2-for-2": 46575,
+        "3-bridge-add": 120
+      },
+      "new_v0": []
+    },
+    {
+      "label": "near0_K5_plus_K3_n8",
+      "n": 8,
+      "base_E": 11,
+      "base_V": -1,
+      "best_neighbor_V": 0,
+      "best_neighbor_E": 10,
+      "best_neighbor_move": "1-del",
+      "bridge_cands": 0,
+      "evals": {
+        "1-del": 11,
+        "1-add": 45,
+        "1-for-1": 495,
+        "2-for-2": 54450
+      },
+      "new_v0": []
+    },
+    {
+      "label": "lemma5_2K5_n9",
+      "n": 9,
+      "base_E": 20,
+      "base_V": 0,
+      "best_neighbor_V": -2,
+      "best_neighbor_E": 19,
+      "best_neighbor_move": "1-del",
+      "bridge_cands": 16,
+      "evals": {
+        "1-del": 20,
+        "1-add": 64,
+        "1-for-1": 1280,
+        "2-for-2": 16510,
+        "3-bridge-add": 560
+      },
+      "new_v0": []
+    },
+    {
+      "label": "lemma5_2K5_n10",
+      "n": 10,
+      "base_E": 20,
+      "base_V": 0,
+      "best_neighbor_V": -2,
+      "best_neighbor_E": 19,
+      "best_neighbor_move": "1-del",
+      "bridge_cands": 0,
+      "evals": {
+        "1-del": 20,
+        "1-add": 100,
+        "1-for-1": 2000,
+        "2-for-2": 47600
+      },
+      "new_v0": []
+    },
+    {
+      "label": "lemma5_K5+T33_n10",
+      "n": 10,
+      "base_E": 19,
+      "base_V": 0,
+      "best_neighbor_V": -1,
+      "best_neighbor_E": 20,
+      "best_neighbor_move": "1-add",
+      "bridge_cands": 31,
+      "evals": {
+        "1-del": 19,
+        "1-add": 101,
+        "1-for-1": 1919,
+        "2-for-2": 47600,
+        "3-bridge-add": 816
+      },
+      "new_v0": []
+    },
+    {
+      "label": "non_lemma5_ov2_2T33_n10",
+      "n": 10,
+      "base_E": 18,
+      "base_V": 0,
+      "best_neighbor_V": -1,
+      "best_neighbor_E": 19,
+      "best_neighbor_move": "1-add",
+      "bridge_cands": 37,
+      "evals": {
+        "1-del": 18,
+        "1-add": 102,
+        "1-for-1": 1836,
+        "2-for-2": 47600,
+        "3-bridge-add": 816
+      },
+      "new_v0": []
+    },
+    {
+      "label": "lemma5_K5+T34_n11",
+      "n": 11,
+      "base_E": 22,
+      "base_V": 0,
+      "best_neighbor_V": -1,
+      "best_neighbor_E": 23,
+      "best_neighbor_move": "1-add",
+      "bridge_cands": 47,
+      "evals": {
+        "1-del": 22,
+        "1-add": 143,
+        "1-for-1": 3146,
+        "2-for-2": 47600,
+        "3-bridge-add": 816
+      },
+      "new_v0": []
+    },
+    {
+      "label": "non_lemma5_ov2_T33+T34_n11",
+      "n": 11,
+      "base_E": 21,
+      "base_V": 0,
+      "best_neighbor_V": -1,
+      "best_neighbor_E": 22,
+      "best_neighbor_move": "1-add",
+      "bridge_cands": 51,
+      "evals": {
+        "1-del": 21,
+        "1-add": 144,
+        "1-for-1": 3024,
+        "2-for-2": 47600,
+        "3-bridge-add": 816
+      },
+      "new_v0": []
+    },
+    {
+      "label": "lemma5_3K5_n12",
+      "n": 12,
+      "base_E": 30,
+      "base_V": 0,
+      "best_neighbor_V": -1,
+      "best_neighbor_E": 31,
+      "best_neighbor_move": "1-add",
+      "bridge_cands": 28,
+      "evals": {
+        "1-del": 30,
+        "1-add": 190,
+        "1-for-1": 5700,
+        "2-for-2": 47600,
+        "3-bridge-add": 816
+      },
+      "new_v0": []
+    },
+    {
+      "label": "non_lemma5_ov2_2T34_n12",
+      "n": 12,
+      "base_E": 24,
+      "base_V": 0,
+      "best_neighbor_V": -1,
+      "best_neighbor_E": 25,
+      "best_neighbor_move": "1-add",
+      "bridge_cands": 66,
+      "evals": {
+        "1-del": 24,
+        "1-add": 196,
+        "1-for-1": 4704,
+        "2-for-2": 47600,
+        "3-bridge-add": 816
+      },
+      "new_v0": []
+    },
+    {
+      "label": "lemma5_3K5_n13",
+      "n": 13,
+      "base_E": 30,
+      "base_V": 0,
+      "best_neighbor_V": -1,
+      "best_neighbor_E": 31,
+      "best_neighbor_move": "1-add",
+      "bridge_cands": 32,
+      "evals": {
+        "1-del": 30,
+        "1-add": 256,
+        "1-for-1": 7680,
+        "2-for-2": 47600,
+        "3-bridge-add": 816
+      },
+      "new_v0": []
+    },
+    {
+      "label": "non_lemma5_ov2_K5+2T33_n13",
+      "n": 13,
+      "base_E": 28,
+      "base_V": 0,
+      "best_neighbor_V": -1,
+      "best_neighbor_E": 29,
+      "best_neighbor_move": "1-add",
+      "bridge_cands": 63,
+      "evals": {
+        "1-del": 28,
+        "1-add": 258,
+        "1-for-1": 7224,
+        "2-for-2": 47600,
+        "3-bridge-add": 816
+      },
+      "new_v0": []
+    },
+    {
+      "label": "lemma5_4K5_n14",
+      "n": 14,
+      "base_E": 40,
+      "base_V": 0,
+      "best_neighbor_V": -1,
+      "best_neighbor_E": 41,
+      "best_neighbor_move": "1-add",
+      "bridge_cands": 28,
+      "evals": {
+        "1-del": 40,
+        "1-add": 324,
+        "1-for-1": 12960,
+        "2-for-2": 47600,
+        "3-bridge-add": 816
+      },
+      "new_v0": []
+    },
+    {
+      "label": "non_lemma5_ov2_3T33_n14",
+      "n": 14,
+      "base_E": 27,
+      "base_V": 0,
+      "best_neighbor_V": -1,
+      "best_neighbor_E": 28,
+      "best_neighbor_move": "1-add",
+      "bridge_cands": 63,
+      "evals": {
+        "1-del": 27,
+        "1-add": 337,
+        "1-for-1": 9099,
+        "2-for-2": 47600,
+        "3-bridge-add": 816
+      },
+      "new_v0": []
+    }
+  ],
+  "saved_manifest": [
+    {
+      "file": "search/hunt_structured/results/v0_atom_K5_n5_e10.json",
+      "category": "v0_atom",
+      "n": 5,
+      "E": 10,
+      "shadow": 10,
+      "D": 10,
+      "V": 0,
+      "method": "V=0 atom K5 (active_n=5)"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_atom_T33_n6_e9.json",
+      "category": "v0_atom",
+      "n": 6,
+      "E": 9,
+      "shadow": 12,
+      "D": 6,
+      "V": 0,
+      "method": "V=0 atom T33 (active_n=6)"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_atom_T34_n7_e12.json",
+      "category": "v0_atom",
+      "n": 7,
+      "E": 12,
+      "shadow": 15,
+      "D": 9,
+      "V": 0,
+      "method": "V=0 atom T34 (active_n=7)"
+    },
+    {
+      "file": "search/hunt_structured/results/best_n8_v0_T34_plus_iso_e12.json",
+      "category": "best_by_n",
+      "n": 8,
+      "E": 12,
+      "shadow": 15,
+      "D": 9,
+      "V": 0,
+      "method": "Best non-empty V=0 for n=8: T_{3,4} plus 1 isolated vertex"
+    },
+    {
+      "file": "search/hunt_structured/results/best_n8_fullsupport_T35_e15.json",
+      "category": "best_fullsupport_n8",
+      "n": 8,
+      "E": 15,
+      "shadow": 18,
+      "D": 13,
+      "V": -1,
+      "method": "Best full-support structured family for n=8: T_{3,5} (V=-1)"
+    },
+    {
+      "file": "search/hunt_structured/results/best_n8_fullsupport_K5_K3_e11.json",
+      "category": "best_fullsupport_n8",
+      "n": 8,
+      "E": 11,
+      "shadow": 13,
+      "D": 10,
+      "V": -1,
+      "method": "Full-support Lemma 5 union for n=8: K_5 + disjoint K_3 (V=-1)"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_pureK5_n9_b2_c1_e20.json",
+      "category": "v0_pure_k5",
+      "n": 9,
+      "E": 20,
+      "shadow": 20,
+      "D": 20,
+      "V": 0,
+      "method": "Pure K_5 partial S(2,5,9) with 2 blocks (exact V=0)"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_pureK5_n10_b2_c2_e20.json",
+      "category": "v0_pure_k5",
+      "n": 10,
+      "E": 20,
+      "shadow": 20,
+      "D": 20,
+      "V": 0,
+      "method": "Pure K_5 partial S(2,5,10) with 2 blocks (exact V=0)"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_pureK5_n12_b3_c3_e30.json",
+      "category": "v0_pure_k5",
+      "n": 12,
+      "E": 30,
+      "shadow": 30,
+      "D": 30,
+      "V": 0,
+      "method": "Pure K_5 partial S(2,5,12) with 3 blocks (exact V=0)"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_pureK5_n13_b3_c4_e30.json",
+      "category": "v0_pure_k5",
+      "n": 13,
+      "E": 30,
+      "shadow": 30,
+      "D": 30,
+      "V": 0,
+      "method": "Pure K_5 partial S(2,5,13) with 3 blocks (exact V=0)"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_pureK5_n13_b3_c5_e30.json",
+      "category": "v0_pure_k5",
+      "n": 13,
+      "E": 30,
+      "shadow": 30,
+      "D": 30,
+      "V": 0,
+      "method": "Pure K_5 partial S(2,5,13) with 3 blocks (exact V=0)"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_pureK5_n14_b4_c6_e40.json",
+      "category": "v0_pure_k5",
+      "n": 14,
+      "E": 40,
+      "shadow": 40,
+      "D": 40,
+      "V": 0,
+      "method": "Pure K_5 partial S(2,5,14) with 4 blocks (exact V=0)"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_pureK5_n14_b3_c7_e30.json",
+      "category": "v0_pure_k5",
+      "n": 14,
+      "E": 30,
+      "shadow": 30,
+      "D": 30,
+      "V": 0,
+      "method": "Pure K_5 partial S(2,5,14) with 3 blocks (exact V=0)"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_lemma5_n10_K5_T33_e19.json",
+      "category": "v0_mixed_lemma5",
+      "n": 10,
+      "E": 19,
+      "shadow": 22,
+      "D": 16,
+      "V": 0,
+      "method": "Mixed Lemma 5 V=0 union: K5+T33 on 10 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_lemma5_n11_K5_T34_e22.json",
+      "category": "v0_mixed_lemma5",
+      "n": 11,
+      "E": 22,
+      "shadow": 25,
+      "D": 19,
+      "V": 0,
+      "method": "Mixed Lemma 5 V=0 union: K5+T34 on 11 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_lemma5_n11_K5_T33_e19.json",
+      "category": "v0_mixed_lemma5",
+      "n": 11,
+      "E": 19,
+      "shadow": 22,
+      "D": 16,
+      "V": 0,
+      "method": "Mixed Lemma 5 V=0 union: K5+T33 on 11 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_lemma5_n11_2T33_e18.json",
+      "category": "v0_mixed_lemma5",
+      "n": 11,
+      "E": 18,
+      "shadow": 24,
+      "D": 12,
+      "V": 0,
+      "method": "Mixed Lemma 5 V=0 union: 2T33 on 11 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_lemma5_n12_K5_T34_e22.json",
+      "category": "v0_mixed_lemma5",
+      "n": 12,
+      "E": 22,
+      "shadow": 25,
+      "D": 19,
+      "V": 0,
+      "method": "Mixed Lemma 5 V=0 union: K5+T34 on 12 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_lemma5_n12_T33_T34_e21.json",
+      "category": "v0_mixed_lemma5",
+      "n": 12,
+      "E": 21,
+      "shadow": 27,
+      "D": 15,
+      "V": 0,
+      "method": "Mixed Lemma 5 V=0 union: T33+T34 on 12 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_lemma5_n12_2T33_e18.json",
+      "category": "v0_mixed_lemma5",
+      "n": 12,
+      "E": 18,
+      "shadow": 24,
+      "D": 12,
+      "V": 0,
+      "method": "Mixed Lemma 5 V=0 union: 2T33 on 12 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_lemma5_n13_2K5_T33_e29.json",
+      "category": "v0_mixed_lemma5",
+      "n": 13,
+      "E": 29,
+      "shadow": 32,
+      "D": 26,
+      "V": 0,
+      "method": "Mixed Lemma 5 V=0 union: 2K5+T33 on 13 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_lemma5_n13_2T34_e24.json",
+      "category": "v0_mixed_lemma5",
+      "n": 13,
+      "E": 24,
+      "shadow": 30,
+      "D": 18,
+      "V": 0,
+      "method": "Mixed Lemma 5 V=0 union: 2T34 on 13 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_lemma5_n13_T33_T34_e21.json",
+      "category": "v0_mixed_lemma5",
+      "n": 13,
+      "E": 21,
+      "shadow": 27,
+      "D": 15,
+      "V": 0,
+      "method": "Mixed Lemma 5 V=0 union: T33+T34 on 13 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_lemma5_n14_2K5_T34_e32.json",
+      "category": "v0_mixed_lemma5",
+      "n": 14,
+      "E": 32,
+      "shadow": 35,
+      "D": 29,
+      "V": 0,
+      "method": "Mixed Lemma 5 V=0 union: 2K5+T34 on 14 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_lemma5_n14_2K5_T33_e29.json",
+      "category": "v0_mixed_lemma5",
+      "n": 14,
+      "E": 29,
+      "shadow": 32,
+      "D": 26,
+      "V": 0,
+      "method": "Mixed Lemma 5 V=0 union: 2K5+T33 on 14 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_lemma5_n14_K5_2T33_e28.json",
+      "category": "v0_mixed_lemma5",
+      "n": 14,
+      "E": 28,
+      "shadow": 34,
+      "D": 22,
+      "V": 0,
+      "method": "Mixed Lemma 5 V=0 union: K5+2T33 on 14 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_lemma5_n14_2T34_e24.json",
+      "category": "v0_mixed_lemma5",
+      "n": 14,
+      "E": 24,
+      "shadow": 30,
+      "D": 18,
+      "V": 0,
+      "method": "Mixed Lemma 5 V=0 union: 2T34 on 14 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_nonL5_ov2_n10_2T33_e18.json",
+      "category": "v0_non_lemma5_ov2",
+      "n": 10,
+      "E": 18,
+      "shadow": 24,
+      "D": 12,
+      "V": 0,
+      "method": "Non-Lemma-5 BB<->AB 2-vertex-overlap V=0: 2T33 on 10 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_nonL5_ov2_n11_T33_T34_e21.json",
+      "category": "v0_non_lemma5_ov2",
+      "n": 11,
+      "E": 21,
+      "shadow": 27,
+      "D": 15,
+      "V": 0,
+      "method": "Non-Lemma-5 BB<->AB 2-vertex-overlap V=0: T33+T34 on 11 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_nonL5_ov2_n12_3T33_e27.json",
+      "category": "v0_non_lemma5_ov2",
+      "n": 12,
+      "E": 27,
+      "shadow": 36,
+      "D": 18,
+      "V": 0,
+      "method": "Non-Lemma-5 BB<->AB 2-vertex-overlap V=0: 3T33 on 12 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_nonL5_ov2_n12_2T34_e24.json",
+      "category": "v0_non_lemma5_ov2",
+      "n": 12,
+      "E": 24,
+      "shadow": 30,
+      "D": 18,
+      "V": 0,
+      "method": "Non-Lemma-5 BB<->AB 2-vertex-overlap V=0: 2T34 on 12 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_nonL5_ov2_n13_2T33_T34_e30.json",
+      "category": "v0_non_lemma5_ov2",
+      "n": 13,
+      "E": 30,
+      "shadow": 39,
+      "D": 21,
+      "V": 0,
+      "method": "Non-Lemma-5 BB<->AB 2-vertex-overlap V=0: 2T33+T34 on 13 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_nonL5_ov2_n13_K5_2T33_e28.json",
+      "category": "v0_non_lemma5_ov2",
+      "n": 13,
+      "E": 28,
+      "shadow": 34,
+      "D": 22,
+      "V": 0,
+      "method": "Non-Lemma-5 BB<->AB 2-vertex-overlap V=0: K5+2T33 on 13 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_nonL5_ov2_n13_3T33_e27.json",
+      "category": "v0_non_lemma5_ov2",
+      "n": 13,
+      "E": 27,
+      "shadow": 36,
+      "D": 18,
+      "V": 0,
+      "method": "Non-Lemma-5 BB<->AB 2-vertex-overlap V=0: 3T33 on 13 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_nonL5_ov2_n14_K5_3T33_e37.json",
+      "category": "v0_non_lemma5_ov2",
+      "n": 14,
+      "E": 37,
+      "shadow": 46,
+      "D": 28,
+      "V": 0,
+      "method": "Non-Lemma-5 BB<->AB 2-vertex-overlap V=0: K5+3T33 on 14 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_nonL5_ov2_n14_4T33_e36.json",
+      "category": "v0_non_lemma5_ov2",
+      "n": 14,
+      "E": 36,
+      "shadow": 48,
+      "D": 24,
+      "V": 0,
+      "method": "Non-Lemma-5 BB<->AB 2-vertex-overlap V=0: 4T33 on 14 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_nonL5_ov2_n14_T33_2T34_e33.json",
+      "category": "v0_non_lemma5_ov2",
+      "n": 14,
+      "E": 33,
+      "shadow": 42,
+      "D": 24,
+      "V": 0,
+      "method": "Non-Lemma-5 BB<->AB 2-vertex-overlap V=0: T33+2T34 on 14 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_nonL5_ov2_n14_K5_T33_T34_e31.json",
+      "category": "v0_non_lemma5_ov2",
+      "n": 14,
+      "E": 31,
+      "shadow": 37,
+      "D": 25,
+      "V": 0,
+      "method": "Non-Lemma-5 BB<->AB 2-vertex-overlap V=0: K5+T33+T34 on 14 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_nonL5_ov2_n14_2T33_T34_e30.json",
+      "category": "v0_non_lemma5_ov2",
+      "n": 14,
+      "E": 30,
+      "shadow": 39,
+      "D": 21,
+      "V": 0,
+      "method": "Non-Lemma-5 BB<->AB 2-vertex-overlap V=0: 2T33+T34 on 14 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_nonL5_ov2_n14_K5_2T33_e28.json",
+      "category": "v0_non_lemma5_ov2",
+      "n": 14,
+      "E": 28,
+      "shadow": 34,
+      "D": 22,
+      "V": 0,
+      "method": "Non-Lemma-5 BB<->AB 2-vertex-overlap V=0: K5+2T33 on 14 active vertices"
+    },
+    {
+      "file": "search/hunt_structured/results/v0_nonL5_ov2_n14_3T33_e27.json",
+      "category": "v0_non_lemma5_ov2",
+      "n": 14,
+      "E": 27,
+      "shadow": 36,
+      "D": 18,
+      "V": 0,
+      "method": "Non-Lemma-5 BB<->AB 2-vertex-overlap V=0: 3T33 on 14 active vertices"
+    }
+  ]
+}
