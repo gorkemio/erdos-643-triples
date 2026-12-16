@@ -1,5 +1,9 @@
 # Erdős problem #643, t = 3: small cases with independent checks
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25292507.svg)](https://doi.org/10.5281/zenodo.25292507)
+
+Cite this repository: <https://doi.org/10.5281/zenodo.25292507> (all versions; v1.0.0: `10.5281/zenodo.25292508`; see `CITATION.cff`).
+
 This package contains computations for the finite side of Erdős problem #643 (triples): exact values of g_3(n) for small n, a classification of the maximum families, verified lower-bound families up to n = 25, and a small-n audit of an inequality from a recent preprint.
 
 - `WRITEUP.md` — the author's own account (statement, prior work, results, how to check, credits, AI use).

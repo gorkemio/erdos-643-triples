@@ -9,6 +9,7 @@ authors:
 abstract: "Computations, certificates and a classification for the small cases of Erdős problem #643 for triples. g_3(n) is the maximum size of a family of triples on n points in which all disjoint pairs have distinct unions. The repository gives exact values for n <= 8 (elementary proofs or DRAT certificates) and a certified classification of maximum families for n = 7 and 8; g_3(9) = 30 and g_3(10) <= 39 are computational and uncertified. The asymptotic problem is not solved here and no priority is claimed. Almost all code, proofs and checks were produced by AI assistants; AI_DISCLOSURE.md documents which tool did what."
 version: 1.0.0
 date-released: 2026-12-16
+doi: 10.5281/zenodo.25292507
 # Code: MIT. Data and text: CC BY 4.0. See LICENSES.md.
 license: MIT
 repository-code: "https://github.com/gorkemio/erdos-643-triples"
