@@ -17,6 +17,7 @@
 | P1 | Claude Code | Claude Fable 5.2 | Proofread `WRITEUP.md` on 16 December 2026 without rewriting it; listed 1 critical, 9 medium, and 21 minor issues | Pasted the official prompt, answered the agent's permission prompts, and ran `./durum` in the terminal when the step finished; did not independently verify the findings myself |
 | P1 fixes | Antigravity chat | Gemini 4 Carbon (High) | Applied the fixes from the P1 list to `WRITEUP.md` and `AI_DISCLOSURE.md` (16 December 2026) | Read the agent's old-sentence / new-sentence list of changes |
 | Publication | Antigravity chat | Gemini 4 Carbon (High) | Checked the v1 submission date of `arXiv:2610.34038` on `arxiv.org` and added a note to `ABOUT_THIS_REPOSITORY.md` section 4, ran the pre-publication scan, and created and pushed the initial commit to GitHub (16 December 2026) | Read the pre-publication scan report and approved the push |
+| GitHub math-rendering fix | Antigravity chat | Gemini 4 Carbon (High) | Reworded six inline-math delimiter boundaries in `WRITEUP.md` (`-$` and `)$)`) that rendered as raw `$...$` on GitHub, updated this table, set the one-line GitHub repository description, and committed and pushed the fix (16 December 2026) | Read the old-phrase / new-phrase list of changes and approved the commit and push |
 
 Solvers and checkers (not AI): HiGHS, SCIP, CaDiCaL, drat-trim — versions are recorded in `evidence/*.json`.
 
