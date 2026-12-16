@@ -18,6 +18,7 @@
 | P1 fixes | Antigravity chat | Gemini 4 Carbon (High) | Applied the fixes from the P1 list to `WRITEUP.md` and `AI_DISCLOSURE.md` (16 December 2026) | Read the agent's old-sentence / new-sentence list of changes |
 | Publication | Antigravity chat | Gemini 4 Carbon (High) | Checked the v1 submission date of `arXiv:2610.34038` on `arxiv.org` and added a note to `ABOUT_THIS_REPOSITORY.md` section 4, ran the pre-publication scan, and created and pushed the initial commit to GitHub (16 December 2026) | Read the pre-publication scan report and approved the push |
 | GitHub math-rendering fix | Antigravity chat | Gemini 4 Carbon (High) | Reworded six inline-math delimiter boundaries in `WRITEUP.md` (`-$` and `)$)`) that rendered as raw `$...$` on GitHub, updated this table, set the one-line GitHub repository description, and committed and pushed the fix (16 December 2026) | Read the old-phrase / new-phrase list of changes and approved the commit and push |
+| Citation release-date fix | Antigravity chat | Gemini 4 Carbon (High) | Updated `date-released` in `CITATION.cff` from `2026-12-09` to `2026-12-16`, updated this table, and committed and pushed the fix (16 December 2026) | Read the diff and approved the commit and push |
 
 Solvers and checkers (not AI): HiGHS, SCIP, CaDiCaL, drat-trim — versions are recorded in `evidence/*.json`.
 
